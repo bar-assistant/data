@@ -1,0 +1,35 @@
+{
+    "_id": "tucupi-infused-gin",
+    "_parent_id": "gin",
+    "name": "Tucupi-infused gin",
+    "strength": 40,
+    "description": "This gin is flavored with tucupi, a yellow, fermented and cooked cassava liquid from the Brazilian Amazon. Tucupi adds tangy, earthy, savory notes to the gin's juniper and other botanicals. It serves as a base for savory cocktails, including martini and sour variations.\n\nCombine 10 grams of tucupi powder with 24 fluid ounces of gin and let sit at room temperature for 24 hours, then strain.",
+    "origin": "Brazil",
+    "color": "#e0bb49",
+    "category": "Spirits > Gin",
+    "created_at": null,
+    "updated_at": null,
+    "images": [
+        {
+            "uri": "file:///tucupi-infused-gin.webp",
+            "sort": 1,
+            "placeholder_hash": "4EqGDQAnfLQs9I1npXXBQAcdAV90mJhYhw",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredient_parts": [],
+    "prices": [],
+    "calculator_id": null,
+    "sugar_g_per_ml": null,
+    "acidity": null,
+    "distillery": null,
+    "units": null,
+    "taste_descriptors": [
+        "Complex",
+        "Earthy",
+        "Funky",
+        "Herbal",
+        "Sour",
+        "Vegetal"
+    ]
+}

@@ -1,0 +1,80 @@
+{
+    "_id": "pistachio-martini",
+    "name": "Pistachio Martini",
+    "instructions": "1. Pre-chill a Martini glass and prepare a scoop of pistachio gelato or ice cream for garnish.\n2. Pour the vanilla vodka, amaretto and blue curaçao into a shaker.\n3. Add ice, then add the pistachio cream liqueur to help prevent splitting.\n4. Shake and strain back into the shaker, removing the ice.\n5. Dry shake without ice to emulsify.\n6. Fine strain into the chilled glass.\n7. Place the scoop of pistachio gelato or ice cream in the centre of the cocktail.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "A nutty, vanilla-accented dessert Martini with prominent pistachio notes and a creamy texture. Its origins are undocumented, but it is popular in Boston’s North End, where several bars and restaurants claim to have created it.",
+    "source": "Raw text input",
+    "garnish": "Scoop of pistachio gelato or ice cream",
+    "abv": 22.65,
+    "tags": [
+        "Nutty",
+        "Creamy"
+    ],
+    "glass": "Cocktail",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///pistachio-martini.webp",
+            "sort": 1,
+            "placeholder_hash": "sQgGFwCHJZvQjaWsmXkzp5uKlPB3/xQD",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "vanilla-vodka",
+            "name": "Vanilla Vodka",
+            "sort": 1,
+            "amount": 60,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "amaretto",
+            "name": "Amaretto",
+            "sort": 2,
+            "amount": 10,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "blue-curacao",
+            "name": "Blue Curaçao",
+            "sort": 3,
+            "amount": 2.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "pistachio-cream-liqueur",
+            "name": "Pistachio cream liqueur",
+            "sort": 4,
+            "amount": 22.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

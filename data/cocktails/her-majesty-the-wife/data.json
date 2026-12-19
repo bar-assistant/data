@@ -1,0 +1,96 @@
+{
+    "_id": "her-majesty-the-wife",
+    "name": "Her Majesty the Wife",
+    "instructions": "1. Muddle the lemon pieces in a cocktail shaker.\n2. Add the remaining ingredients.\n3. Shake with ice for 10-12 seconds.\n4. Strain over ice into an old fashioned glass.\n5. Garnish with a lemon twist.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "This mezcal sour from Dima Kalentos uses muddled lemon to provide sharp, textured acidity. Agave smoke, honeyed herbs from Drambuie, and cinnamon create a savory, spiced profile, served short over ice with a bright citrus finish.",
+    "source": "https://app.stevethebartender.com.au/recipe/her-majesty-the-wife",
+    "garnish": "Lemon twist",
+    "abv": 23.16,
+    "tags": [
+        "Herbal",
+        "Citrusy",
+        "Sour",
+        "Savory",
+        "Spicy",
+        "Smokey"
+    ],
+    "glass": null,
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 2026,
+    "author": "Dima Kalentos",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///her-majesty-the-wife.webp",
+            "sort": 1,
+            "placeholder_hash": "0RgKJwQse4dhaIhwineGeHh4aFBIB3QD",
+            "copyright": "AI (gemini)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "mezcal",
+            "name": "Mezcal",
+            "sort": 1,
+            "amount": 45,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "drambuie",
+            "name": "Drambuie",
+            "sort": 2,
+            "amount": 20,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "cinnamon-syrup",
+            "name": "Cinnamon syrup",
+            "sort": 3,
+            "amount": 10,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "Liber & Co",
+            "substitutes": []
+        },
+        {
+            "_id": "lemon",
+            "name": "Lemon",
+            "sort": 4,
+            "amount": 0.5,
+            "units": "part",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "quartered",
+            "substitutes": []
+        },
+        {
+            "_id": "angostura-cocoa-bitters",
+            "name": "Angostura cocoa bitters",
+            "sort": 5,
+            "amount": 2,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

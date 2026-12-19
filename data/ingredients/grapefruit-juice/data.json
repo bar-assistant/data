@@ -36,7 +36,8 @@
             "sugar_g_per_ml": null,
             "acidity": null,
             "distillery": null,
-            "units": null
+            "units": null,
+            "taste_descriptors": []
         }
     ],
     "prices": [],
@@ -46,11 +47,11 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "fruity",
-        "citrusy",
-        "bitter",
-        "sour",
-        "refreshing",
-        "light body"
+        "Bitter",
+        "Citrusy",
+        "Fruity",
+        "Light body",
+        "Refreshing",
+        "Sour"
     ]
 }

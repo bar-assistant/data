@@ -1,0 +1,72 @@
+{
+    "_id": "alchemystique",
+    "name": "Alchemystique",
+    "instructions": "1. Pre-chill an Old Fashioned glass and fill it with ice, preferably a large cube or a chunk of block ice.\n2. Stir the Scotch whisky, amaro, and coconut water with ice.\n3. Strain into the prepared glass.\n4. Express an orange zest twist over the drink and discard it. Garnish with dried coconut slices, preferably toasted.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Created by Simon Difford in March 2024 at The Clocktower in Rye, England, this stirred cocktail pairs blended Scotch with licorice-forward amaro and nutty coconut water. Expressed orange zest adds a bright citrus aroma.",
+    "source": "Raw text input",
+    "garnish": "Dried coconut slices, preferably toasted; express an orange zest twist over the drink and discard it.",
+    "abv": 20.95,
+    "tags": [
+        "Herbal",
+        "Bitter",
+        "Nutty",
+        "Citrusy",
+        "Sweet",
+        "Complex"
+    ],
+    "glass": "Lowball",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 2024,
+    "author": "Simon Difford",
+    "origin_bar": "The Clocktower, Rye",
+    "images": [
+        {
+            "uri": "file:///alchemystique.webp",
+            "sort": 1,
+            "placeholder_hash": "TzkKFwR/inZWlnliaGaXd3iIyEAGCnQB",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "blended-scotch-whisky",
+            "name": "Blended Scotch Whisky",
+            "sort": 1,
+            "amount": 45,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "amaro-lucano",
+            "name": "Amaro Lucano",
+            "sort": 2,
+            "amount": 30,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "coconut-water",
+            "name": "Coconut water",
+            "sort": 3,
+            "amount": 30,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

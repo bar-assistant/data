@@ -1,0 +1,34 @@
+{
+    "_id": "curry-turmeric-cordial",
+    "_parent_id": "cordials",
+    "name": "Curry-turmeric cordial",
+    "strength": 0,
+    "description": "A sweet, nonalcoholic cocktail cordial flavored with turmeric and a curry spice blend. It has an earthy turmeric note and a warm spice flavor that varies with the blend. It is used to sweeten and season sours, highballs, and nonalcoholic mixed drinks.\n\n### Curry-Turmeric Cordial\n\n- 3 quarts sugar\n- 2 quarts water\n- 4 tablespoons curry powder\n- 2 tablespoons turmeric powder\n\nCombine all ingredients in a saucepan over medium heat and stir until incorporated.",
+    "origin": null,
+    "color": "#d69221",
+    "category": "Sweeteners > Cordials",
+    "created_at": null,
+    "updated_at": null,
+    "images": [
+        {
+            "uri": "file:///curry-turmeric-cordial.webp",
+            "sort": 1,
+            "placeholder_hash": "3YuCDQI2jPZMkXuYlUeYQEYKBY1kh5lYhw",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredient_parts": [],
+    "prices": [],
+    "calculator_id": null,
+    "sugar_g_per_ml": null,
+    "acidity": null,
+    "distillery": null,
+    "units": null,
+    "taste_descriptors": [
+        "Complex",
+        "Earthy",
+        "Spicy",
+        "Sweet",
+        "Warming"
+    ]
+}

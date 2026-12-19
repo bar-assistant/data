@@ -25,11 +25,11 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "malty",
-        "complex",
-        "woody",
-        "warming",
-        "cereal",
-        "lingering finish"
+        "Cereal",
+        "Complex",
+        "Lingering finish",
+        "Malty",
+        "Warming",
+        "Woody"
     ]
 }

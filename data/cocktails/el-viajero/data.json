@@ -1,0 +1,104 @@
+{
+    "_id": "el-viajero",
+    "name": "El Viajero",
+    "instructions": "1. Pre-chill a coupe glass.\n2. Dust the side of the glass with coconut dust and prepare a lime zest twist.\n3. Throw all ingredients with ice, pouring back and forth between two tins.\n4. Strain into the chilled coupe and garnish with the lime zest twist.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "The Hungarian winner of Bacardí Legacy 2016 pairs light white rum and coconut water with sweet Pedro Ximénez sherry, bright lime, and chocolate bitters.",
+    "source": "Raw text input",
+    "garnish": "Coconut dust on the side of the glass and a lime zest twist",
+    "abv": 18.14,
+    "tags": [
+        "Citrusy",
+        "Sweet"
+    ],
+    "glass": null,
+    "method": null,
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 2016,
+    "author": "Norbert Schök",
+    "origin_bar": "Kollázs, Budapest",
+    "images": [
+        {
+            "uri": "file:///el-viajero.webp",
+            "sort": 1,
+            "placeholder_hash": "zigGFwIuiJdmdYdzege3aIeat5AmDHgB",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "light-rum",
+            "name": "Light Rum",
+            "sort": 1,
+            "amount": 45,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "coconut-water",
+            "name": "Coconut water",
+            "sort": 2,
+            "amount": 45,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "pedro-ximenez",
+            "name": "Pedro Ximénez",
+            "sort": 3,
+            "amount": 10,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lime-juice",
+            "name": "Lime juice",
+            "sort": 4,
+            "amount": 5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "simple-syrup",
+            "name": "Simple Syrup",
+            "sort": 5,
+            "amount": 2.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "angostura-cocoa-bitters",
+            "name": "Angostura cocoa bitters",
+            "sort": 6,
+            "amount": 4,
+            "units": "drop",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

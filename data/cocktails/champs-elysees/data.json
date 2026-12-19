@@ -1,0 +1,94 @@
+{
+    "_id": "champs-elysees",
+    "name": "Champs-Élysées",
+    "instructions": "1. Pre-chill a coupe glass and prepare a lemon zest twist.\n2. Shake all ingredients with ice, omitting the chilled water if using wet ice.\n3. Fine-strain into the chilled glass.\n4. Express the lemon zest twist over the cocktail and use it as the garnish.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "A Sidecar riff named after the Parisian avenue, combining Cognac, herbal Chartreuse, lemon, rich sugar syrup and aromatic bitters. Its first known recipe appeared in Nina Toye and Arthur H. Adair's 1925 book Drinks—Long and Short.",
+    "source": "Raw text input",
+    "garnish": "Lemon zest twist",
+    "abv": 20.94,
+    "tags": [
+        "Herbal",
+        "Citrusy",
+        "Sweet",
+        "Sour"
+    ],
+    "glass": "Nick and Nora",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 1925,
+    "author": "",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///champs-elysees.webp",
+            "sort": 1,
+            "placeholder_hash": "ixgGFwIEp4h5lXaXiBbXWJeVWNBHBIwC",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "cognac",
+            "name": "Cognac",
+            "sort": 1,
+            "amount": 45,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "green-chartreuse",
+            "name": "Green Chartreuse",
+            "sort": 2,
+            "amount": 10,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lemon-juice",
+            "name": "Lemon juice",
+            "sort": 3,
+            "amount": 20,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "simple-syrup",
+            "name": "Simple Syrup",
+            "sort": 4,
+            "amount": 15,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "angostura-aromatic-bitters",
+            "name": "Angostura aromatic bitters",
+            "sort": 5,
+            "amount": 1,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

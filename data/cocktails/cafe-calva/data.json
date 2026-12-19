@@ -1,0 +1,94 @@
+{
+    "_id": "cafe-calva",
+    "name": "Cafe Calva",
+    "instructions": "1. Add all ingredients to a shaker and hard shake with ice.\n2. Strain into a chilled coupe.\n3. Garnish with coffee beans.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "The Cafe Calva is an Espresso Martini cocktail recipe from Denver bar Mensano. It combines Calvados with coffee and Bénédictine liqueur.",
+    "source": "https://punchdrink.com/recipes/cafe-calva/",
+    "garnish": "coffee beans",
+    "abv": 18.56,
+    "tags": [
+        "Coffee",
+        "Sweet",
+        "Fruity",
+        "Herbal"
+    ],
+    "glass": "Coupe",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": "espresso-martini",
+    "year": null,
+    "author": "",
+    "origin_bar": "Mensano",
+    "images": [
+        {
+            "uri": "file:///cafe-calva.webp",
+            "sort": 1,
+            "placeholder_hash": "0CgODwJwmIdzW4iJd6dnWZiGhwylymAI",
+            "copyright": "Punch Staff | Rob Hoffman"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "apple-brandy",
+            "name": "Apple Brandy",
+            "sort": 1,
+            "amount": 1.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "such as Lemorton Calvados Selection",
+            "substitutes": []
+        },
+        {
+            "_id": "espresso",
+            "name": "Espresso",
+            "sort": 2,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "coffee-liqueur",
+            "name": "Coffee liqueur",
+            "sort": 3,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "such as Mr Black",
+            "substitutes": []
+        },
+        {
+            "_id": "benedictine",
+            "name": "Bénédictine",
+            "sort": 4,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "demerara-syrup",
+            "name": "Demerara Syrup",
+            "sort": 5,
+            "amount": 0.38,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "2:1, sugar to water",
+            "substitutes": []
+        }
+    ]
+}

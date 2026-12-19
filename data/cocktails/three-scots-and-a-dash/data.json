@@ -1,0 +1,120 @@
+{
+    "_id": "three-scots-and-a-dash",
+    "name": "Three Scots and a Dash",
+    "instructions": "1. Combine all ingredients in a mixing tin and shake with ice.\n2. Pour all contents into a tall tiki mug.\n3. Garnish with three cherries pinned to a pineapple spear.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "This cocktail recipe, a spin on Three Dots and a Dash, was launched as part the Sunken Hundred Club and uses Scotch instead of rum.",
+    "source": "https://punchdrink.com/recipes/three-scots-and-a-dash/",
+    "garnish": "three cherries pinned to a pineapple spear",
+    "abv": 19.15,
+    "tags": [
+        "Smokey",
+        "Tropical",
+        "Sweet",
+        "Citrusy",
+        "Spicy",
+        "Tiki"
+    ],
+    "glass": "Tiki",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Zac Overman",
+    "origin_bar": "Fort Defiance",
+    "images": [
+        {
+            "uri": "file:///three-scots-and-a-dash.webp",
+            "sort": 1,
+            "placeholder_hash": "XnoGFwT5BGlmc2tsZ6iLeYdlt/V2BUsG",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "blended-scotch-whisky",
+            "name": "Blended Scotch Whisky",
+            "sort": 1,
+            "amount": 1.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "drambuie",
+            "name": "Drambuie",
+            "sort": 2,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "islay-scotch-whiskey",
+            "name": "Islay Scotch Whiskey",
+            "sort": 3,
+            "amount": 0.25,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "preferably Laphroaig",
+            "substitutes": []
+        },
+        {
+            "_id": "lemon-juice",
+            "name": "Lemon juice",
+            "sort": 4,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "passionfruit-syrup",
+            "name": "Passionfruit syrup",
+            "sort": 5,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "1:1, passionfruit puree:simple syrup",
+            "substitutes": []
+        },
+        {
+            "_id": "honey-syrup",
+            "name": "Honey Syrup",
+            "sort": 6,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "2:1, honey:water",
+            "substitutes": []
+        },
+        {
+            "_id": "allspice-dram",
+            "name": "Allspice dram",
+            "sort": 7,
+            "amount": 1,
+            "units": "barspoon",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

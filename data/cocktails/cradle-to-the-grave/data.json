@@ -1,0 +1,96 @@
+{
+    "_id": "cradle-to-the-grave",
+    "name": "Cradle to The Grave",
+    "instructions": "1. Combine all ingredients in a mixing glass over ice and stir until chilled.\n2. Strain into a chilled cocktail glass.\n3. Garnish with grated nutmeg.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Inspired by a trip to Jamaica and its abundance of allspice trees, Mary Palac created this rich stirred cocktail recipe.",
+    "source": "https://punchdrink.com/recipes/cradle-to-the-grave/",
+    "garnish": "grated nutmeg",
+    "abv": 25.27,
+    "tags": [
+        "Spicy",
+        "Bitter",
+        "Nutty",
+        "rich",
+        "Complex",
+        "spirit-forward"
+    ],
+    "glass": "Coupe",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Mary Palac",
+    "origin_bar": "Paper Plane",
+    "images": [
+        {
+            "uri": "file:///cradle-to-the-grave.webp",
+            "sort": 1,
+            "placeholder_hash": "4XkSFwaGd3eQeHdndqd4iIiH6PGGLH8H",
+            "copyright": "Punch Staff"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "brown-rum",
+            "name": "Brown Rum",
+            "sort": 1,
+            "amount": 1.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "preferably Appleton",
+            "substitutes": []
+        },
+        {
+            "_id": "cynar",
+            "name": "Cynar",
+            "sort": 2,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "oloroso",
+            "name": "Oloroso",
+            "sort": 3,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "allspice-dram",
+            "name": "Allspice dram",
+            "sort": 4,
+            "amount": 0.25,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "saline-solution",
+            "name": "Saline solution",
+            "sort": 5,
+            "amount": 2,
+            "units": "drops",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

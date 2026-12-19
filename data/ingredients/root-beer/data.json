@@ -1,12 +1,12 @@
 {
     "_id": "root-beer",
-    "_parent_id": "beverages",
+    "_parent_id": "beverages-sodas",
     "name": "Root beer",
     "strength": 0,
     "description": "Root beer is a sweet North American soft drink traditionally made using the root bark of the sassafras tree Sassafras albidum or the vine of Smilax ornata (known as sarsaparilla, also used to make a soft drink, sarsaparilla) as the primary flavor. Root beer is typically, but not exclusively, non-alcoholic, caffeine-free, sweet, and carbonated. Like cola, it usually has a thick and foamy head. A well-known use is to add vanilla ice cream to make a root beer float.",
     "origin": "North America",
     "color": "#492f14",
-    "category": "Beverages",
+    "category": "Beverages & Sodas",
     "created_at": null,
     "updated_at": null,
     "images": [
@@ -25,12 +25,12 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "sweet",
-        "herbal",
-        "complex",
-        "earthy",
-        "woody",
-        "medicinal",
-        "refreshing"
+        "Complex",
+        "Earthy",
+        "Herbal",
+        "Medicinal",
+        "Refreshing",
+        "Sweet",
+        "Woody"
     ]
 }

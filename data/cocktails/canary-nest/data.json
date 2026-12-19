@@ -1,0 +1,108 @@
+{
+    "_id": "canary-nest",
+    "name": "Canary Nest",
+    "instructions": "1. Combine all ingredients in a mixing tin and whip with pebble ice or crushed ice.\n2. Pour into a glass of your choosing.\n3. Garnish with grated cinnamon and an orange slice.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Claire Sprouse recommends using an off dry riesling in her friesling cocktail.recipe, which skews richer and spicier.",
+    "source": "https://punchdrink.com/recipes/canary-nest/",
+    "garnish": "grated cinnamon and an orange slice.",
+    "abv": 12.8,
+    "tags": [
+        "Citrusy",
+        "Fruity",
+        "Sweet",
+        "Spicy",
+        "Wine",
+        "Complex"
+    ],
+    "glass": "Lowball",
+    "method": null,
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Claire Sprouse",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///canary-nest.webp",
+            "sort": 1,
+            "placeholder_hash": "KEoGNwb+dpbEVJjUqTebd1aIaVBHBXUE",
+            "copyright": "AI (gemini)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "sweet-vermouth",
+            "name": "Sweet Vermouth",
+            "sort": 1,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "preferably Lo-Fi",
+            "substitutes": []
+        },
+        {
+            "_id": "pear-brandy",
+            "name": "Pear Brandy",
+            "sort": 2,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "preferably St. George",
+            "substitutes": []
+        },
+        {
+            "_id": "white-wine",
+            "name": "White wine",
+            "sort": 3,
+            "amount": 2,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "off-dry riesling",
+            "substitutes": []
+        },
+        {
+            "_id": "orange-juice",
+            "name": "Orange juice",
+            "sort": 4,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lemon-juice",
+            "name": "Lemon juice",
+            "sort": 5,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "cinnamon-syrup",
+            "name": "Cinnamon syrup",
+            "sort": 6,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

@@ -1,12 +1,12 @@
 {
     "_id": "coconut-water",
-    "_parent_id": "beverages",
+    "_parent_id": "beverages-sodas",
     "name": "Coconut water",
     "strength": 0,
     "description": "Coconut water (also coconut juice) is the clear liquid inside young coconuts (fruits of the coconut palm).",
     "origin": "Indonesia",
     "color": "#f5f3ef",
-    "category": "Beverages",
+    "category": "Beverages & Sodas",
     "created_at": null,
     "updated_at": null,
     "images": [
@@ -25,10 +25,10 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "tropical",
-        "refreshing",
-        "light body",
-        "sweet",
-        "fruity"
+        "Fruity",
+        "Light body",
+        "Refreshing",
+        "Sweet",
+        "Tropical"
     ]
 }

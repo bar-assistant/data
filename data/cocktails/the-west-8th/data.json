@@ -8,14 +8,20 @@
     "source": "https://imbibemagazine.com/recipe/southside-cocktail-riff-the-west-8th/",
     "garnish": null,
     "abv": 12.8,
-    "tags": [],
+    "tags": [
+        "Citrusy",
+        "Sour",
+        "Minty",
+        "Sweet",
+        "Refreshing"
+    ],
     "glass": "Coupe",
     "method": "Shake",
     "utensils": [],
     "parent_cocktail_id": null,
     "year": null,
-    "author": null,
-    "origin_bar": null,
+    "author": "Zack Berger",
+    "origin_bar": "",
     "images": [
         {
             "uri": "file:///the-west-8th.webp",

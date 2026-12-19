@@ -25,9 +25,9 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "complex",
-        "fruity",
-        "nutty",
-        "full body"
+        "Complex",
+        "Fruity",
+        "Full body",
+        "Nutty"
     ]
 }

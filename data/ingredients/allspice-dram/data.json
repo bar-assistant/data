@@ -25,10 +25,10 @@
     "distillery": null,
     "units": "barspoon",
     "taste_descriptors": [
-        "clove",
-        "sweet",
-        "spicy",
-        "warming",
-        "complex"
+        "Clove",
+        "Complex",
+        "Spicy",
+        "Sweet",
+        "Warming"
     ]
 }

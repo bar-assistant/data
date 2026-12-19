@@ -22,8 +22,8 @@
     "utensils": [],
     "parent_cocktail_id": null,
     "year": null,
-    "author": null,
-    "origin_bar": null,
+    "author": "Martin Cate",
+    "origin_bar": "Smuggler’s Cove",
     "images": [
         {
             "uri": "file:///norwegian-paralysis.webp",

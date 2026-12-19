@@ -1,0 +1,96 @@
+{
+    "_id": "tunnel-vision",
+    "name": "Tunnel Vision",
+    "instructions": "1. Combine the vermouth, eau de vie, lime juice, simple syrup, and absinthe in a cocktail shaker.\n2. Add ice and shake until chilled.\n3. Strain into a Collins glass over ice and add the garnish.\n\n### Basil-Infused Dolin Blanc Vermouth:\n\nAdd 4 to 6 basil leaves to a half bottle, or 8 to 10 leaves to a full 750 ml bottle of Dolin Blanc vermouth. Let infuse for 2 hours, strain, and rebottle. If you don&rsquo;t have time for infusing, gently muddle 4 to 6 basil leaves into the simple syrup.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "The Tunnel Vision cocktail recipe is simultaneously refreshing and savory, achieved with herb-infused vermouth and high-proof pear eau de vie.",
+    "source": "https://punchdrink.com/recipes/tunnel-vision/",
+    "garnish": "basil and lime wheel",
+    "abv": 13.21,
+    "tags": [
+        "Herbal",
+        "Citrusy",
+        "Savory",
+        "Sweet",
+        "Refreshing",
+        "Fruity"
+    ],
+    "glass": null,
+    "method": "Muddle",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Alex Day",
+    "origin_bar": "Death & Co.",
+    "images": [
+        {
+            "uri": "file:///tunnel-vision.webp",
+            "sort": 1,
+            "placeholder_hash": "ILcNLwgHp4iIind1d5iXeId4iFCnGHAI",
+            "copyright": "Punch Staff | Dylan + Jeni"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "vermouth-bianco",
+            "name": "Vermouth Bianco",
+            "sort": 1,
+            "amount": 2,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "Basil-infused",
+            "substitutes": []
+        },
+        {
+            "_id": "pear-brandy",
+            "name": "Pear Brandy",
+            "sort": 2,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lime-juice",
+            "name": "Lime juice",
+            "sort": 3,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "simple-syrup",
+            "name": "Simple Syrup",
+            "sort": 4,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "absinthe",
+            "name": "Absinthe",
+            "sort": 5,
+            "amount": 2,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

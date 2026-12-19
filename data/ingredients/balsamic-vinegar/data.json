@@ -25,12 +25,12 @@
     "distillery": null,
     "units": "drops",
     "taste_descriptors": [
-        "sour",
-        "complex",
-        "caramel",
-        "fruity",
-        "sweet",
-        "woody",
-        "full body"
+        "Caramel",
+        "Complex",
+        "Fruity",
+        "Full body",
+        "Sour",
+        "Sweet",
+        "Woody"
     ]
 }

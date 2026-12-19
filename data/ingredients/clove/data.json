@@ -1,12 +1,12 @@
 {
     "_id": "clove",
-    "_parent_id": "spices",
+    "_parent_id": "spices-seasonings",
     "name": "Clove",
     "strength": 0,
     "description": "The spice, cloves, is known for its warm, sweet, and aromatic flavor with a hint of spiciness. It has a strong, pungent aroma and is used in both culinary and medicinal applications. Cloves are often used in spice blends, such as pumpkin pie spice and garam masala, and are a key ingredient in many cuisines.",
     "origin": "Indonesia",
     "color": "#782803",
-    "category": "Spices",
+    "category": "Spices & Seasonings",
     "created_at": null,
     "updated_at": null,
     "images": [
@@ -25,11 +25,11 @@
     "distillery": null,
     "units": "whole",
     "taste_descriptors": [
-        "clove",
-        "warming",
-        "sweet",
-        "spicy",
-        "complex",
-        "peppery"
+        "Clove",
+        "Complex",
+        "Peppery",
+        "Spicy",
+        "Sweet",
+        "Warming"
     ]
 }

@@ -25,12 +25,12 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "fruity",
-        "refreshing",
-        "floral",
-        "bitter",
-        "light body",
-        "sweet",
-        "complex"
+        "Bitter",
+        "Complex",
+        "Floral",
+        "Fruity",
+        "Light body",
+        "Refreshing",
+        "Sweet"
     ]
 }

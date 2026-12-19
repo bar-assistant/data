@@ -17,12 +17,12 @@
     "utensils": [],
     "parent_cocktail_id": null,
     "year": null,
-    "author": null,
-    "origin_bar": null,
+    "author": "Chris Yamka",
+    "origin_bar": "",
     "images": [
         {
             "uri": "file:///amoxicillin.webp",
-            "sort": 0,
+            "sort": 1,
             "placeholder_hash": "p2sKLwKTpJifl2ZohpeZWGWIV2AoN6AB",
             "copyright": "Punch Staff | Lizzie Munro"
         }

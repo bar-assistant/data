@@ -1,0 +1,83 @@
+{
+    "_id": "moment-in-the-sun",
+    "name": "Moment in the Sun",
+    "instructions": "1. Add all of the ingredients to a shaker with ice.\n2. Shake to chill and strain over ice into a glass.\n3. Garnish.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Sean Hoard had created this autumnal apple brandy cocktail for Teardrop Lounge when he managed the Portland, Oregon, bar back in 2015. \"Laird’s plays so beautifully with the mezcal, enhancing the supple vegetal notes while letting the bright apple notes shine,\" says Teardrop owner Daniel Shoemaker.",
+    "source": "https://imbibemagazine.com/recipe/moment-in-the-sun-apple-brandy-cocktail/",
+    "garnish": "Lemon wheel",
+    "abv": 18.29,
+    "tags": [
+        "Fruity",
+        "Smokey",
+        "Citrusy",
+        "Sour",
+        "Sweet"
+    ],
+    "glass": "Lowball",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 2015,
+    "author": "Sean Hoard",
+    "origin_bar": "Teardrop Lounge",
+    "images": [
+        {
+            "uri": "file:///moment-in-the-sun.webp",
+            "sort": 1,
+            "placeholder_hash": "6RgOJwKbiXeBh4ewZ1iHSHhnx2AHDHQA",
+            "copyright": "Imbibe Magazine"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "apple-brandy",
+            "name": "Apple Brandy",
+            "sort": 1,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "mezcal",
+            "name": "Mezcal",
+            "sort": 2,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "honey-syrup",
+            "name": "Honey Syrup",
+            "sort": 3,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lemon-juice",
+            "name": "Lemon juice",
+            "sort": 4,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

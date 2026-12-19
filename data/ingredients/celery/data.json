@@ -25,9 +25,9 @@
     "distillery": null,
     "units": "stalk",
     "taste_descriptors": [
-        "crisp",
-        "vegetal",
-        "refreshing",
-        "light body"
+        "Crisp",
+        "Light body",
+        "Refreshing",
+        "Vegetal"
     ]
 }

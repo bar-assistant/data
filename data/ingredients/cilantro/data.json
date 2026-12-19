@@ -25,9 +25,9 @@
     "distillery": null,
     "units": "stalks",
     "taste_descriptors": [
-        "citrusy",
-        "herbal",
-        "herbaceous",
-        "funky"
+        "Citrusy",
+        "Funky",
+        "Herbaceous",
+        "Herbal"
     ]
 }

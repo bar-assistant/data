@@ -17,8 +17,8 @@
     "utensils": [],
     "parent_cocktail_id": null,
     "year": null,
-    "author": null,
-    "origin_bar": null,
+    "author": "J.M. Hirsch",
+    "origin_bar": "",
     "images": [
         {
             "uri": "file:///tequila-spritz.webp",

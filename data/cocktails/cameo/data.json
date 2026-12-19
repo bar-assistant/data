@@ -1,0 +1,107 @@
+{
+    "_id": "cameo",
+    "name": "Cameo",
+    "instructions": "1. Combine all ingredients in a mixing glass over ice and stir until chilled.\n2. Strain into a small rocks glass.\n3. Garnish with an apple slice.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "This cocktail recipe demonstrates the pan-seasonal appeal of cachaça, complementing the flavor of apple brandy with Avuá Amburana.",
+    "source": "https://punchdrink.com/recipes/cameo/",
+    "garnish": "apple slice",
+    "abv": 26.97,
+    "tags": [
+        "Fruity",
+        "Herbal",
+        "Sweet",
+        "Bitter",
+        "Complex"
+    ],
+    "glass": "Lowball",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Pietro Collina",
+    "origin_bar": "The NoMad Bar",
+    "images": [
+        {
+            "uri": "file:///cameo.webp",
+            "sort": 1,
+            "placeholder_hash": "zRgGFwJab5Rph4lzaDm3JcqISGBXBWUE",
+            "copyright": "AI (gemini)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "apple-brandy",
+            "name": "Apple Brandy",
+            "sort": 1,
+            "amount": 1.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "preferably Lairds 7 1/2 Year",
+            "substitutes": []
+        },
+        {
+            "_id": "cachaca",
+            "name": "Cachaça",
+            "sort": 2,
+            "amount": 0.25,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "preferably Avua Amburana",
+            "substitutes": []
+        },
+        {
+            "_id": "yellow-chartreuse",
+            "name": "Yellow Chartreuse",
+            "sort": 3,
+            "amount": 0.25,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "pear-brandy",
+            "name": "Pear Brandy",
+            "sort": 4,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "preferably Clear Creek",
+            "substitutes": []
+        },
+        {
+            "_id": "sweet-vermouth",
+            "name": "Sweet Vermouth",
+            "sort": 5,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "preferably Cocchi Vermouth di Torino",
+            "substitutes": []
+        },
+        {
+            "_id": "cocchi-aperitivo-americano",
+            "name": "Cocchi Aperitivo Americano",
+            "sort": 6,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

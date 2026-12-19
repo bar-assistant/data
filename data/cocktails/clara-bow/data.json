@@ -1,0 +1,102 @@
+{
+    "_id": "clara-bow",
+    "name": "Clara Bow",
+    "instructions": "1. Add the bourbon, lemon juice, grenadine, elderflower liqueur, and mint leaves to a shaker with ice.\n2. Shake hard until cold.\n3. Double-strain through a cocktail strainer and a fine-mesh strainer into a chilled coupe.\n4. Garnish with a fresh mint sprig.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Inspired by the New York Sour and Prohibition-era speakeasies, this modern bourbon cocktail pairs tart lemon and pomegranate grenadine with floral elderflower liqueur and fresh mint.",
+    "source": "https://www.masterclass.com/articles/lynnette-marreros-clara-bow-cocktail-recipe",
+    "garnish": "Fresh mint sprig",
+    "abv": 17.23,
+    "tags": [
+        "Citrusy",
+        "Floral",
+        "Minty",
+        "Sour"
+    ],
+    "glass": "Coupe",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Lynnette Marrero",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///clara-bow.webp",
+            "sort": 1,
+            "placeholder_hash": "IHoGDwRKuaShpmlfs2V2iYZzWvZKOawA",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "bourbon-whiskey",
+            "name": "Bourbon Whiskey",
+            "sort": 1,
+            "amount": 1.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": [
+                {
+                    "_id": "rye-whiskey",
+                    "name": "Rye whiskey",
+                    "amount": null,
+                    "units": null,
+                    "amount_max": null
+                }
+            ]
+        },
+        {
+            "_id": "lemon-juice",
+            "name": "Lemon juice",
+            "sort": 2,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "grenadine-syrup",
+            "name": "Grenadine Syrup",
+            "sort": 3,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "st-germain",
+            "name": "St-Germain",
+            "sort": 4,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "mint",
+            "name": "Mint",
+            "sort": 5,
+            "amount": 5,
+            "units": "leaves",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": 6,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

@@ -17,9 +17,9 @@
     "method": "Shake",
     "utensils": [],
     "parent_cocktail_id": null,
-    "year": null,
-    "author": null,
-    "origin_bar": null,
+    "year": 1948,
+    "author": "David A. Embury",
+    "origin_bar": "",
     "images": [
         {
             "uri": "file:///army-navy.webp",

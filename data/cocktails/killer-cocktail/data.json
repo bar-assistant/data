@@ -1,0 +1,95 @@
+{
+    "_id": "killer-cocktail",
+    "name": "Killer Cocktail",
+    "instructions": "1. Pre-chill an Old-fashioned glass.\n2. Cut a lemon zest twist into a shark-fin shape.\n3. Shake all ingredients with ice.\n4. Strain into the glass filled with crushed ice.\n5. Express the lemon zest over the cocktail and place it as garnish.\n6. Add drops of cranberry bitters or grenadine to the lemon twist for a bloody shark-attack effect.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Adapted from a recipe by Tess Posthumus that won the 2013 international Disaronno Mixing Star finals, this Jaws-inspired cocktail combines amaretto, gin, red bitter liqueur, passion fruit syrup and fresh lemon juice, served over crushed ice.",
+    "source": "Raw text input",
+    "garnish": "Shark-fin-shaped lemon zest twist with drops of cranberry bitters or grenadine",
+    "abv": 16.19,
+    "tags": [
+        "Sweet",
+        "Sour",
+        "Bitter",
+        "Fruity",
+        "Citrusy"
+    ],
+    "glass": null,
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 2013,
+    "author": "Tess Posthumus",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///killer-cocktail.webp",
+            "sort": 1,
+            "placeholder_hash": "a1kOLwz7Zmh8ZomJhXeWd3h4eHA3B3YD",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "amaretto",
+            "name": "Amaretto",
+            "sort": 1,
+            "amount": 45,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "gin",
+            "name": "Gin",
+            "sort": 2,
+            "amount": 30,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "campari",
+            "name": "Campari",
+            "sort": 3,
+            "amount": 10,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "passionfruit-syrup",
+            "name": "Passionfruit syrup",
+            "sort": 4,
+            "amount": 10,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lemon-juice",
+            "name": "Lemon juice",
+            "sort": 5,
+            "amount": 30,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

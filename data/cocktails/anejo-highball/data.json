@@ -1,0 +1,94 @@
+{
+    "_id": "anejo-highball",
+    "name": "Anejo highball",
+    "instructions": "1. Add the rum, orange curaçao, lime juice and bitters to a cocktail shaker with ice and shake well\n2. Strain into a highball glass with ice and half the ginger beer, then top up with the rest of the ginger beer\n3. Garnish with a couple of slices of orange or lime, and serve",
+    "created_at": null,
+    "updated_at": null,
+    "description": "The Anejo highball is a rum-forward long drink that sits in the highball family: bright citrus, a touch of liqueur sweetness, and a lively ginger beer lift. It doesn’t have a widely agreed origin story in the way some famous highballs do, but it fits the modern taste for tall, refreshing serves that keep the base spirit in focus while adding sparkle and spice. You’ll find white rum brings a clean, lightly sweet backbone, while orange liqueur adds a rounded citrus sweetness that softens the edges. Lime juice cuts through with a sharp, zesty snap, keeping the drink crisp rather than cloying. Ginger beer stretches everything out with effervescence and a warming ginger bite, and a dash of aromatic bitters ties the citrus and spice together with a subtle, dry, perfumed finish. Serve it when you want something easy-drinking but not bland: it’s bright enough for sunny afternoons and structured enough for early-evening sipping. If you like citrusy highballs with a gingery kick—and you want rum to stay clearly in the driver’s seat—this is a natural fit for you.",
+    "source": "https://makemeacocktail.com/en/cocktail/8602/anejo-highball",
+    "garnish": null,
+    "abv": 13.18,
+    "tags": [
+        "Citrusy",
+        "Spicy",
+        "Sweet",
+        "Sour"
+    ],
+    "glass": null,
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Dale DeGroff",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///anejo-highball.webp",
+            "sort": 1,
+            "placeholder_hash": "XkoKFwJOu3iFiXhwqmiJWJaX13kLiKAA",
+            "copyright": "Make Me a Cocktail"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "light-rum",
+            "name": "Light Rum",
+            "sort": 1,
+            "amount": 45,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "orange-curacao",
+            "name": "Orange Curaçao",
+            "sort": 2,
+            "amount": 15,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lime-juice",
+            "name": "Lime juice",
+            "sort": 3,
+            "amount": 7.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "ginger-beer",
+            "name": "Ginger beer",
+            "sort": 4,
+            "amount": 60,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "angostura-aromatic-bitters",
+            "name": "Angostura aromatic bitters",
+            "sort": 5,
+            "amount": 0,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

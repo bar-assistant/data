@@ -1,0 +1,34 @@
+{
+    "_id": "sesame-oil",
+    "_parent_id": null,
+    "name": "Sesame oil",
+    "strength": 0,
+    "description": "A culinary oil pressed from sesame seeds, used in small amounts as a flavoring rather than as a base ingredient. It is commonly available in untoasted and toasted forms; toasted sesame oil has a strong nutty, roasted aroma and is used sparingly in cocktails and other applications.",
+    "origin": null,
+    "color": "#b8860b",
+    "category": null,
+    "created_at": null,
+    "updated_at": null,
+    "images": [
+        {
+            "uri": "file:///sesame-oil.webp",
+            "sort": 1,
+            "placeholder_hash": "3nuCFQJGSPaPcnuVd3WAcwcoB5iGiIZ4eA",
+            "copyright": "AI"
+        }
+    ],
+    "ingredient_parts": [],
+    "prices": [],
+    "calculator_id": null,
+    "sugar_g_per_ml": null,
+    "acidity": null,
+    "distillery": null,
+    "units": null,
+    "taste_descriptors": [
+        "Complex",
+        "Light body",
+        "Nutty",
+        "Roasty",
+        "Toasty"
+    ]
+}

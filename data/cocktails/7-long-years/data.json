@@ -1,0 +1,108 @@
+{
+    "_id": "7-long-years",
+    "name": "7 Long Years",
+    "instructions": "1. Add all of the ingredients to a shaker with ice and shake hard.\n2. Strain over a large ice cube.\n3. Garnish.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "For his take on the spicy margarita, David Muhs, co-owner and head bartender of New York City's Monkey Thief, rounds out the sweet and spicy flavors of pineapple and green chile with the savory depth of sesame. \"The beauty of this cocktail is that it’s familiar enough to appeal to any margarita lover, yet unique enough to stand out,\" he says.",
+    "source": "https://imbibemagazine.com/recipe/7-long-years-a-savory-margarita/",
+    "garnish": "Black sesame seeds",
+    "abv": 15.06,
+    "tags": [
+        "Spicy",
+        "Sweet",
+        "Sour",
+        "Fruity",
+        "Savory",
+        "Nutty"
+    ],
+    "glass": "Lowball",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "David Muhs",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///7-long-years.webp",
+            "sort": 1,
+            "placeholder_hash": "UggSDwB1hpiVhXdwiWiZl4d5eXQIVoQA",
+            "copyright": "Imbibe Magazine | Alex Staniloff"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "tequila-blanco",
+            "name": "Tequila Blanco",
+            "sort": 1,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "ancho-reyes",
+            "name": "Ancho Reyes",
+            "sort": 2,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "Ancho Reyes Verde",
+            "substitutes": []
+        },
+        {
+            "_id": "pineapple-juice",
+            "name": "Pineapple juice",
+            "sort": 3,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lime-juice",
+            "name": "Lime juice",
+            "sort": 4,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "agave-syrup",
+            "name": "Agave Syrup",
+            "sort": 5,
+            "amount": 22.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "sesame-oil",
+            "name": "Sesame oil",
+            "sort": 6,
+            "amount": 7,
+            "units": "drops",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "Toasted",
+            "substitutes": []
+        }
+    ]
+}

@@ -6,7 +6,7 @@
     "description": "Fruit syrup made from pomegranates.",
     "origin": "Worldwide",
     "color": "#bb0014",
-    "category": "Syrups",
+    "category": "Sweeteners > Syrups",
     "created_at": null,
     "updated_at": null,
     "images": [
@@ -25,7 +25,7 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "sweet",
-        "fruity"
+        "Fruity",
+        "Sweet"
     ]
 }

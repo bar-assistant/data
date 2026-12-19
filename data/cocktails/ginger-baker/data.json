@@ -1,0 +1,143 @@
+{
+    "_id": "ginger-baker",
+    "name": "Ginger Baker",
+    "instructions": "1. Add all of the ingredients to a shaker.\n2. Dry shake to incorporate the egg white with the liquid.\n3. Add ice and shake.\n4. Fine strain over a large 2&#215;2 block ice if you have it. Regular ice can work but the slower dilution of the large ice plus the straight layer for the grated gingersnap to sit is ideal.\n5. Let the drink settle after 10 seconds.\n6. Grate the Gingersnap over the egg foam.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "\"[Bartender Emre Sisman] set out with the goal of making a cocktail that tastes tantamount to a gingersnap cookie,\" says Tim Sweeney, bar manager and partner of Pebble Bar. \"And he more than succeeded.\" What seems to have roots in classics—such as the Amaretto Sour, Penicillin, and Dark & Stormy—is wholly unique and evocative of the holidays. He adds that using Cruzan blackstrap rum with its particular licorice and molasses notes are \"imperative for the drink to have its desired effect.\"",
+    "source": "https://imbibemagazine.com/recipe/ginger-baker-gingersnap-cocktail/",
+    "garnish": "Grated gingersnap cookie or grated nutmeg",
+    "abv": 22.06,
+    "tags": [
+        "Spicy",
+        "Sweet",
+        "Coffee",
+        "Nutty",
+        "Creamy"
+    ],
+    "glass": "Lowball",
+    "method": "Layer",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Emre Sisman",
+    "origin_bar": "Pebble Bar",
+    "images": [
+        {
+            "uri": "file:///ginger-baker.webp",
+            "sort": 1,
+            "placeholder_hash": "jhgKFwQjiJe0Z4hgiii3mGd6aCEKBpIF",
+            "copyright": "Imbibe Magazine | Melissa Robotti"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "dark-rum",
+            "name": "Dark Rum",
+            "sort": 1,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "Blackstrap rum",
+            "substitutes": []
+        },
+        {
+            "_id": "rye-whiskey",
+            "name": "Rye whiskey",
+            "sort": 2,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "amaretto",
+            "name": "Amaretto",
+            "sort": 3,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "cold-brew-coffee",
+            "name": "Cold brew coffee",
+            "sort": 4,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lemon-juice",
+            "name": "Lemon juice",
+            "sort": 5,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "ginger-syrup",
+            "name": "Ginger syrup",
+            "sort": 6,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "angostura-aromatic-bitters",
+            "name": "Angostura aromatic bitters",
+            "sort": 7,
+            "amount": 2,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "saline-solution",
+            "name": "Saline solution",
+            "sort": 8,
+            "amount": 1,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "egg-white",
+            "name": "Egg White",
+            "sort": 9,
+            "amount": 1,
+            "units": "whole",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "pasteurized if you like",
+            "substitutes": []
+        }
+    ]
+}

@@ -12,9 +12,9 @@
     "images": [
         {
             "uri": "file:///tea.webp",
-            "sort": 0,
-            "placeholder_hash": "rDiKFQQs14iMdI9EVwhzgzAHGDiGhoGXCA",
-            "copyright": ""
+            "sort": 1,
+            "placeholder_hash": "1lmGDQI2hJx/gpgnSFF/QOcHF3l0iHCpaA",
+            "copyright": "AI (openai)"
         }
     ],
     "ingredient_parts": [],
@@ -25,12 +25,12 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "complex",
-        "earthy",
-        "astringent",
-        "floral",
-        "bitter",
-        "balanced",
-        "herbal"
+        "Astringent",
+        "Balanced",
+        "Bitter",
+        "Complex",
+        "Earthy",
+        "Floral",
+        "Herbal"
     ]
 }

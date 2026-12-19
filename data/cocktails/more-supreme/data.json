@@ -8,18 +8,25 @@
     "source": "https://punchdrink.com/recipes/more-supreme/",
     "garnish": "freshly cracked black pepper",
     "abv": 21.67,
-    "tags": [],
+    "tags": [
+        "Citrusy",
+        "Sour",
+        "Herbal",
+        "Bitter",
+        "Sweet",
+        "Spicy"
+    ],
     "glass": "Coupe",
     "method": "Shake",
     "utensils": [],
     "parent_cocktail_id": null,
     "year": null,
-    "author": null,
-    "origin_bar": null,
+    "author": "Alec Bales",
+    "origin_bar": "",
     "images": [
         {
             "uri": "file:///more-supreme.webp",
-            "sort": 0,
+            "sort": 1,
             "placeholder_hash": "zCgKFwIEt5dsdniHeia4J7d5Z2BHBoAE",
             "copyright": "Punch Staff | Angie Webb"
         }

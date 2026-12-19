@@ -25,10 +25,10 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "complex",
-        "woody",
-        "toasty",
-        "full body",
-        "lingering finish"
+        "Complex",
+        "Full body",
+        "Lingering finish",
+        "Toasty",
+        "Woody"
     ]
 }

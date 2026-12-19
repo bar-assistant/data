@@ -25,12 +25,12 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "smoky",
-        "complex",
-        "lingering finish",
-        "medicinal",
-        "full body",
-        "funky",
-        "warming"
+        "Complex",
+        "Full body",
+        "Funky",
+        "Lingering finish",
+        "Medicinal",
+        "Smoky",
+        "Warming"
     ]
 }

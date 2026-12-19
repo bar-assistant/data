@@ -25,11 +25,11 @@
     "distillery": "Jan Becher",
     "units": "ml",
     "taste_descriptors": [
-        "herbal",
-        "bitter",
-        "spicy",
-        "herbaceous",
-        "complex",
-        "warming"
+        "Bitter",
+        "Complex",
+        "Herbaceous",
+        "Herbal",
+        "Spicy",
+        "Warming"
     ]
 }

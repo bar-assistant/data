@@ -25,12 +25,12 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "spicy",
-        "peppery",
-        "warming",
-        "roasty",
-        "vegetal",
-        "earthy",
-        "toasty"
+        "Earthy",
+        "Peppery",
+        "Roasty",
+        "Spicy",
+        "Toasty",
+        "Vegetal",
+        "Warming"
     ]
 }

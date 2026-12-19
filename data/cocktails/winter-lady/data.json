@@ -1,0 +1,96 @@
+{
+    "_id": "winter-lady",
+    "name": "Winter Lady",
+    "instructions": "1. Combine all ingredients except for the beer in a cocktail shaker.\n2. Shake and strain into a double Old-Fashioned glass over ice.\n3. Top with beer foam.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "A riff on a traditional flip cocktail recipe, the spicy Winter Lady gets its frothy texture not from egg white, but from a beer foam topper.",
+    "source": "https://punchdrink.com/recipes/winter-lady/",
+    "garnish": "To make the beer foam, pour out one third of a 12-ounce bottle of Hefeweizen beer and swirl the bottle until there&#039;s a thick head. Use the foam to top the drink, mimicking the frothy texture of a flip.",
+    "abv": 21.08,
+    "tags": [
+        "Spicy",
+        "Citrusy",
+        "Sweet",
+        "Sour",
+        "frothy",
+        "Winter"
+    ],
+    "glass": "Lowball",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Matthew Schrage",
+    "origin_bar": "Highball Lounge",
+    "images": [
+        {
+            "uri": "file:///winter-lady.webp",
+            "sort": 1,
+            "placeholder_hash": "HmoKFwI3dpgkholomQe2eol5SXAWAnkB",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "ginger-syrup",
+            "name": "Ginger syrup",
+            "sort": 1,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lemon-juice",
+            "name": "Lemon juice",
+            "sort": 2,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "allspice-dram",
+            "name": "Allspice dram",
+            "sort": 3,
+            "amount": 0.25,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "preferably St. Elizabeth",
+            "substitutes": []
+        },
+        {
+            "_id": "dry-curacao",
+            "name": "Dry Curaçao",
+            "sort": 4,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "preferably Pierre Ferrand",
+            "substitutes": []
+        },
+        {
+            "_id": "cognac",
+            "name": "Cognac",
+            "sort": 5,
+            "amount": 1.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "preferably Pierre Ferrand 1840",
+            "substitutes": []
+        }
+    ]
+}

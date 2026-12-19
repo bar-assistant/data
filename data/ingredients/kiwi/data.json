@@ -25,11 +25,11 @@
     "distillery": null,
     "units": "whole",
     "taste_descriptors": [
-        "sweet",
-        "fruity",
-        "sour",
-        "grainy",
-        "balanced",
-        "refreshing"
+        "Balanced",
+        "Fruity",
+        "Grainy",
+        "Refreshing",
+        "Sour",
+        "Sweet"
     ]
 }

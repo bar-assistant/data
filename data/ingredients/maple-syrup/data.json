@@ -6,7 +6,7 @@
     "description": "Maple syrup is a syrup made from the sap of maple trees.",
     "origin": "Canada",
     "color": "#bb6f44",
-    "category": "Syrups",
+    "category": "Sweeteners > Syrups",
     "created_at": null,
     "updated_at": null,
     "images": [
@@ -25,9 +25,9 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "sweet",
-        "caramel",
-        "complex",
-        "toasty"
+        "Caramel",
+        "Complex",
+        "Sweet",
+        "Toasty"
     ]
 }

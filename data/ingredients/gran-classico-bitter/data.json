@@ -1,0 +1,36 @@
+{
+    "_id": "gran-classico-bitter",
+    "_parent_id": "aperitif",
+    "name": "Gran Classico Bitter",
+    "strength": 28,
+    "description": "A Swiss bittersweet aperitif made from an Italian recipe with botanicals including gentian, wormwood, and bitter orange peel. It has pronounced herbal bitterness, citrus notes, and a sweet finish. It is served with soda or used as the bitter component in cocktails such as the Negroni.",
+    "origin": "Switzerland",
+    "color": "#b87333",
+    "category": "Apéritif",
+    "created_at": null,
+    "updated_at": null,
+    "images": [
+        {
+            "uri": "file:///gran-classico-bitter.webp",
+            "sort": 0,
+            "placeholder_hash": "m1mCBQAih2mCfYP7l2iLgPe3B9iHeIWKZw",
+            "copyright": "Tempus Fugit Spirits"
+        }
+    ],
+    "ingredient_parts": [],
+    "prices": [],
+    "calculator_id": null,
+    "sugar_g_per_ml": null,
+    "acidity": null,
+    "distillery": "Tempus Fugit Spirits",
+    "units": null,
+    "taste_descriptors": [
+        "Bitter",
+        "Citrusy",
+        "Complex",
+        "Herbaceous",
+        "Herbal",
+        "Lingering finish",
+        "Sweet"
+    ]
+}

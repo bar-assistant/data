@@ -1,0 +1,83 @@
+{
+    "_id": "rudolphs-apple-sling",
+    "name": "Rudolph’s Apple Sling",
+    "instructions": "1. Add all ingredients, except gin for misting, to a mixing tin and mix.\n2. Mist a Nick and Nora glass with extra gin. Pour contents of mixing tin into glass.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Created for Boilermaker’s Christmas pop-up, this cocktail recipe combines apple brandy and maple syrup with St. George’s pine-y Terroir gin.",
+    "source": "https://punchdrink.com/recipes/rudolphs-apple-sling/",
+    "garnish": null,
+    "abv": 35.68,
+    "tags": [
+        "Herbal",
+        "Fruity",
+        "Sweet",
+        "Spicy",
+        "Complex"
+    ],
+    "glass": "Nick and Nora",
+    "method": null,
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Sam Gauthier",
+    "origin_bar": "Boilermaker",
+    "images": [
+        {
+            "uri": "file:///rudolphs-apple-sling.webp",
+            "sort": 1,
+            "placeholder_hash": "ETkKFwRveYdjd4hld2h3d4iHp5BHCXoF",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "gin",
+            "name": "Gin",
+            "sort": 1,
+            "amount": 1.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "apple-brandy",
+            "name": "Apple Brandy",
+            "sort": 2,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "preferably Laird's Straight Apple Brandy",
+            "substitutes": []
+        },
+        {
+            "_id": "maple-syrup",
+            "name": "Maple syrup",
+            "sort": 3,
+            "amount": 0.25,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "angostura-aromatic-bitters",
+            "name": "Angostura aromatic bitters",
+            "sort": 4,
+            "amount": 3,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

@@ -9,7 +9,14 @@
     "category": "Sweeteners > Syrups",
     "created_at": null,
     "updated_at": null,
-    "images": [],
+    "images": [
+        {
+            "uri": "file:///lavender-syrup.webp",
+            "sort": 1,
+            "placeholder_hash": "JSeGBQBFuAd7hHqlp/l+bCA4CKd3iHd4dw",
+            "copyright": "AI"
+        }
+    ],
     "ingredient_parts": [],
     "prices": [],
     "calculator_id": null,
@@ -18,10 +25,10 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "sweet",
-        "herbaceous",
-        "floral",
-        "herbal",
-        "complex"
+        "Complex",
+        "Floral",
+        "Herbaceous",
+        "Herbal",
+        "Sweet"
     ]
 }

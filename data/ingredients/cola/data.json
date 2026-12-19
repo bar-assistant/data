@@ -1,12 +1,12 @@
 {
     "_id": "cola",
-    "_parent_id": "beverages",
+    "_parent_id": "beverages-sodas",
     "name": "Cola",
     "strength": 0,
     "description": "Cola is a carbonated soft drink flavored with vanilla, cinnamon, citrus oils and other flavorings.",
     "origin": "Worldwide",
     "color": "#411919",
-    "category": "Beverages",
+    "category": "Beverages & Sodas",
     "created_at": null,
     "updated_at": null,
     "images": [
@@ -25,11 +25,11 @@
     "distillery": null,
     "units": "topup",
     "taste_descriptors": [
-        "sweet",
-        "vanilla",
-        "fizzy",
-        "complex",
-        "citrusy",
-        "refreshing"
+        "Citrusy",
+        "Complex",
+        "Fizzy",
+        "Refreshing",
+        "Sweet",
+        "Vanilla"
     ]
 }

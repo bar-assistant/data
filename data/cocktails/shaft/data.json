@@ -1,0 +1,80 @@
+{
+    "_id": "shaft",
+    "name": "Shaft",
+    "instructions": "1. Pre-chill an old-fashioned glass.\n2. Shake all ingredients with ice.\n3. Fine strain into the glass filled with ice.\n4. Serve without garnish.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "A coffee-based cocktail combining vodka, Irish cream and coffee liqueur. Named after the film character John Shaft, it is credited to Mark Smith at The Living Room in Calgary around 2000. The original espresso, coffee liqueur and skimmed milk shot evolved into variations such as this shaken cold brew version.",
+    "source": "Raw text input",
+    "garnish": null,
+    "abv": 11.91,
+    "tags": [
+        "Coffee",
+        "Creamy"
+    ],
+    "glass": "Lowball",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Mark Smith",
+    "origin_bar": "The Living Room",
+    "images": [
+        {
+            "uri": "file:///shaft.webp",
+            "sort": 1,
+            "placeholder_hash": "ZTkKFwT0eHiIhoeMY2iYeId3Z5EHBngA",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "cold-brew-coffee",
+            "name": "Cold brew coffee",
+            "sort": 1,
+            "amount": 60,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "vodka",
+            "name": "Vodka",
+            "sort": 2,
+            "amount": 30,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "Ketel One",
+            "substitutes": []
+        },
+        {
+            "_id": "baileys-irish-cream",
+            "name": "Baileys Irish Cream",
+            "sort": 3,
+            "amount": 30,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "coffee-liqueur",
+            "name": "Coffee liqueur",
+            "sort": 4,
+            "amount": 15,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "Galliano Espresso",
+            "substitutes": []
+        }
+    ]
+}

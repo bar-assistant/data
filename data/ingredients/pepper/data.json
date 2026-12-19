@@ -1,12 +1,12 @@
 {
     "_id": "pepper",
-    "_parent_id": "spices",
+    "_parent_id": "spices-seasonings",
     "name": "Pepper",
     "strength": 0,
     "description": "Black pepper",
     "origin": null,
     "color": null,
-    "category": "Spices",
+    "category": "Spices & Seasonings",
     "created_at": null,
     "updated_at": null,
     "images": [
@@ -25,8 +25,8 @@
     "distillery": null,
     "units": "pinch",
     "taste_descriptors": [
-        "peppery",
-        "spicy",
-        "warming"
+        "Peppery",
+        "Spicy",
+        "Warming"
     ]
 }

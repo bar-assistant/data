@@ -25,9 +25,9 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "fruity",
-        "dry",
-        "warming",
-        "lingering finish"
+        "Dry",
+        "Fruity",
+        "Lingering finish",
+        "Warming"
     ]
 }

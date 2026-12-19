@@ -25,9 +25,9 @@
     "distillery": "Cointreau",
     "units": "ml",
     "taste_descriptors": [
-        "citrusy",
-        "dry",
-        "fruity",
-        "sweet"
+        "Citrusy",
+        "Dry",
+        "Fruity",
+        "Sweet"
     ]
 }

@@ -1,0 +1,34 @@
+{
+    "_id": "apple-bitters",
+    "_parent_id": "bitters",
+    "name": "Apple bitters",
+    "strength": 40,
+    "description": "A concentrated alcoholic cocktail flavoring made with apple and bittering botanicals, often with additional spices. It contributes apple aroma, bitterness, and sometimes warm baking-spice notes. Typically used in dashes in whiskey, brandy, or rum cocktails.",
+    "origin": null,
+    "color": "#9b5b25",
+    "category": "Bitters",
+    "created_at": null,
+    "updated_at": null,
+    "images": [
+        {
+            "uri": "file:///apple-bitters.webp",
+            "sort": 1,
+            "placeholder_hash": "GIqGBQJFi3B8o2mmeFlikFYHB7h2iHd4dw",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredient_parts": [],
+    "prices": [],
+    "calculator_id": null,
+    "sugar_g_per_ml": null,
+    "acidity": null,
+    "distillery": null,
+    "units": null,
+    "taste_descriptors": [
+        "Bitter",
+        "Complex",
+        "Fruity",
+        "Spicy",
+        "Warming"
+    ]
+}

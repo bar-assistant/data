@@ -1,0 +1,93 @@
+{
+    "_id": "tiki-tiki-tom-tom",
+    "name": "Tiki-Tiki Tom-Tom",
+    "instructions": "1. Stir all the ingredients with ice.\n2. Strain into a double rocks glass over a large ice cube.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "A spirit-forward rum cocktail that combines two rums with herbal liqueurs and a touch of acacia honey syrup.",
+    "source": "Death&Co",
+    "garnish": null,
+    "abv": 32.32,
+    "tags": [
+        "Herbal",
+        "spirit-forward",
+        "Honey"
+    ],
+    "glass": "Lowball",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 2012,
+    "author": "Thomas Waugh",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///tiki-tiki-tom-tom.webp",
+            "sort": 1,
+            "placeholder_hash": "ajkKJwb6l0ZKYnd2hVWll2h5WTA4BYIC",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "dark-rum",
+            "name": "Dark Rum",
+            "sort": 1,
+            "amount": 1.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "El Dorado 15-Year",
+            "substitutes": []
+        },
+        {
+            "_id": "brown-rum",
+            "name": "Brown Rum",
+            "sort": 2,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "Scarlet Ibis",
+            "substitutes": []
+        },
+        {
+            "_id": "drambuie",
+            "name": "Drambuie",
+            "sort": 3,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "strega",
+            "name": "Strega",
+            "sort": 4,
+            "amount": 1,
+            "units": "tsp",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "honey-syrup",
+            "name": "Honey Syrup",
+            "sort": 5,
+            "amount": 0.5,
+            "units": "tsp",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "_id": "creme-de-peche",
+    "_parent_id": "creme-de",
+    "name": "Crème de Pêche",
+    "strength": 18,
+    "description": "A sweet peach liqueur made by flavoring alcohol with peaches and adding sugar; despite its name, it contains no dairy cream. It has a ripe peach flavor and is used in cocktails, sparkling wine drinks, and desserts.",
+    "origin": "France",
+    "color": "#f2c66d",
+    "category": "Crème de",
+    "created_at": null,
+    "updated_at": null,
+    "images": [
+        {
+            "uri": "file:///creme-de-peche.webp",
+            "sort": 1,
+            "placeholder_hash": "rRiGDQJXbKBcxGZJp1d4fwToB4h3iId4dw",
+            "copyright": "Mathilde"
+        }
+    ],
+    "ingredient_parts": [],
+    "prices": [],
+    "calculator_id": null,
+    "sugar_g_per_ml": null,
+    "acidity": null,
+    "distillery": null,
+    "units": null,
+    "taste_descriptors": [
+        "Fruity",
+        "Simple",
+        "Sweet"
+    ]
+}

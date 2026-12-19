@@ -9,15 +9,20 @@
     "garnish": "Star anise",
     "abv": 15.62,
     "tags": [
-        "Dessert"
+        "Citrusy",
+        "Sweet",
+        "Herbal",
+        "Spicy",
+        "Nutty",
+        "Complex"
     ],
     "glass": "Lowball",
     "method": "Shake",
     "utensils": [],
     "parent_cocktail_id": null,
     "year": null,
-    "author": null,
-    "origin_bar": null,
+    "author": "Alicia Perry",
+    "origin_bar": "Polite Provision",
     "images": [
         {
             "uri": "file:///strictly-business.webp",

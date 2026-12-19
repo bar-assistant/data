@@ -6,7 +6,7 @@
     "description": "Pure sugar syrup made from the natural aroma of rose.",
     "origin": "Worldwide",
     "color": "#b11f30",
-    "category": "Syrups",
+    "category": "Sweeteners > Syrups",
     "created_at": null,
     "updated_at": null,
     "images": [
@@ -25,7 +25,7 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "sweet",
-        "floral"
+        "Floral",
+        "Sweet"
     ]
 }

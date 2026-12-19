@@ -9,7 +9,14 @@
     "category": "Liqueurs",
     "created_at": null,
     "updated_at": null,
-    "images": [],
+    "images": [
+        {
+            "uri": "file:///apricot-liqueur.webp",
+            "sort": 1,
+            "placeholder_hash": "IauGDQJFd3mPcYujl3eAdAc3CLeHeHd4dw",
+            "copyright": "AI"
+        }
+    ],
     "ingredient_parts": [],
     "prices": [],
     "calculator_id": null,
@@ -18,9 +25,9 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "sweet",
-        "fruity",
-        "nutty",
-        "complex"
+        "Complex",
+        "Fruity",
+        "Nutty",
+        "Sweet"
     ]
 }

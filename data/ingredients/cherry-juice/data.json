@@ -9,7 +9,14 @@
     "category": "Juices",
     "created_at": null,
     "updated_at": null,
-    "images": [],
+    "images": [
+        {
+            "uri": "file:///cherry-juice.webp",
+            "sort": 1,
+            "placeholder_hash": "EHmCBQJGm1FusH2zpvaAjIUFB6l1iIhohw",
+            "copyright": "AI (openai)"
+        }
+    ],
     "ingredient_parts": [],
     "prices": [],
     "calculator_id": null,
@@ -18,8 +25,8 @@
     "distillery": null,
     "units": "oz",
     "taste_descriptors": [
-        "fruity",
-        "sweet",
-        "sour"
+        "Fruity",
+        "Sour",
+        "Sweet"
     ]
 }

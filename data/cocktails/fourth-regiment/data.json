@@ -1,0 +1,108 @@
+{
+    "_id": "fourth-regiment",
+    "name": "Fourth Regiment",
+    "instructions": "1. Chill a coupe glass and prepare a lemon zest twist.\n2. Stir all the ingredients with ice.\n3. Fine-strain into the chilled coupe.\n4. Express the lemon zest twist over the cocktail and add it as a garnish.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "First published in 1889, this Manhattan variation pairs equal parts rye whiskey and sweet vermouth with Creole-style, orange, and celery bitters.",
+    "source": "Raw text input",
+    "garnish": "Lemon zest twist",
+    "abv": 24.28,
+    "tags": [
+        "Citrusy",
+        "Herbal",
+        "Spicy",
+        "Bitter",
+        "Classic",
+        "Complex"
+    ],
+    "glass": "Coupe",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 1889,
+    "author": "",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///fourth-regiment.webp",
+            "sort": 1,
+            "placeholder_hash": "SRgGDwIsjaV0eYN/pUioVmeGVeB2Bn4G",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "rye-whiskey",
+            "name": "Rye whiskey",
+            "sort": 1,
+            "amount": 45,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "100 proof (50% ABV)",
+            "substitutes": []
+        },
+        {
+            "_id": "sweet-vermouth",
+            "name": "Sweet Vermouth",
+            "sort": 2,
+            "amount": 45,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "peychauds-bitters",
+            "name": "Peychauds Bitters",
+            "sort": 3,
+            "amount": 2,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "orange-bitters",
+            "name": "Orange bitters",
+            "sort": 4,
+            "amount": 2,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "celery-bitters",
+            "name": "Celery bitters",
+            "sort": 5,
+            "amount": 2,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "saline-solution",
+            "name": "Saline solution",
+            "sort": 6,
+            "amount": 2,
+            "units": "drop",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

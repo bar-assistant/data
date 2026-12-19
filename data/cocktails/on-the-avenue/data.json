@@ -1,0 +1,95 @@
+{
+    "_id": "on-the-avenue",
+    "name": "On the Avenue",
+    "instructions": "1. Add all of the ingredients to a mixing glass with ice and stir to chill.\n2. Strain into the glass over a large cube.\n3. Express an orange peel over the cocktail and discard.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "For a more sophisticated take on the Boulevardier cocktail, Jackson Cannon swaps bourbon for rye whiskey and \"the delicate fruit-forward structure of brandy.\" Campari shares the bitter slot with Cynar, creating \"a more complex and textured platform for the drink.\"",
+    "source": "https://imbibemagazine.com/recipe/on-the-avenue-boulevardier-recipe/",
+    "garnish": "Orange oil",
+    "abv": 21.88,
+    "tags": [
+        "Bitter",
+        "Herbal",
+        "Sweet",
+        "Fruity",
+        "Complex"
+    ],
+    "glass": "Lowball",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": "boulevardier",
+    "year": null,
+    "author": "Jackson Cannon",
+    "origin_bar": "Equal Measure",
+    "images": [
+        {
+            "uri": "file:///on-the-avenue.webp",
+            "sort": 1,
+            "placeholder_hash": "mVkODwSlp5ZliId/l4aZd3iIVnBnBogA",
+            "copyright": "Imbibe Magazine | Rebecca Nottonson"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "rye-whiskey",
+            "name": "Rye whiskey",
+            "sort": 1,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "cognac",
+            "name": "Cognac",
+            "sort": 2,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "campari",
+            "name": "Campari",
+            "sort": 3,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "cynar",
+            "name": "Cynar",
+            "sort": 4,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "sweet-vermouth",
+            "name": "Sweet Vermouth",
+            "sort": 5,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

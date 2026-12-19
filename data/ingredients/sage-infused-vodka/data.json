@@ -9,7 +9,14 @@
     "category": "Spirits > Vodka",
     "created_at": null,
     "updated_at": null,
-    "images": [],
+    "images": [
+        {
+            "uri": "file:///sage-infused-vodka.webp",
+            "sort": 1,
+            "placeholder_hash": "pPiFBQBFiXR/kXt0Z2aAkfrnB7iHeHd4dw",
+            "copyright": "AI"
+        }
+    ],
     "ingredient_parts": [
         {
             "_id": "vodka",
@@ -26,10 +33,11 @@
             "ingredient_parts": [],
             "prices": [],
             "calculator_id": null,
-            "sugar_g_per_ml": 0,
+            "sugar_g_per_ml": null,
             "acidity": null,
             "distillery": null,
-            "units": null
+            "units": null,
+            "taste_descriptors": []
         },
         {
             "_id": "sage",
@@ -49,7 +57,8 @@
             "sugar_g_per_ml": null,
             "acidity": null,
             "distillery": null,
-            "units": null
+            "units": null,
+            "taste_descriptors": []
         }
     ],
     "prices": [],
@@ -59,12 +68,12 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "herbaceous",
-        "herbal",
-        "earthy",
-        "peppery",
-        "vegetal",
-        "spicy",
-        "complex"
+        "Complex",
+        "Earthy",
+        "Herbaceous",
+        "Herbal",
+        "Peppery",
+        "Spicy",
+        "Vegetal"
     ]
 }

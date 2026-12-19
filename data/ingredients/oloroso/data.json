@@ -1,0 +1,36 @@
+{
+    "_id": "oloroso",
+    "_parent_id": "sherry",
+    "name": "Oloroso",
+    "strength": 19,
+    "description": "This dry fortified wine is aged with exposure to oxygen, giving it a full body and flavors of walnut, toasted wood, and dried fruit. In cocktails, it adds nutty depth to stirred drinks and can serve as the base of a sherry cobbler.",
+    "origin": "Jerez, Spain",
+    "color": "#8b4a24",
+    "category": "Fortified wine > Sherry",
+    "created_at": null,
+    "updated_at": null,
+    "images": [
+        {
+            "uri": "file:///oloroso.webp",
+            "sort": 1,
+            "placeholder_hash": "D2mCBQBFeoF/gHyzp5CaDDl5B7iGeHd4iA",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredient_parts": [],
+    "prices": [],
+    "calculator_id": null,
+    "sugar_g_per_ml": null,
+    "acidity": null,
+    "distillery": null,
+    "units": null,
+    "taste_descriptors": [
+        "Complex",
+        "Dry",
+        "Fruity",
+        "Full body",
+        "Nutty",
+        "Toasty",
+        "Woody"
+    ]
+}

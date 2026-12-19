@@ -1,0 +1,95 @@
+{
+    "_id": "fish-sauce-vesper",
+    "name": "Fish Sauce Vesper",
+    "instructions": "1. Add all ingredients to a shaker and shake with ice.\n2. Strain into a chilled Martini glass.\n3. Garnish with a lemon twist.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "This Vesper cocktail recipe from NYC restaurant Smithereens combines vodka, gin, Cocchi Americano, blanc vermouth and fish sauce.",
+    "source": "https://punchdrink.com/recipes/fish-sauce-vesper/",
+    "garnish": "lemon twist",
+    "abv": 25.23,
+    "tags": [
+        "Savory",
+        "Briny",
+        "Herbal",
+        "Bitter",
+        "Dry"
+    ],
+    "glass": "Nick and Nora",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": "vesper",
+    "year": null,
+    "author": "Jacob Dorman",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///fish-sauce-vesper.webp",
+            "sort": 1,
+            "placeholder_hash": "RxgGDwIGqXeLdIh6hki3SKh0ZpCoBYYL",
+            "copyright": "Punch Staff | Smithereens"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "vodka",
+            "name": "Vodka",
+            "sort": 1,
+            "amount": 1.25,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "gin",
+            "name": "Gin",
+            "sort": 2,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "cocchi-aperitivo-americano",
+            "name": "Cocchi Aperitivo Americano",
+            "sort": 3,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "vermouth-bianco",
+            "name": "Vermouth Bianco",
+            "sort": 4,
+            "amount": 0.25,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "fish-sauce",
+            "name": "Fish sauce",
+            "sort": 5,
+            "amount": 1,
+            "units": "barspoon",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

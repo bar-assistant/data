@@ -424,5 +424,234 @@
                 "sort": 3
             }
         ]
+    },
+    {
+        "_id": "saline-solution-15",
+        "name": "Saline solution",
+        "description": null,
+        "blocks": [
+            {
+                "label": "Water",
+                "variable_name": "water",
+                "value": "100",
+                "type": "input",
+                "settings": {
+                    "suffix": "ml",
+                    "prefix": null,
+                    "decimal_places": null
+                },
+                "description": null,
+                "sort": 1
+            },
+            {
+                "label": "Required salt",
+                "variable_name": "eval1",
+                "value": "(salinity / 100) * water",
+                "type": "eval",
+                "settings": {
+                    "suffix": "g",
+                    "prefix": null,
+                    "decimal_places": "2"
+                },
+                "description": null,
+                "sort": 1
+            },
+            {
+                "label": "Salinity",
+                "variable_name": "salinity",
+                "value": "20",
+                "type": "input",
+                "settings": {
+                    "suffix": "%",
+                    "prefix": null,
+                    "decimal_places": null
+                },
+                "description": null,
+                "sort": 2
+            }
+        ]
+    },
+    {
+        "_id": "citrus-juice-lemon-have-45",
+        "name": "Citrus juice — Lemon (Have)",
+        "description": "Estimates juice yield from a count of lemons.\n\nPlanning range (Eureka/Lisbon-style): 35 / 45 / 55 mL per lemon (low / typical / high).\n\nNo loss adjustment is applied. 1 fl oz = 29.5735 mL. Values are planning estimates, not guarantees.",
+        "blocks": [
+            {
+                "label": "Lemons",
+                "variable_name": "lemons",
+                "value": "1",
+                "type": "input",
+                "settings": {
+                    "suffix": "pcs",
+                    "prefix": null,
+                    "decimal_places": null
+                },
+                "description": null,
+                "sort": 1
+            },
+            {
+                "label": "Low yield",
+                "variable_name": "juice_low_ml",
+                "value": "lemons * 35",
+                "type": "eval",
+                "settings": {
+                    "suffix": "ml",
+                    "prefix": null,
+                    "decimal_places": 0
+                },
+                "description": null,
+                "sort": 1
+            },
+            {
+                "label": "Typical yield",
+                "variable_name": "juice_typical_ml",
+                "value": "lemons * 45",
+                "type": "eval",
+                "settings": {
+                    "suffix": "ml",
+                    "prefix": null,
+                    "decimal_places": 0
+                },
+                "description": null,
+                "sort": 2
+            },
+            {
+                "label": "High yield",
+                "variable_name": "juice_high_ml",
+                "value": "lemons * 55",
+                "type": "eval",
+                "settings": {
+                    "suffix": "ml",
+                    "prefix": null,
+                    "decimal_places": 0
+                },
+                "description": null,
+                "sort": 3
+            },
+            {
+                "label": "Low yield",
+                "variable_name": "juice_low_floz",
+                "value": "juice_low_ml / 29.5735",
+                "type": "eval",
+                "settings": {
+                    "suffix": "fl oz",
+                    "prefix": null,
+                    "decimal_places": 2
+                },
+                "description": null,
+                "sort": 4
+            },
+            {
+                "label": "Typical yield",
+                "variable_name": "juice_typical_floz",
+                "value": "juice_typical_ml / 29.5735",
+                "type": "eval",
+                "settings": {
+                    "suffix": "fl oz",
+                    "prefix": null,
+                    "decimal_places": 2
+                },
+                "description": null,
+                "sort": 5
+            },
+            {
+                "label": "High yield",
+                "variable_name": "juice_high_floz",
+                "value": "juice_high_ml / 29.5735",
+                "type": "eval",
+                "settings": {
+                    "suffix": "fl oz",
+                    "prefix": null,
+                    "decimal_places": 2
+                },
+                "description": null,
+                "sort": 6
+            }
+        ]
+    },
+    {
+        "_id": "universal-syrup-calculator-67",
+        "name": "Universal syrup calculator",
+        "description": "Turns any sugar/water liquid into a **1:1 syrup** (50 Brix) or **2:1 syrup** (≈66.6 Brix).\n\nEnter the weight of your liquid in grams and its Brix value. If a result shows **0 g**, that ratio is already at the correct Brix — no additions needed.\n\n**How to use the result:** heat your liquid together with the additional sugar (or water) over gentle heat on a stovetop or in a microwave, stirring just until dissolved and fully combined. Allow the mixture to cool at room temperature, then portion into squeeze bottles and clearly label and date each one.\n\n**Shelf life:** store 1:1 syrups refrigerated for up to 1 month; 2:1 syrups for up to 6 weeks. Check for signs of spoilage before use — when in doubt, discard and make a fresh batch.",
+        "blocks": [
+            {
+                "label": "Weight of your liquid",
+                "variable_name": "weight",
+                "value": "0",
+                "type": "input",
+                "settings": {
+                    "suffix": "g",
+                    "prefix": null,
+                    "decimal_places": null
+                },
+                "description": "Total weight of your starting liquid in grams.",
+                "sort": 1
+            },
+            {
+                "label": "Brix of your liquid",
+                "variable_name": "brix",
+                "value": "0",
+                "type": "input",
+                "settings": {
+                    "suffix": "%",
+                    "prefix": null,
+                    "decimal_places": null
+                },
+                "description": "Sugar content of your liquid as a Brix percentage (0–100).",
+                "sort": 2
+            },
+            {
+                "label": "Add sugar for 1:1 syrup",
+                "variable_name": "sugar_1to1",
+                "value": "max(0, number(weight) * (0.5 - number(brix) / 100) / (1 - 0.5) * (number(brix) / 100 < 0.495 ? 1 : 0))",
+                "type": "eval",
+                "settings": {
+                    "suffix": "g",
+                    "prefix": null,
+                    "decimal_places": 1
+                },
+                "description": "Grams of sugar to reach 50 Brix. 0 g means it's already there.",
+                "sort": 3
+            },
+            {
+                "label": "Add water for 1:1 syrup",
+                "variable_name": "water_1to1",
+                "value": "max(0, number(weight) * (number(brix) / 100 - 0.5) / 0.5 * (number(brix) / 100 > 0.505 ? 1 : 0))",
+                "type": "eval",
+                "settings": {
+                    "suffix": "g",
+                    "prefix": null,
+                    "decimal_places": 1
+                },
+                "description": "Grams of water to reach 50 Brix. 0 g means it's already there.",
+                "sort": 4
+            },
+            {
+                "label": "Add sugar for 2:1 syrup",
+                "variable_name": "sugar_2to1",
+                "value": "max(0, number(weight) * (2 / 3 - number(brix) / 100) / (1 - 2 / 3) * (number(brix) / 100 < 2 / 3 - 0.005 ? 1 : 0))",
+                "type": "eval",
+                "settings": {
+                    "suffix": "g",
+                    "prefix": null,
+                    "decimal_places": 1
+                },
+                "description": "Grams of sugar to reach ~66.6 Brix. 0 g means it's already there.",
+                "sort": 5
+            },
+            {
+                "label": "Add water for 2:1 syrup",
+                "variable_name": "water_2to1",
+                "value": "max(0, number(weight) * (number(brix) / 100 - 2 / 3) / (2 / 3) * (number(brix) / 100 > 2 / 3 + 0.005 ? 1 : 0))",
+                "type": "eval",
+                "settings": {
+                    "suffix": "g",
+                    "prefix": null,
+                    "decimal_places": 1
+                },
+                "description": "Grams of water to reach ~66.6 Brix. 0 g means it's already there.",
+                "sort": 6
+            }
+        ]
     }
 ]

@@ -1,0 +1,94 @@
+{
+    "_id": "man-o-war",
+    "name": "Man O' War",
+    "instructions": "1. Pre-chill a coupe glass and prepare a lemon zest twist and skewered maraschino cherry.\n2. Shake all ingredients with ice.\n3. Fine strain into the chilled glass.\n4. Express the lemon zest twist over the cocktail and discard it.\n5. Garnish with the skewered maraschino cherry.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "A zingy, fruity, sweet-and-sour bourbon cocktail with triple sec, sweet vermouth and fresh lemon juice. It is said to be named after the celebrated American racehorse Man o' War, although its origins remain uncertain.",
+    "source": "Raw text input",
+    "garnish": "Skewered Luxardo maraschino cherry; lemon zest expressed and discarded",
+    "abv": 20.5,
+    "tags": [
+        "Citrusy",
+        "Fruity",
+        "Sweet",
+        "Sour"
+    ],
+    "glass": "Coupe",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 1920,
+    "author": "",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///man-o-war.webp",
+            "sort": 1,
+            "placeholder_hash": "aCkGFwSxdWiAaoiMdqhHyGdnZcBHBHwG",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "bourbon-whiskey",
+            "name": "Bourbon Whiskey",
+            "sort": 1,
+            "amount": 45,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "orange-curacao",
+            "name": "Orange Curaçao",
+            "sort": 2,
+            "amount": 15,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "sweet-vermouth",
+            "name": "Sweet Vermouth",
+            "sort": 3,
+            "amount": 15,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lemon-juice",
+            "name": "Lemon juice",
+            "sort": 4,
+            "amount": 15,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "simple-syrup",
+            "name": "Simple Syrup",
+            "sort": 5,
+            "amount": 2.5,
+            "units": "ml",
+            "optional": true,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

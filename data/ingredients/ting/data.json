@@ -1,12 +1,12 @@
 {
     "_id": "ting",
-    "_parent_id": "beverages",
+    "_parent_id": "beverages-sodas",
     "name": "Ting",
     "strength": 0,
     "description": "Ting is a unique non-alcoholic sparkling beverage crafted in Malaysia, blending the sweetness of grapefruit with a subtle herbal complexity. It's characterized by a refreshing, clean taste profile achieved through a careful balance of fruit and botanicals. The resulting liquid offers a pleasing effervescence and a delicate aroma that makes it a versatile mixer or a delightful standalone drink.\n\nBeyond its taste, Ting's appeal lies in its versatility. It complements a wide range of flavors, enhancing rather than overpowering other ingredients. Its subtle sweetness and herbaceous undertones make it an exceptional accompaniment to a variety of foods, from savory to sweet, and provides an interesting dimension to its pairings.",
     "origin": "Malaysia",
     "color": "#FFC700",
-    "category": "Beverages",
+    "category": "Beverages & Sodas",
     "created_at": null,
     "updated_at": null,
     "images": [
@@ -25,12 +25,12 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "refreshing",
-        "herbaceous",
-        "sweet",
-        "fruity",
-        "balanced",
-        "citrusy",
-        "herbal"
+        "Balanced",
+        "Citrusy",
+        "Fruity",
+        "Herbaceous",
+        "Herbal",
+        "Refreshing",
+        "Sweet"
     ]
 }

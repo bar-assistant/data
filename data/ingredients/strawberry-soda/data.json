@@ -1,12 +1,12 @@
 {
     "_id": "strawberry-soda",
-    "_parent_id": "beverages",
+    "_parent_id": "beverages-sodas",
     "name": "Strawberry soda",
     "strength": 0,
     "description": "A carbonated soft drink flavored with strawberry, typically sweet and fruit-forward with a slightly tart finish. It is non-alcoholic and consumed as a refreshing beverage. In cocktails, it can serve as a mixer with spirits such as vodka or gin, or as a base for simple mixed drinks and punches.",
     "origin": null,
     "color": "#e63946",
-    "category": "Beverages",
+    "category": "Beverages & Sodas",
     "created_at": null,
     "updated_at": null,
     "images": [],
@@ -18,10 +18,10 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "sweet",
-        "fruity",
-        "refreshing",
-        "fizzy",
-        "light body"
+        "Fizzy",
+        "Fruity",
+        "Light body",
+        "Refreshing",
+        "Sweet"
     ]
 }

@@ -1,0 +1,120 @@
+{
+    "_id": "chesapeake-junction",
+    "name": "Chesapeake Junction",
+    "instructions": "1. Shake all ingredients until chilled then strain into a cocktail glass.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Shae Minnillo describes his Chesapeake Junction cocktail recipe as a\"grapefruit bomb,\" featuring the bitter citrus three ways.",
+    "source": "https://punchdrink.com/recipes/chesapeake-junction/",
+    "garnish": null,
+    "abv": 17.59,
+    "tags": [
+        "Citrusy",
+        "Bitter",
+        "Sour",
+        "Herbal",
+        "Fruity",
+        "Complex"
+    ],
+    "glass": "Cocktail",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Shae Minnillo",
+    "origin_bar": "Maison Premiere",
+    "images": [
+        {
+            "uri": "file:///chesapeake-junction.webp",
+            "sort": 1,
+            "placeholder_hash": "WEkSLwhgeXdqh3eHeGiJZ4h4GAZKY5AF",
+            "copyright": "Punch Staff | Lizzie Munro"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "grapefruit-bitters",
+            "name": "Grapefruit bitters",
+            "sort": 1,
+            "amount": 3,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "demerara-syrup",
+            "name": "Demerara Syrup",
+            "sort": 2,
+            "amount": 0.25,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lemon-juice",
+            "name": "Lemon juice",
+            "sort": 3,
+            "amount": 0.25,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "grapefruit-juice",
+            "name": "Grapefruit juice",
+            "sort": 4,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "absinthe",
+            "name": "Absinthe",
+            "sort": 5,
+            "amount": 0.25,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "preferably Kubler",
+            "substitutes": []
+        },
+        {
+            "_id": "pamplemousse-liqueur",
+            "name": "Pamplemousse Liqueur",
+            "sort": 6,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "preferably Giffard",
+            "substitutes": []
+        },
+        {
+            "_id": "apple-brandy",
+            "name": "Apple Brandy",
+            "sort": 7,
+            "amount": 1.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "preferably Laird's",
+            "substitutes": []
+        }
+    ]
+}

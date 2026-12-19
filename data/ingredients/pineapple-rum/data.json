@@ -25,12 +25,12 @@
     "distillery": "Plantation",
     "units": null,
     "taste_descriptors": [
-        "fruity",
-        "tropical",
-        "complex",
-        "balanced",
-        "sweet",
-        "smooth",
-        "warming"
+        "Balanced",
+        "Complex",
+        "Fruity",
+        "Smooth",
+        "Sweet",
+        "Tropical",
+        "Warming"
     ]
 }

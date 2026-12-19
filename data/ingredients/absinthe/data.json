@@ -25,12 +25,12 @@
     "distillery": "Pernod",
     "units": "ml",
     "taste_descriptors": [
-        "herbal",
-        "herbaceous",
-        "complex",
-        "bitter",
-        "medicinal",
-        "vegetal",
-        "earthy"
+        "Bitter",
+        "Complex",
+        "Earthy",
+        "Herbaceous",
+        "Herbal",
+        "Medicinal",
+        "Vegetal"
     ]
 }

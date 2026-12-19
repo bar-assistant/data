@@ -1,0 +1,93 @@
+{
+    "_id": "flor-de-pina",
+    "name": "Flor de Piña",
+    "instructions": "1. Combine the mezcal, Bénédictine, and honey syrup in a shaker with ice.\n2. Shake until chilled, then strain into a Collins glass filled with fresh ice.\n3. Top with pineapple juice and coconut water, then stir.\n4. Garnish with pineapple leaves and edible flowers.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "A mezcal cocktail with herbal Bénédictine and honey syrup, topped with pineapple juice and coconut water.",
+    "source": "https://imbibemagazine.com/recipe/flor-de-pina-guelaguetza-los-angeles/",
+    "garnish": "Pineapple leaves and edible flowers",
+    "abv": 10,
+    "tags": [
+        "Fruity",
+        "Herbal",
+        "Tropical"
+    ],
+    "glass": "Lowball",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 2019,
+    "author": "Bricia Lopez",
+    "origin_bar": "Guelaguetza, Los Angeles",
+    "images": [
+        {
+            "uri": "file:///flor-de-pina.webp",
+            "sort": 1,
+            "placeholder_hash": "TggGFwIKymaEbJWBU52IyXmHiAJ4l4YA",
+            "copyright": "imbibemagazine"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "mezcal",
+            "name": "Mezcal",
+            "sort": 1,
+            "amount": 1.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "benedictine",
+            "name": "Bénédictine",
+            "sort": 2,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "honey-syrup",
+            "name": "Honey Syrup",
+            "sort": 3,
+            "amount": 1.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "pineapple-juice",
+            "name": "Pineapple juice",
+            "sort": 4,
+            "amount": 2,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "coconut-water",
+            "name": "Coconut water",
+            "sort": 5,
+            "amount": 2,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

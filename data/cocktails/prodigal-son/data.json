@@ -1,0 +1,84 @@
+{
+    "_id": "prodigal-son",
+    "name": "Prodigal Son",
+    "instructions": "1. Stir all ingredients with ice.\n2. Strain into an old fashioned glass over a large ice cube.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "A stirred bourbon cocktail featured at Teardrop Lounge, with mentions dating back to summer 2021. Caramel and peach aromas lead into bourbon, dark orange, and herbaceous flavors.",
+    "source": "https://cocktailvirgin.blogspot.com/2024/03/prodigal-son.html",
+    "garnish": null,
+    "abv": 30.73,
+    "tags": [
+        "Herbal",
+        "Citrusy",
+        "Fruity",
+        "Bitter",
+        "Sweet",
+        "Complex"
+    ],
+    "glass": "Lowball",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "",
+    "origin_bar": "Teardrop Lounge",
+    "images": [
+        {
+            "uri": "file:///prodigal-son.webp",
+            "sort": 1,
+            "placeholder_hash": "B0kGFwQNnciknpiyj7eJiGdo5kAaDZMA",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "bourbon-whiskey",
+            "name": "Bourbon Whiskey",
+            "sort": 1,
+            "amount": 60,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "Evan Williams Bonded",
+            "substitutes": []
+        },
+        {
+            "_id": "amaro-ciociaro",
+            "name": "Amaro CioCiaro",
+            "sort": 2,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "creme-de-peche",
+            "name": "Crème de Pêche",
+            "sort": 3,
+            "amount": 1,
+            "units": "tsp",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "Mathilde",
+            "substitutes": []
+        },
+        {
+            "_id": "elixir-vegetal-de-la-grande-chartreuse",
+            "name": "Elixir Végétal de la Grande-Chartreuse",
+            "sort": 4,
+            "amount": 1,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

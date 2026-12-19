@@ -1,0 +1,94 @@
+{
+    "_id": "coco-geisha",
+    "name": "Coco Geisha",
+    "instructions": "1. Pre-chill a coupe glass and prepare a slice of fresh coconut flesh.\n2. Stir all the ingredients with ice.\n3. Fine-strain into the chilled coupe.\n4. Garnish with the coconut slice on the rim.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Created by Simon Difford at the Clocktower in Rye in February 2021, this stirred cocktail combines Japanese single malt whisky, sake, and coconut water, with rich sugar syrup and a touch of orange bitters.",
+    "source": "Raw text input",
+    "garnish": "Fresh coconut slice on the rim",
+    "abv": 19.24,
+    "tags": [
+        "Sweet",
+        "Nutty",
+        "Floral",
+        "Tropical"
+    ],
+    "glass": "Coupe",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 2021,
+    "author": "Simon Difford",
+    "origin_bar": "Clocktower, Rye",
+    "images": [
+        {
+            "uri": "file:///coco-geisha.webp",
+            "sort": 1,
+            "placeholder_hash": "TggKFwISh2luhoV5eQfIGJmEeOBHB34F",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "japanese-whiskey",
+            "name": "Japanese Whiskey",
+            "sort": 1,
+            "amount": 45,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "sake",
+            "name": "Sake",
+            "sort": 2,
+            "amount": 22.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "coconut-water",
+            "name": "Coconut water",
+            "sort": 3,
+            "amount": 22.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "simple-syrup",
+            "name": "Simple Syrup",
+            "sort": 4,
+            "amount": 7.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "orange-bitters",
+            "name": "Orange bitters",
+            "sort": 5,
+            "amount": 1,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

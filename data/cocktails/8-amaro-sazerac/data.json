@@ -16,20 +16,14 @@
     "utensils": [],
     "parent_cocktail_id": "sazerac",
     "year": null,
-    "author": null,
-    "origin_bar": null,
+    "author": "",
+    "origin_bar": "",
     "images": [
         {
-            "uri": "file:///8-amaro-sazerac-1.webp",
+            "uri": "file:///8-amaro-sazerac.webp",
             "sort": 1,
             "placeholder_hash": "HEkGFwa6TYVvholupXinSqd4VfA5B5kB",
             "copyright": "AI (Gemini)"
-        },
-        {
-            "uri": "file:///8-amaro-sazerac-2.webp",
-            "sort": 2,
-            "placeholder_hash": "0SgKDwZlJ0owqqfDZDubdlaJCSQUB3ED",
-            "copyright": "Cocktail Virgin"
         }
     ],
     "ingredients": [

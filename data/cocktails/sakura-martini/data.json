@@ -8,14 +8,20 @@
     "source": "https://punchdrink.com/recipes/sakura-martini/",
     "garnish": "salted cherry blossom",
     "abv": 21.49,
-    "tags": [],
+    "tags": [
+        "Dry",
+        "Floral",
+        "Herbal",
+        "Fruity",
+        "Briny"
+    ],
     "glass": "Coupe",
     "method": "Stir",
     "utensils": [],
     "parent_cocktail_id": null,
     "year": null,
-    "author": null,
-    "origin_bar": null,
+    "author": "Kenta Goto",
+    "origin_bar": "Goto",
     "images": [
         {
             "uri": "file:///sakura-martini.webp",

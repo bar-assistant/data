@@ -1,0 +1,96 @@
+{
+    "_id": "pan-american-clipper",
+    "name": "Pan American Clipper",
+    "instructions": "1. Pre-chill a coupe glass and prepare a lime wheel.\n2. Add all ingredients to a shaker, omitting the chilled water if using wet ice.\n3. Shake with ice.\n4. Fine strain into the chilled glass.\n5. Garnish with the lime wheel on the rim.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "First published in Charles H. Baker's The Gentleman's Companion in 1939, this vintage cocktail resembles a Jack Rose accented with absinthe. St. John Frizell helped popularize it in modern times at Fort Defiance in Brooklyn.",
+    "source": "Raw text input",
+    "garnish": "Lime wheel on the rim",
+    "abv": 22.74,
+    "tags": [
+        "Fruity",
+        "Citrusy",
+        "Sweet",
+        "Sour",
+        "Herbal",
+        "Classic"
+    ],
+    "glass": "Coupe",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 1939,
+    "author": "St. John Frizell",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///pan-american-clipper.webp",
+            "sort": 1,
+            "placeholder_hash": "KCkGFwSgdoh3eHiOhYhmeJhzGZMHE3gA",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "apple-brandy",
+            "name": "Apple Brandy",
+            "sort": 1,
+            "amount": 60,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lime-juice",
+            "name": "Lime juice",
+            "sort": 2,
+            "amount": 15,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "grenadine-syrup",
+            "name": "Grenadine Syrup",
+            "sort": 3,
+            "amount": 5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "simple-syrup",
+            "name": "Simple Syrup",
+            "sort": 4,
+            "amount": 5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "absinthe",
+            "name": "Absinthe",
+            "sort": 5,
+            "amount": 2,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

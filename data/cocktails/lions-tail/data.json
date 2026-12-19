@@ -1,0 +1,96 @@
+{
+    "_id": "lions-tail",
+    "name": "Lion’s Tail",
+    "instructions": "1. Combine all ingredients in a mixing tin and shake with ice.\n2. Strain into a chilled coupe or cocktail glass.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "A whiskey-based cocktail recipe adapted from the 1937 Café Royal Cocktail Book that seems to have all the trappings of a tiki drink.",
+    "source": "https://punchdrink.com/recipes/lions-tail/",
+    "garnish": null,
+    "abv": 23.14,
+    "tags": [
+        "Spicy",
+        "Citrusy",
+        "Sour",
+        "Sweet",
+        "Classic",
+        "Tiki"
+    ],
+    "glass": "Coupe",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 1937,
+    "author": "W.J. Tarling",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///lions-tail.webp",
+            "sort": 1,
+            "placeholder_hash": "SxgGDwI8iYh5h3aHmQi4SIeZmsAGCmsA",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "bourbon-whiskey",
+            "name": "Bourbon Whiskey",
+            "sort": 1,
+            "amount": 2,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lime-juice",
+            "name": "Lime juice",
+            "sort": 2,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "allspice-dram",
+            "name": "Allspice dram",
+            "sort": 3,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "simple-syrup",
+            "name": "Simple Syrup",
+            "sort": 4,
+            "amount": 1,
+            "units": "barspoon",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "angostura-aromatic-bitters",
+            "name": "Angostura aromatic bitters",
+            "sort": 5,
+            "amount": 2,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

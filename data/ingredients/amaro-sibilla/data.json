@@ -25,12 +25,12 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "bitter",
-        "herbal",
-        "herbaceous",
-        "sweet",
-        "medicinal",
-        "earthy",
-        "astringent"
+        "Astringent",
+        "Bitter",
+        "Earthy",
+        "Herbaceous",
+        "Herbal",
+        "Medicinal",
+        "Sweet"
     ]
 }

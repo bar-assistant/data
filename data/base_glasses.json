@@ -94,5 +94,11 @@
         "description": "The term \"tiki mug\" is a blanket term for the sculptural drinkware even though they vary in size and most do not contain handles.",
         "volume": null,
         "volume_units": null
+    },
+    {
+        "name": "Coconut shell",
+        "description": "A hollowed, polished coconut shell used as a vessel for tiki, tropical, and island-style drinks—typically paired with crushed ice, rum, citrus, and over-the-top garnishes. It adds instant theatricality and a subtle, earthy aroma, though its opaque, uneven interior makes dilution, layering, and fill-line control harder to judge than clear glassware.",
+        "volume": null,
+        "volume_units": null
     }
 ]

@@ -1,0 +1,36 @@
+{
+    "_id": "coconut-milk",
+    "_parent_id": "beverages-sodas",
+    "name": "Coconut milk",
+    "strength": 0,
+    "description": "An opaque liquid made by pressing grated mature coconut flesh, often with added water. It has a creamy texture and a mild, nutty coconut flavor. Unsweetened coconut milk adds body to tropical cocktails without the added sugar found in cream of coconut.",
+    "origin": "Southeast Asia",
+    "color": "#f8f5ed",
+    "category": "Beverages & Sodas",
+    "created_at": null,
+    "updated_at": null,
+    "images": [
+        {
+            "uri": "file:///coconut-milk.webp",
+            "sort": 1,
+            "placeholder_hash": "NQiGBQBGe3BnmHZpZ1CqLPbpB5iGeId4hw",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredient_parts": [],
+    "prices": [],
+    "calculator_id": null,
+    "sugar_g_per_ml": null,
+    "acidity": null,
+    "distillery": null,
+    "units": "ml",
+    "taste_descriptors": [
+        "Creamy",
+        "Full body",
+        "Medium body",
+        "Nutty",
+        "Simple",
+        "Smooth",
+        "Tropical"
+    ]
+}

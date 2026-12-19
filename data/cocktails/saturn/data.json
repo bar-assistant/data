@@ -16,9 +16,9 @@
     "method": "Shake",
     "utensils": [],
     "parent_cocktail_id": null,
-    "year": null,
-    "author": null,
-    "origin_bar": null,
+    "year": 1967,
+    "author": "Popo",
+    "origin_bar": "",
     "images": [
         {
             "uri": "file:///saturn.webp",

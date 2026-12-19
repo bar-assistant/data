@@ -1,0 +1,93 @@
+{
+    "_id": "alabama-slammer",
+    "name": "Alabama Slammer",
+    "instructions": "1. Add the vodka, sloe gin, bourbon liqueur, and orange juice to a shaker with ice.\n2. Shake and strain into several shot glasses, or pour into an ice-filled tall glass.\n3. Top each serving with a dash of grenadine or a little more sloe gin.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "A sweet, fruity drink supposedly first mixed at the University of Alabama in the early 1970s and later reworked by Dale DeGroff. This version combines vodka, sloe gin, bourbon liqueur, and orange juice, served as shots or over ice in a tall glass.",
+    "source": null,
+    "garnish": "Dash of grenadine or sloe gin",
+    "abv": 12.43,
+    "tags": [
+        "Fruity",
+        "Sweet",
+        "Citrusy"
+    ],
+    "glass": "Highball",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Dale DeGroff",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///alabama-slammer.webp",
+            "sort": 1,
+            "placeholder_hash": "4YoGLwh6ZakHZHu6a7icmnp4ipBICJgH",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "vodka",
+            "name": "Vodka",
+            "sort": 1,
+            "amount": 1,
+            "units": "part",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "sloe-gin",
+            "name": "Sloe Gin",
+            "sort": 2,
+            "amount": 0.75,
+            "units": "part",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "southern-comfort",
+            "name": "Southern Comfort",
+            "sort": 3,
+            "amount": 1,
+            "units": "part",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "orange-juice",
+            "name": "Orange juice",
+            "sort": 4,
+            "amount": 4,
+            "units": "part",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "grenadine-syrup",
+            "name": "Grenadine Syrup",
+            "sort": 5,
+            "amount": 1,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

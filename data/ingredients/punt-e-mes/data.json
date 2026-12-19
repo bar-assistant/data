@@ -25,12 +25,12 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "bitter",
-        "balanced",
-        "complex",
-        "herbal",
-        "full body",
-        "lingering finish",
-        "herbaceous"
+        "Balanced",
+        "Bitter",
+        "Complex",
+        "Full body",
+        "Herbaceous",
+        "Herbal",
+        "Lingering finish"
     ]
 }

@@ -1,0 +1,95 @@
+{
+    "_id": "best-friend",
+    "name": "Best Friend",
+    "instructions": "1. Add all ingredients to a shaker with ice.\n2. Shake and strain into a double old fashioned glass over a large ice cube.\n3. Garnish with a dehydrated pineapple wheel, if desired.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Created by Karl Steuck for the opening menu at Condor Bar in Hotel El Roblar, this mezcal cocktail combines pineapple and lime with Campari and cinnamon syrup. Its flavors include smoky vegetal notes, bitter orange, pineapple, and cinnamon.",
+    "source": "https://cocktailvirgin.blogspot.com/2026/04/best-friend.html",
+    "garnish": "Dehydrated pineapple wheel (optional)",
+    "abv": 11.6,
+    "tags": [
+        "Smokey",
+        "Fruity",
+        "Citrusy",
+        "Bitter",
+        "Spicy"
+    ],
+    "glass": "Lowball",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Karl Steuck",
+    "origin_bar": "Condor Bar, Hotel El Roblar",
+    "images": [
+        {
+            "uri": "file:///best-friend.webp",
+            "sort": 1,
+            "placeholder_hash": "plkGLwjPeHh+ZYirlmeXd2pmWnAnBnUC",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "mezcal",
+            "name": "Mezcal",
+            "sort": 1,
+            "amount": 1.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "Convite Especial",
+            "substitutes": []
+        },
+        {
+            "_id": "campari",
+            "name": "Campari",
+            "sort": 2,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "pineapple-juice",
+            "name": "Pineapple juice",
+            "sort": 3,
+            "amount": 2,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lime-juice",
+            "name": "Lime juice",
+            "sort": 4,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "cinnamon-syrup",
+            "name": "Cinnamon syrup",
+            "sort": 5,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

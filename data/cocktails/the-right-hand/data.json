@@ -1,0 +1,83 @@
+{
+    "_id": "the-right-hand",
+    "name": "The Right Hand",
+    "instructions": "1. Combine all ingredients in a mixing glass over ice and stir until chilled.\n2. Strain into a coupe glass.\n3. Garnish with an orange twist.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Michael McIlroy’s the Right Hand cocktail recipe, created during his tenure at Milk & Honey, reads like a rum-based take on the Negroni.",
+    "source": "https://punchdrink.com/recipes/the-right-hand/",
+    "garnish": "orange twist",
+    "abv": 26.25,
+    "tags": [
+        "Bitter",
+        "Sweet",
+        "Citrusy",
+        "Herbal",
+        "Classic"
+    ],
+    "glass": "Lowball",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": "negroni",
+    "year": 2007,
+    "author": "Michael McIlroy",
+    "origin_bar": "Milk & Honey",
+    "images": [
+        {
+            "uri": "file:///the-right-hand.webp",
+            "sort": 1,
+            "placeholder_hash": "DQgGFwSPbXYZRaxBaCfWZ0yJVYBZBocH",
+            "copyright": "AI (gemini)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "brown-rum",
+            "name": "Brown Rum",
+            "sort": 1,
+            "amount": 1.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "sweet-vermouth",
+            "name": "Sweet Vermouth",
+            "sort": 2,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "campari",
+            "name": "Campari",
+            "sort": 3,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "angostura-cocoa-bitters",
+            "name": "Angostura cocoa bitters",
+            "sort": 4,
+            "amount": 2,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

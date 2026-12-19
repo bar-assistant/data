@@ -3,14 +3,64 @@
     "_parent_id": "syrups",
     "name": "Pineapple Syrup",
     "strength": 0,
-    "description": "In a blender, combine 10 oz. of pineapple juice, 10 oz. of granulated sugar, 1/2 oz. of gum Arabic powder (available in natural foods stores or online), and 1/4 tsp. citric acid, and blend until combined. Pour into a zip-sealed bag and place in a hot water bath (set to 145 degrees F, if using an immersion circulator) for 2 hours. Bottle for use; keeps refrigerated for up to 2 weeks.",
+    "description": "A nonalcoholic sweetener made by combining sugar with pineapple juice or infusing syrup with pineapple. It has a sweet, tangy pineapple flavor and is used in tropical cocktails and nonalcoholic drinks.\n\n1. In a blender, combine 10 oz. of pineapple juice, 10 oz. of granulated sugar, 1/2 oz. of gum Arabic powder (available in natural foods stores or online), and 1/4 tsp. citric acid, and blend until combined.\n2. Pour into a zip-sealed bag and place in a hot water bath (set to 145 degrees F, if using an immersion circulator) for 2 hours.\n3. Bottle for use; keeps refrigerated for up to 2 weeks.",
     "origin": null,
     "color": "#fae8c7",
-    "category": "Syrups",
+    "category": "Sweeteners > Syrups",
     "created_at": null,
     "updated_at": null,
-    "images": [],
-    "ingredient_parts": [],
+    "images": [
+        {
+            "uri": "file:///pineapple-syrup.webp",
+            "sort": 1,
+            "placeholder_hash": "ITuGJQRKsj9yqphXl5WAVwpmBzeFd4eIiA",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredient_parts": [
+        {
+            "_id": "pineapple-juice",
+            "_parent_id": null,
+            "name": "Pineapple juice",
+            "strength": 0,
+            "description": "Pineapple juice is extracted by passing fresh, ripe pineapple through a juice extractor (juicer) or by muddling fresh cut pineapple chunks and then straining out the solids.",
+            "origin": null,
+            "color": "#f4d65b",
+            "category": null,
+            "created_at": null,
+            "updated_at": null,
+            "images": [],
+            "ingredient_parts": [],
+            "prices": [],
+            "calculator_id": null,
+            "sugar_g_per_ml": null,
+            "acidity": null,
+            "distillery": null,
+            "units": null,
+            "taste_descriptors": []
+        },
+        {
+            "_id": "sugar",
+            "_parent_id": null,
+            "name": "Sugar",
+            "strength": 0,
+            "description": "White sugar",
+            "origin": null,
+            "color": null,
+            "category": null,
+            "created_at": null,
+            "updated_at": null,
+            "images": [],
+            "ingredient_parts": [],
+            "prices": [],
+            "calculator_id": null,
+            "sugar_g_per_ml": null,
+            "acidity": null,
+            "distillery": null,
+            "units": null,
+            "taste_descriptors": []
+        }
+    ],
     "prices": [],
     "calculator_id": null,
     "sugar_g_per_ml": 550,
@@ -18,11 +68,11 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "sweet",
-        "fruity",
-        "tropical",
-        "citrusy",
-        "sour",
-        "refreshing"
+        "Citrusy",
+        "Fruity",
+        "Refreshing",
+        "Sour",
+        "Sweet",
+        "Tropical"
     ]
 }

@@ -25,12 +25,12 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "spicy",
-        "complex",
-        "bitter",
-        "citrusy",
-        "lingering finish",
-        "warming",
-        "sweet"
+        "Bitter",
+        "Citrusy",
+        "Complex",
+        "Lingering finish",
+        "Spicy",
+        "Sweet",
+        "Warming"
     ]
 }

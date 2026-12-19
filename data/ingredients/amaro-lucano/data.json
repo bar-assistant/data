@@ -1,0 +1,36 @@
+{
+    "_id": "amaro-lucano",
+    "_parent_id": "amaro",
+    "name": "Amaro Lucano",
+    "strength": 28,
+    "description": "This Italian herbal liqueur is made with a blend of more than 30 herbs. It has a bittersweet flavor with notes of citrus peel and warm spice. It is typically served neat as a digestif or used to add herbal bitterness to cocktails.",
+    "origin": "Italy",
+    "color": "#4b2418",
+    "category": "Apéritif > Amaro",
+    "created_at": null,
+    "updated_at": null,
+    "images": [
+        {
+            "uri": "file:///amaro-lucano.webp",
+            "sort": 1,
+            "placeholder_hash": "WUmCBQAjiXN4h3T7mHaLcPfoCOd2iId4hw",
+            "copyright": "Lucano 1894"
+        }
+    ],
+    "ingredient_parts": [],
+    "prices": [],
+    "calculator_id": null,
+    "sugar_g_per_ml": null,
+    "acidity": null,
+    "distillery": "Lucano 1894",
+    "units": null,
+    "taste_descriptors": [
+        "Bitter",
+        "Citrusy",
+        "Complex",
+        "Herbaceous",
+        "Herbal",
+        "Spicy",
+        "Warming"
+    ]
+}

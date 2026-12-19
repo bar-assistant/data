@@ -1,15 +1,22 @@
 {
     "_id": "strawberry-shrub-syrup",
-    "_parent_id": "infusions",
+    "_parent_id": "syrups",
     "name": "Strawberry shrub syrup",
     "strength": 0,
-    "description": "- Wash, trim, and quarter 1 lb. of ripe strawberries.\n- Add to a mixing bowl with 2 cups of granulated sugar and toss to coat.\n- Gently mash the fruit with a fork.\n- Cover and let stand at room temperature for 1 hour, then refrigerate for at least 1 day (but 2 is ideal), periodically shaking the container to redistribute the contents.\n- Mix in 1 1/2 cups of apple cider vinegar, then strain and transfer the mixture into a resealable bottle, squeezing out as much liquid as you can.\n- Refrigerate and use within 2 weeks.",
+    "description": "Instructions:\n\n- Wash, trim, and quarter 1 lb. of ripe strawberries.\n- Add to a mixing bowl with 2 cups of granulated sugar and toss to coat.\n- Gently mash the fruit with a fork.\n- Cover and let stand at room temperature for 1 hour, then refrigerate for at least 1 day (but 2 is ideal), periodically shaking the container to redistribute the contents.\n- Mix in 1 1/2 cups of apple cider vinegar, then strain and transfer the mixture into a resealable bottle, squeezing out as much liquid as you can.\n- Refrigerate and use within 2 weeks.",
     "origin": null,
     "color": null,
-    "category": "Infusions",
+    "category": "Sweeteners > Syrups",
     "created_at": null,
     "updated_at": null,
-    "images": [],
+    "images": [
+        {
+            "uri": "file:///strawberry-shrub-syrup.webp",
+            "sort": 1,
+            "placeholder_hash": "1dmGDQJFepJ/gXykh3hxgAcHB7h3iHd4dw",
+            "copyright": "AI (openai)"
+        }
+    ],
     "ingredient_parts": [
         {
             "_id": "strawberry",
@@ -29,7 +36,50 @@
             "sugar_g_per_ml": null,
             "acidity": null,
             "distillery": null,
-            "units": null
+            "units": null,
+            "taste_descriptors": []
+        },
+        {
+            "_id": "sugar",
+            "_parent_id": null,
+            "name": "Sugar",
+            "strength": 0,
+            "description": "White sugar",
+            "origin": null,
+            "color": null,
+            "category": null,
+            "created_at": null,
+            "updated_at": null,
+            "images": [],
+            "ingredient_parts": [],
+            "prices": [],
+            "calculator_id": null,
+            "sugar_g_per_ml": null,
+            "acidity": null,
+            "distillery": null,
+            "units": null,
+            "taste_descriptors": []
+        },
+        {
+            "_id": "apple-cider-vinegar",
+            "_parent_id": null,
+            "name": "Apple cider vinegar",
+            "strength": 0,
+            "description": "Apple cider vinegar is a fermented beverage made from apple juice, typically produced through a double fermentation process: first by yeast converting sugars into alcohol, then by acetic acid bacteria converting alcohol into acetic acid. It has a sharp, tangy flavor with a slightly sweet aftertaste, often used in cocktails for balance, acidity, and depth.",
+            "origin": "United States",
+            "color": "#D4A574",
+            "category": null,
+            "created_at": null,
+            "updated_at": null,
+            "images": [],
+            "ingredient_parts": [],
+            "prices": [],
+            "calculator_id": null,
+            "sugar_g_per_ml": null,
+            "acidity": null,
+            "distillery": null,
+            "units": null,
+            "taste_descriptors": []
         }
     ],
     "prices": [],
@@ -39,9 +89,9 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "fruity",
-        "sweet",
-        "sour",
-        "refreshing"
+        "Fruity",
+        "Refreshing",
+        "Sour",
+        "Sweet"
     ]
 }

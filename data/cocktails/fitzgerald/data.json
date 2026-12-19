@@ -1,0 +1,92 @@
+{
+    "_id": "fitzgerald",
+    "name": "Fitzgerald",
+    "instructions": "1. Pre-chill an Old-fashioned glass and prepare a lemon wheel garnish.\n2. Shake all ingredients with ice.\n3. Strain into the glass filled with ice.\n4. Garnish with the lemon wheel.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Created by Dale DeGroff at the Rainbow Room in the early 1990s, the Fitzgerald is a tangy, fresh gin sour without egg white, combining juniper-led gin, lemon, rich sugar syrup and aromatic bitters.",
+    "source": "Raw text input",
+    "garnish": "Lemon wheel",
+    "abv": 18.47,
+    "tags": [
+        "Citrusy",
+        "Sour"
+    ],
+    "glass": null,
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Dale DeGroff",
+    "origin_bar": "Rainbow Room Promenade Bar",
+    "images": [
+        {
+            "uri": "file:///fitzgerald.webp",
+            "sort": 1,
+            "placeholder_hash": "bhkGFwJQdImXh3djeniIeXd3OYBTAUUG",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "gin",
+            "name": "Gin",
+            "sort": 1,
+            "amount": 50,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "Hayman's",
+            "substitutes": []
+        },
+        {
+            "_id": "lemon-juice",
+            "name": "Lemon juice",
+            "sort": 2,
+            "amount": 22.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "simple-syrup",
+            "name": "Simple Syrup",
+            "sort": 3,
+            "amount": 15,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "angostura-aromatic-bitters",
+            "name": "Angostura aromatic bitters",
+            "sort": 4,
+            "amount": 3,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "saline-solution",
+            "name": "Saline solution",
+            "sort": 5,
+            "amount": 2,
+            "units": "drop",
+            "optional": true,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

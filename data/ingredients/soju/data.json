@@ -1,0 +1,34 @@
+{
+    "_id": "soju",
+    "_parent_id": "spirits",
+    "name": "Soju",
+    "strength": 17,
+    "description": "A clear Korean spirit traditionally distilled from rice, though modern versions often use other starches such as sweet potatoes or tapioca. Standard unflavored soju has a mild, clean taste with a slight sweetness. It is commonly served neat and also mixed with beer or used as a base for cocktails.",
+    "origin": "Korea",
+    "color": "#ffffff",
+    "category": "Spirits",
+    "created_at": null,
+    "updated_at": null,
+    "images": [
+        {
+            "uri": "file:///soju.webp",
+            "sort": 1,
+            "placeholder_hash": "9feBBQBFWPd1ineJiLl/6ODVB7iGiId4iA",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredient_parts": [],
+    "prices": [],
+    "calculator_id": null,
+    "sugar_g_per_ml": null,
+    "acidity": null,
+    "distillery": null,
+    "units": null,
+    "taste_descriptors": [
+        "Clean finish",
+        "Light body",
+        "Simple",
+        "Smooth",
+        "Sweet"
+    ]
+}

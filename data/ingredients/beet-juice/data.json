@@ -9,7 +9,14 @@
     "category": "Juices",
     "created_at": null,
     "updated_at": null,
-    "images": [],
+    "images": [
+        {
+            "uri": "file:///beet-juice.webp",
+            "sort": 1,
+            "placeholder_hash": "0miGDQJIjbI/4lu2h49pZDP1Blp0mHZ4iA",
+            "copyright": "AI"
+        }
+    ],
     "ingredient_parts": [],
     "prices": [],
     "calculator_id": null,
@@ -18,8 +25,8 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "earthy",
-        "vegetal",
-        "sweet"
+        "Earthy",
+        "Sweet",
+        "Vegetal"
     ]
 }

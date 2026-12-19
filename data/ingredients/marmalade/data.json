@@ -25,12 +25,12 @@
     "distillery": null,
     "units": "oz",
     "taste_descriptors": [
-        "sweet",
-        "citrusy",
-        "fruity",
-        "sour",
-        "complex",
-        "bitter",
-        "balanced"
+        "Balanced",
+        "Bitter",
+        "Citrusy",
+        "Complex",
+        "Fruity",
+        "Sour",
+        "Sweet"
     ]
 }

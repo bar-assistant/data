@@ -9,7 +9,14 @@
     "category": null,
     "created_at": null,
     "updated_at": null,
-    "images": [],
+    "images": [
+        {
+            "uri": "file:///batter.webp",
+            "sort": 1,
+            "placeholder_hash": "H2qGDQI6nJRvlGVZeDl3kHMHKGh1iYBmVw",
+            "copyright": "AI (openai)"
+        }
+    ],
     "ingredient_parts": [],
     "prices": [],
     "calculator_id": null,
@@ -18,12 +25,12 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "sweet",
-        "buttery",
-        "warming",
-        "clove",
-        "spicy",
-        "complex",
-        "caramel"
+        "Buttery",
+        "Caramel",
+        "Clove",
+        "Complex",
+        "Spicy",
+        "Sweet",
+        "Warming"
     ]
 }

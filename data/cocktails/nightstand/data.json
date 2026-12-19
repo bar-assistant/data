@@ -1,0 +1,84 @@
+{
+    "_id": "nightstand",
+    "name": "Nightstand",
+    "instructions": "1. Add the Calvados, Suze, saline solution and absinthe to a chilled highball glass over ice.\n2. Top with chilled Fever-Tree Aromatic Tonic Water.\n3. Lightly stir, and garnish with a lemon twist.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Nathan McCarley-O’Neill uses both Suze and Aromatic Tonic for a double dose of herbal bitterness in his Calvados highball cocktail recipe.",
+    "source": "https://punchdrink.com/recipes/nightstand/",
+    "garnish": "lemon twist",
+    "abv": 14.25,
+    "tags": [
+        "Bitter",
+        "Herbal",
+        "Fruity",
+        "Sweet",
+        "Refreshing",
+        "Complex"
+    ],
+    "glass": "Highball",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Nathan McCarley-O'Neill",
+    "origin_bar": "The NoMad Bar",
+    "images": [
+        {
+            "uri": "file:///nightstand.webp",
+            "sort": 1,
+            "placeholder_hash": "MOgJNwaYd3mAdomIeJiXhmeGeHB3B3QH",
+            "copyright": "Punch Staff | Lizzie Munro"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "apple-brandy",
+            "name": "Apple Brandy",
+            "sort": 1,
+            "amount": 1.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "suze",
+            "name": "Suze",
+            "sort": 2,
+            "amount": 0.25,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "absinthe",
+            "name": "Absinthe",
+            "sort": 3,
+            "amount": 1,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "tonic",
+            "name": "Tonic",
+            "sort": 4,
+            "amount": 2,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": 3,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

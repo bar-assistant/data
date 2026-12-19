@@ -25,12 +25,12 @@
     "distillery": "Antica Erboristeria Cappelletti",
     "units": "ml",
     "taste_descriptors": [
-        "bitter",
-        "piney",
-        "herbaceous",
-        "herbal",
-        "complex",
-        "fruity",
-        "smoky"
+        "Bitter",
+        "Complex",
+        "Fruity",
+        "Herbaceous",
+        "Herbal",
+        "Piney",
+        "Smoky"
     ]
 }

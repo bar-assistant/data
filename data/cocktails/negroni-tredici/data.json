@@ -1,12 +1,12 @@
 {
     "_id": "negroni-tredici",
     "name": "Negroni Tredici",
-    "instructions": "Add ingreds to mixing glass and stir with ice to chill; strain into rocks glass over large cube, garnish.",
+    "instructions": "1. Add ingredients to mixing glass and stir with ice to chill\n2. Strain into rocks glass over large cube\n3. Garnish",
     "created_at": null,
     "updated_at": null,
     "description": "Delicious riff. A bit smoother, less bitter, less sweet and more citrusy than the standard version.",
     "source": "https://www.reddit.com/r/cocktails/comments/1i0s0es/negroni_tredici/",
-    "garnish": null,
+    "garnish": "lemon peel",
     "abv": 25.79,
     "tags": [
         "Negroni",
@@ -18,9 +18,9 @@
     "method": "Stir",
     "utensils": [],
     "parent_cocktail_id": null,
-    "year": null,
-    "author": "",
-    "origin_bar": null,
+    "year": 2009,
+    "author": "Toby Maloney",
+    "origin_bar": "The Violet Hour",
     "images": [
         {
             "uri": "file:///negroni-tredici.webp",

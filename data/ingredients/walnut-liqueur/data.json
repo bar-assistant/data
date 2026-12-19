@@ -25,12 +25,12 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "balanced",
-        "nutty",
-        "smooth",
-        "complex",
-        "sweet",
-        "lingering finish",
-        "full body"
+        "Balanced",
+        "Complex",
+        "Full body",
+        "Lingering finish",
+        "Nutty",
+        "Smooth",
+        "Sweet"
     ]
 }

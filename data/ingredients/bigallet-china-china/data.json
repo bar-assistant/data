@@ -25,12 +25,12 @@
     "distillery": "Bigallet (Barcelona, Spain)",
     "units": null,
     "taste_descriptors": [
-        "complex",
-        "sweet",
-        "herbal",
-        "herbaceous",
-        "citrusy",
-        "bitter",
-        "warming"
+        "Bitter",
+        "Citrusy",
+        "Complex",
+        "Herbaceous",
+        "Herbal",
+        "Sweet",
+        "Warming"
     ]
 }

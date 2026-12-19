@@ -1,0 +1,83 @@
+{
+    "_id": "mig-royale",
+    "name": "MIG Royale",
+    "instructions": "1. Shake the gin, Cointreau, maraschino liqueur, and lemon juice with ice.\n2. Strain into a coupe.\n3. Top with dry Champagne and serve without a garnish.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "A sparkling gin cocktail with tart lemon, orange and maraschino liqueurs, and a dry Champagne finish.",
+    "source": "Death&Co",
+    "garnish": null,
+    "abv": 25.02,
+    "tags": [
+        "Citrusy",
+        "Sour",
+        "Fruity",
+        "Dry",
+        "Fizz"
+    ],
+    "glass": "Coupe",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 2007,
+    "author": "Phil Ward",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///mig-royale.webp",
+            "sort": 1,
+            "placeholder_hash": "CQgKDwAHl4iGd4h4eSa4d4eJeoBYB4cG",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "gin",
+            "name": "Gin",
+            "sort": 1,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "cointreau",
+            "name": "Cointreau",
+            "sort": 2,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "maraschino",
+            "name": "Maraschino",
+            "sort": 3,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lemon-juice",
+            "name": "Lemon juice",
+            "sort": 4,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

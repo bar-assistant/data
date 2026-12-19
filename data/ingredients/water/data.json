@@ -1,12 +1,12 @@
 {
     "_id": "water",
-    "_parent_id": "beverages",
+    "_parent_id": "beverages-sodas",
     "name": "Water",
     "strength": 0,
     "description": "It's water.",
     "origin": "Worldwide",
     "color": "#fff",
-    "category": "Beverages",
+    "category": "Beverages & Sodas",
     "created_at": null,
     "updated_at": null,
     "images": [
@@ -25,9 +25,9 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "simple",
-        "refreshing",
-        "clean finish",
-        "light body"
+        "Clean finish",
+        "Light body",
+        "Refreshing",
+        "Simple"
     ]
 }

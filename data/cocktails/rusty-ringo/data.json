@@ -8,18 +8,24 @@
     "source": "https://punchdrink.com/recipes/rusty-ringo/",
     "garnish": "gold leaf",
     "abv": 33.33,
-    "tags": [],
+    "tags": [
+        "Fruity",
+        "Sweet",
+        "Herbal",
+        "Spicy",
+        "Complex"
+    ],
     "glass": "Lowball",
     "method": "Stir",
     "utensils": [],
     "parent_cocktail_id": null,
     "year": null,
-    "author": null,
-    "origin_bar": null,
+    "author": "Kenta Goto",
+    "origin_bar": "Goto",
     "images": [
         {
             "uri": "file:///rusty-ringo.webp",
-            "sort": 0,
+            "sort": 1,
             "placeholder_hash": "0GkGHwQhd6aDeIdwilh4SZiHKTMHoHMD",
             "copyright": "Punch Staff"
         }

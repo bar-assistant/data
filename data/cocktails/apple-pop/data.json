@@ -1,0 +1,82 @@
+{
+    "_id": "apple-pop",
+    "name": "Apple Pop",
+    "instructions": "1. Combine the apple brandy, pear brandy, and blanc vermouth in a highball glass.\n2. Add ice cubes and stir for 3 seconds.\n3. Add the apple celery soda and stir once.\n4. Garnish with a mint sprig and a celery leaf.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Inspired by the simplicity of a gin and tonic, this refreshing highball pairs unaged French apple brandy and a touch of pear brandy with herbal blanc vermouth and homemade apple celery soda.",
+    "source": "Cocktail Codex",
+    "garnish": "Mint sprig and celery leaf",
+    "abv": 9.09,
+    "tags": [
+        "Herbal",
+        "Refreshing",
+        "Fruity",
+        "Herbacious"
+    ],
+    "glass": "Highball",
+    "method": "Build",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 2015,
+    "author": "Devon Tarby",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///apple-pop.webp",
+            "sort": 1,
+            "placeholder_hash": "bBkGFwKUd3hweoaEiJdnp1h5WFB3gnAH",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "apple-brandy",
+            "name": "Apple Brandy",
+            "sort": 1,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "Drouin Blanche de Normandie, unaged",
+            "substitutes": []
+        },
+        {
+            "_id": "pear-brandy",
+            "name": "Pear Brandy",
+            "sort": 2,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "Clear Creek",
+            "substitutes": []
+        },
+        {
+            "_id": "vermouth-bianco",
+            "name": "Vermouth Bianco",
+            "sort": 3,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "Dolin",
+            "substitutes": []
+        },
+        {
+            "_id": "apple-celery-soda",
+            "name": "Apple celery soda",
+            "sort": 4,
+            "amount": 5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

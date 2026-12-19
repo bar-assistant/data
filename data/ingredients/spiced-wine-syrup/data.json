@@ -9,7 +9,14 @@
     "category": "Sweeteners > Syrups",
     "created_at": null,
     "updated_at": null,
-    "images": [],
+    "images": [
+        {
+            "uri": "file:///spiced-wine-syrup.webp",
+            "sort": 1,
+            "placeholder_hash": "TjiGBQBFl0h/gHyzqM9q9342B7h2iHd4eA",
+            "copyright": "AI (openai)"
+        }
+    ],
     "ingredient_parts": [],
     "prices": [],
     "calculator_id": null,
@@ -18,11 +25,11 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "sweet",
-        "clove",
-        "warming",
-        "complex",
-        "spicy",
-        "fruity"
+        "Clove",
+        "Complex",
+        "Fruity",
+        "Spicy",
+        "Sweet",
+        "Warming"
     ]
 }

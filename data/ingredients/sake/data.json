@@ -24,5 +24,7 @@
     "acidity": null,
     "distillery": null,
     "units": "oz",
-    "taste_descriptors": []
+    "taste_descriptors": [
+        "Smooth"
+    ]
 }

@@ -1,0 +1,106 @@
+{
+    "_id": "kahunas-atoll",
+    "name": "Kahuna's Atoll",
+    "instructions": "1. Whip shake all ingredients with crushed ice.\n2. Pour into a Collins glass.\n3. Garnish with two pineapple wedges and two pineapple leaves, or a paper umbrella.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "A bourbon and sweet vermouth cocktail with pineapple, grenadine, passion fruit, and lime, described as a Manhattan crossed with Kahiki's Port Light. Bourbon and passion fruit aromas lead into berry, lime, and pineapple notes.",
+    "source": "https://cocktailvirgin.blogspot.com/2026/11/kahunas-atoll.html",
+    "garnish": "Two pineapple wedges and two pineapple leaves; a paper umbrella is noted as an alternative.",
+    "abv": 11.95,
+    "tags": [
+        "Fruity",
+        "Citrusy",
+        "Sweet",
+        "Tiki"
+    ],
+    "glass": "Tiki",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Jeff Zillman",
+    "origin_bar": "Anvil",
+    "images": [
+        {
+            "uri": "file:///kahunas-atoll.webp",
+            "sort": 1,
+            "placeholder_hash": "3kkGFwbxUI0cVIt+d4hpN3pn2EBKC3AH",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "bourbon-whiskey",
+            "name": "Bourbon Whiskey",
+            "sort": 1,
+            "amount": 1.25,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "Old Grand Dad Bonded",
+            "substitutes": []
+        },
+        {
+            "_id": "sweet-vermouth",
+            "name": "Sweet Vermouth",
+            "sort": 2,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "pineapple-juice",
+            "name": "Pineapple juice",
+            "sort": 3,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "grenadine-syrup",
+            "name": "Grenadine Syrup",
+            "sort": 4,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "passionfruit-syrup",
+            "name": "Passionfruit syrup",
+            "sort": 5,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lime-juice",
+            "name": "Lime juice",
+            "sort": 6,
+            "amount": 0.25,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

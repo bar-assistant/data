@@ -1,12 +1,12 @@
 {
     "_id": "grapefruit-soda",
-    "_parent_id": "beverages",
+    "_parent_id": "beverages-sodas",
     "name": "Grapefruit soda",
     "strength": 0,
     "description": "Carbonized grapefruit soda",
     "origin": "Worlwide",
     "color": "#f87d67",
-    "category": "Beverages",
+    "category": "Beverages & Sodas",
     "created_at": null,
     "updated_at": null,
     "images": [
@@ -25,12 +25,12 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "fruity",
-        "citrusy",
-        "fizzy",
-        "sweet",
-        "sour",
-        "refreshing",
-        "crisp"
+        "Citrusy",
+        "Crisp",
+        "Fizzy",
+        "Fruity",
+        "Refreshing",
+        "Sour",
+        "Sweet"
     ]
 }

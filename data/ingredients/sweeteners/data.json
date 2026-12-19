@@ -9,7 +9,14 @@
     "category": null,
     "created_at": null,
     "updated_at": null,
-    "images": [],
+    "images": [
+        {
+            "uri": "file:///sweeteners.webp",
+            "sort": 1,
+            "placeholder_hash": "nZuGDQJGeIePYXqVh3WAcwc3B6h2iId4iA",
+            "copyright": "AI (openai)"
+        }
+    ],
     "ingredient_parts": [],
     "prices": [],
     "calculator_id": null,
@@ -18,8 +25,8 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "sweet",
-        "balanced",
-        "complex"
+        "Balanced",
+        "Complex",
+        "Sweet"
     ]
 }

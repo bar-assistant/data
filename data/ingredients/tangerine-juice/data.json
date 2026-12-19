@@ -9,7 +9,14 @@
     "category": "Juices",
     "created_at": null,
     "updated_at": null,
-    "images": [],
+    "images": [
+        {
+            "uri": "file:///tangerine-juice.webp",
+            "sort": 1,
+            "placeholder_hash": "YqyCDQInOKwv15o4hXTQMwh9MRtgqph3aA",
+            "copyright": "AI (openai)"
+        }
+    ],
     "ingredient_parts": [],
     "prices": [],
     "calculator_id": null,
@@ -18,12 +25,12 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "sweet",
-        "citrusy",
-        "fruity",
-        "floral",
-        "refreshing",
-        "complex",
-        "herbal"
+        "Citrusy",
+        "Complex",
+        "Floral",
+        "Fruity",
+        "Herbal",
+        "Refreshing",
+        "Sweet"
     ]
 }

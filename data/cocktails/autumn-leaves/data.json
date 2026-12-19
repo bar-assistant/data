@@ -1,0 +1,81 @@
+{
+    "_id": "autumn-leaves",
+    "name": "Autumn Leaves",
+    "instructions": "1. Combine the rye, apple brandy, vermouth, Strega, and cinnamon tincture* in a mixing glass.\n2. Add ice and stir until chilled.\n3. Strain into an ice-filled old fashioned glass.\n4. Garnish with the orange peel.\n\n*To make cinnamon tincture, soak 4 ounces whole cinnamon sticks in 16 oz grain alcohol for three weeks. Strain solids and bottle.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "A stirred cocktail combining rye whiskey, apple brandy, vermouth, and Strega, accented with cinnamon tincture and orange peel.",
+    "source": "https://jeffreymorgenthaler.com/autumn-leaves/",
+    "garnish": "Orange peel",
+    "abv": 27.83,
+    "tags": [
+        "Spicy",
+        "Herbal",
+        "Fruity"
+    ],
+    "glass": "Lowball",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 2008,
+    "author": "Jeffrey Morgenthaler",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///autumn-leaves.webp",
+            "sort": 1,
+            "placeholder_hash": "yygGHwYGOLp0mHmSemeYdWiKaFAXBnQB",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "rye-whiskey",
+            "name": "Rye whiskey",
+            "sort": 1,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "apple-brandy",
+            "name": "Apple Brandy",
+            "sort": 2,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "sweet-vermouth",
+            "name": "Sweet Vermouth",
+            "sort": 3,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "strega",
+            "name": "Strega",
+            "sort": 4,
+            "amount": 0.25,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

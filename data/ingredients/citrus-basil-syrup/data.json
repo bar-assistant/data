@@ -6,10 +6,17 @@
     "description": "A sugar-based syrup infused with fresh basil leaves and citrus juice or zest. It is primarily used to add herbal and acidic notes to non-alcoholic beverages, mocktails, and mixed drinks. The preparation involves steeping the herbs in a simple syrup base.\n\n### Instructions\n- 1 cup water\n- 1 cup white sugar\n- 1 1/2-inch piece of Buddha’s hand citron, peeled and diced (use the “fingers,” including the flesh)\n- 1 1/2 to 2 dried makrut lime leaves\n- 1 ounce lemon juice\n- 2 to 3 basil leaves\n- peel of 1 lime, pith removed\n\nAdd water and sugar to a small saucepan over low heat, stirring to incorporate. Raise heat to medium, and add the Buddha’s hand, lime leaves and lemon juice. Bring to a boil. Reduce the temperature to low and add the basil. Cover the syrup and simmer for 10 to 15 minutes. (Let it steep longer, off heat, if you prefer a stronger basil flavor.) Remove from the stove and add the lime peel. Allow the syrup to cool, then strain into a nonreactive container. Keeps, refrigerated, for up to 3 weeks.\n\nIf you cannot obtain Buddha’s hand, combine 5 ounces of lemon juice, 3 ounces of water and 1 whole lemon sliced into wheels, and following the recipe as directed.",
     "origin": null,
     "color": "#ffffff",
-    "category": "Syrups > Simple Syrup",
+    "category": "Sweeteners > Syrups > Simple Syrup",
     "created_at": null,
     "updated_at": null,
-    "images": [],
+    "images": [
+        {
+            "uri": "file:///citrus-basil-syrup.webp",
+            "sort": 1,
+            "placeholder_hash": "7CqCDQBGegBtpnh5VjaAYhBICJh3iHd4dw",
+            "copyright": "AI (openai)"
+        }
+    ],
     "ingredient_parts": [
         {
             "_id": "basil",
@@ -29,7 +36,8 @@
             "sugar_g_per_ml": null,
             "acidity": null,
             "distillery": null,
-            "units": null
+            "units": null,
+            "taste_descriptors": []
         },
         {
             "_id": "lemon-juice",
@@ -49,7 +57,8 @@
             "sugar_g_per_ml": null,
             "acidity": null,
             "distillery": null,
-            "units": null
+            "units": null,
+            "taste_descriptors": []
         },
         {
             "_id": "sugar",
@@ -69,7 +78,8 @@
             "sugar_g_per_ml": null,
             "acidity": null,
             "distillery": null,
-            "units": null
+            "units": null,
+            "taste_descriptors": []
         },
         {
             "_id": "water",
@@ -89,7 +99,8 @@
             "sugar_g_per_ml": null,
             "acidity": null,
             "distillery": null,
-            "units": null
+            "units": null,
+            "taste_descriptors": []
         }
     ],
     "prices": [],
@@ -99,12 +110,12 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "sweet",
-        "citrusy",
-        "herbaceous",
-        "herbal",
-        "sour",
-        "complex",
-        "refreshing"
+        "Citrusy",
+        "Complex",
+        "Herbaceous",
+        "Herbal",
+        "Refreshing",
+        "Sour",
+        "Sweet"
     ]
 }

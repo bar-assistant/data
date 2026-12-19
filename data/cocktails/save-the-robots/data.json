@@ -1,0 +1,95 @@
+{
+    "_id": "save-the-robots",
+    "name": "Save the Robots",
+    "instructions": "1. Stir all ingredients with ice.\n2. Strain into an old fashioned glass.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Inspired by the Nautical Mile and Ce Soir, this cocktail combines gin and Calvados with herbal modifiers. Pine and herbal aromas lead to caramel and honey notes, followed by juniper, apple, and vegetal flavors. It is named after an after-hours club in New York City's East Village.",
+    "source": "https://cocktailvirgin.blogspot.com/2025/12/save-robots.html",
+    "garnish": null,
+    "abv": 28.42,
+    "tags": [
+        "Herbal",
+        "Bitter",
+        "Sweet",
+        "Fruity",
+        "Complex"
+    ],
+    "glass": "Lowball",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 2025,
+    "author": "",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///save-the-robots.webp",
+            "sort": 1,
+            "placeholder_hash": "SVkGFwIsX9eknamCfKh4h4mL2EMKL5QA",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "gin",
+            "name": "Gin",
+            "sort": 1,
+            "amount": 1.25,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "apple-brandy",
+            "name": "Apple Brandy",
+            "sort": 2,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "cynar",
+            "name": "Cynar",
+            "sort": 3,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "yellow-chartreuse",
+            "name": "Yellow Chartreuse",
+            "sort": 4,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "orange-bitters",
+            "name": "Orange bitters",
+            "sort": 5,
+            "amount": 1,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

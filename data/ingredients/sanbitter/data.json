@@ -1,12 +1,12 @@
 {
     "_id": "sanbitter",
-    "_parent_id": "beverages",
+    "_parent_id": "beverages-sodas",
     "name": "Sanbitter",
     "strength": 0,
     "description": "Sanbittèr is very similar to Campari, with a bold bitter orange flavor and notes of grapefruit. A key distinction is that Sanbittèr contains no alcohol. It’s mildly carbonated and refreshingly dry on the finish. Despite the bitter profile, it is fairly sweet, with 15.8g of sugar per bottle.",
     "origin": "Italy",
     "color": "#f72d2d",
-    "category": "Beverages",
+    "category": "Beverages & Sodas",
     "created_at": null,
     "updated_at": null,
     "images": [
@@ -25,12 +25,12 @@
     "distillery": null,
     "units": "topup",
     "taste_descriptors": [
-        "bitter",
-        "sweet",
-        "fruity",
-        "citrusy",
-        "dry",
-        "refreshing",
-        "fizzy"
+        "Bitter",
+        "Citrusy",
+        "Dry",
+        "Fizzy",
+        "Fruity",
+        "Refreshing",
+        "Sweet"
     ]
 }

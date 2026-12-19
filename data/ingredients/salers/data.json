@@ -25,12 +25,12 @@
     "distillery": "Distillerie de la Salers",
     "units": null,
     "taste_descriptors": [
-        "earthy",
-        "herbal",
-        "herbaceous",
-        "bitter",
-        "complex",
-        "dry",
-        "vegetal"
+        "Bitter",
+        "Complex",
+        "Dry",
+        "Earthy",
+        "Herbaceous",
+        "Herbal",
+        "Vegetal"
     ]
 }

@@ -25,9 +25,9 @@
     "distillery": null,
     "units": "wedges",
     "taste_descriptors": [
-        "sour",
-        "citrusy",
-        "fruity",
-        "refreshing"
+        "Citrusy",
+        "Fruity",
+        "Refreshing",
+        "Sour"
     ]
 }

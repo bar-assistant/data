@@ -25,12 +25,12 @@
     "distillery": null,
     "units": "dashes",
     "taste_descriptors": [
-        "bitter",
-        "floral",
-        "nutty",
-        "chocolatey",
-        "complex",
-        "roasty",
-        "herbal"
+        "Bitter",
+        "Chocolatey",
+        "Complex",
+        "Floral",
+        "Herbal",
+        "Nutty",
+        "Roasty"
     ]
 }

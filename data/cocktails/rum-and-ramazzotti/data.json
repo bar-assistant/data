@@ -20,18 +20,12 @@
     "utensils": [],
     "parent_cocktail_id": null,
     "year": null,
-    "author": null,
-    "origin_bar": null,
+    "author": "Kimberly Salem",
+    "origin_bar": "",
     "images": [
         {
-            "uri": "file:///rum-and-ramazzotti-1.webp",
+            "uri": "file:///rum-and-ramazzotti.webp",
             "sort": 1,
-            "placeholder_hash": "DAgKJwQKlZl1mnd2iGeYp2h3aCBXBXEG",
-            "copyright": "grouchy bartender"
-        },
-        {
-            "uri": "file:///rum-and-ramazzotti-2.webp",
-            "sort": 2,
             "placeholder_hash": "4BgOHwSveIWkd3iMiWeYSFh5aUAoBnQD",
             "copyright": "AI (Gemini)"
         }

@@ -9,7 +9,14 @@
     "category": "Spirits > Mezcal",
     "created_at": null,
     "updated_at": null,
-    "images": [],
+    "images": [
+        {
+            "uri": "file:///fig-infused-mezcal.webp",
+            "sort": 1,
+            "placeholder_hash": "IUqGDQJFd4h/cYVpd3eHcAdYB7iHeHd4dw",
+            "copyright": "AI (openai)"
+        }
+    ],
     "ingredient_parts": [
         {
             "_id": "fig-jam",
@@ -29,7 +36,8 @@
             "sugar_g_per_ml": null,
             "acidity": null,
             "distillery": null,
-            "units": null
+            "units": null,
+            "taste_descriptors": []
         },
         {
             "_id": "mezcal",
@@ -49,7 +57,8 @@
             "sugar_g_per_ml": null,
             "acidity": null,
             "distillery": null,
-            "units": null
+            "units": null,
+            "taste_descriptors": []
         }
     ],
     "prices": [],
@@ -59,8 +68,8 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "fruity",
-        "sweet",
-        "smoky"
+        "Fruity",
+        "Smoky",
+        "Sweet"
     ]
 }

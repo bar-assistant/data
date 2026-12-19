@@ -1,0 +1,84 @@
+{
+    "_id": "honeysuckle-daiquiri",
+    "name": "Honeysuckle Daiquiri",
+    "instructions": "1. Chill a coupe glass and prepare a mint leaf or an in-season honeysuckle flower.\n2. Shake the rum, lemon juice, orange juice, and honey syrup with ice.\n3. Fine-strain into the chilled coupe.\n4. Float the mint leaf on the drink or clip the honeysuckle flower to the rim.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Adapted from a recipe in David A. Embury’s 1948 book The Fine Art of Mixing Drinks, this Daiquiri uses honey syrup in place of sugar and pairs light gold rum with fresh lemon and orange juices.",
+    "source": "Raw text input",
+    "garnish": "Mint leaf floated on the drink, or an in-season honeysuckle flower clipped to the rim",
+    "abv": 16.7,
+    "tags": [
+        "Citrusy",
+        "Sweet",
+        "Sour",
+        "Floral",
+        "Refreshing",
+        "Classic"
+    ],
+    "glass": "Coupe",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": "daiquiri",
+    "year": 1948,
+    "author": "David A. Embury",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///honeysuckle-daiquiri.webp",
+            "sort": 1,
+            "placeholder_hash": "LikGHwJJVodgZnZ8eMeKiIhndvRYAV0E",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "brown-rum",
+            "name": "Brown Rum",
+            "sort": 1,
+            "amount": 60,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lemon-juice",
+            "name": "Lemon juice",
+            "sort": 2,
+            "amount": 20,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "orange-juice",
+            "name": "Orange juice",
+            "sort": 3,
+            "amount": 15,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "honey-syrup",
+            "name": "Honey Syrup",
+            "sort": 4,
+            "amount": 20,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

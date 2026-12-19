@@ -1,0 +1,96 @@
+{
+    "_id": "second-line-season",
+    "name": "Second Line Season",
+    "instructions": "1. Using a lemon wedge, coat the rim of a wine glass.\n2. Using the lemon juice, run a fine layer of sugar on half the rim.\n3. Fill the glass with pebble ice and then arrange 3 to 4 dried apple slices on the inside of the glass.\n4. Combine the ingredients in a mixing tin and shake with ice.\n5. Strain into the prepared glass.\n6. Garnish with microplaned nutmeg.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "At their forthcoming revival of New Orleans' historic Jewel of the South, industry veterans Nick Detrich and Chris Hannah will serve elegant, understated cocktails like this brandy-based Second Line Season.",
+    "source": "https://punchdrink.com/recipes/second-line-season/",
+    "garnish": "apple slices, microplaned nutmeg",
+    "abv": 31.09,
+    "tags": [
+        "Fruity",
+        "Citrusy",
+        "Sour",
+        "Spicy",
+        "Herbal",
+        "Complex"
+    ],
+    "glass": "Lowball",
+    "method": "Layer",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "",
+    "origin_bar": "Jewel of the South",
+    "images": [
+        {
+            "uri": "file:///second-line-season.webp",
+            "sort": 1,
+            "placeholder_hash": "oxgKFwKTeHifd3iJd1iHeHd3GAM6MqAE",
+            "copyright": "Punch Staff | Daniel Krieger"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "apple-brandy",
+            "name": "Apple Brandy",
+            "sort": 1,
+            "amount": 2,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "preferably Lemorton Calvados Reserve",
+            "substitutes": []
+        },
+        {
+            "_id": "lemon-juice",
+            "name": "Lemon juice",
+            "sort": 2,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "amaro-montenegro",
+            "name": "Amaro Montenegro",
+            "sort": 3,
+            "amount": 2,
+            "units": "barspoon",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "maraschino",
+            "name": "Maraschino",
+            "sort": 4,
+            "amount": 1,
+            "units": "barspoon",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "bokers-bitters",
+            "name": "Boker's bitters",
+            "sort": 5,
+            "amount": 2,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

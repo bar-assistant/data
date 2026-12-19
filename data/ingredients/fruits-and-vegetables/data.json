@@ -14,7 +14,7 @@
             "uri": "file:///fruits-and-vegetables.webp",
             "sort": 0,
             "placeholder_hash": "HFqGDQI4YoqGaJy3BwqKd2CIJ2h2iICIaA",
-            "copyright": "AI"
+            "copyright": ""
         }
     ],
     "ingredient_parts": [],
@@ -25,12 +25,12 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "fruity",
-        "refreshing",
-        "complex",
-        "vegetal",
-        "citrusy",
-        "crisp",
-        "sweet"
+        "Citrusy",
+        "Complex",
+        "Crisp",
+        "Fruity",
+        "Refreshing",
+        "Sweet",
+        "Vegetal"
     ]
 }

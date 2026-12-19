@@ -25,12 +25,12 @@
     "distillery": "Ciarlo Distillery",
     "units": null,
     "taste_descriptors": [
-        "bitter",
-        "complex",
-        "herbaceous",
-        "herbal",
-        "sweet",
-        "balanced",
-        "warming"
+        "Balanced",
+        "Bitter",
+        "Complex",
+        "Herbaceous",
+        "Herbal",
+        "Sweet",
+        "Warming"
     ]
 }

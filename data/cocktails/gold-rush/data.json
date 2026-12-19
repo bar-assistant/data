@@ -9,19 +9,22 @@
     "garnish": "Garnish with a lemon twist.",
     "abv": 17.07,
     "tags": [
-        "Sour"
+        "Sour",
+        "Citrusy",
+        "Sweet",
+        "Classic"
     ],
     "glass": "Lowball",
     "method": "Shake",
     "utensils": [],
     "parent_cocktail_id": null,
-    "year": null,
-    "author": null,
-    "origin_bar": null,
+    "year": 2000,
+    "author": "",
+    "origin_bar": "Milk & Honey",
     "images": [
         {
             "uri": "file:///gold-rush.webp",
-            "sort": 0,
+            "sort": 1,
             "placeholder_hash": "lRgORwgId7iIeIeBeniHeJiHh2BICIQF",
             "copyright": "Liquor.com"
         }

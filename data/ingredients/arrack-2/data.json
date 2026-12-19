@@ -1,0 +1,30 @@
+{
+    "_id": "arrack-2",
+    "_parent_id": "sugarcane-based-spirits",
+    "name": "Arrack",
+    "strength": 40,
+    "description": "Arrack is a distilled alcoholic drink typically produced in India, Sri Lanka and Southeast Asia, made from the fermented sap of coconut flowers or sugarcane, and also with grain (e.g. red rice) or fruit depending upon the country of origin.",
+    "origin": "India",
+    "color": "#cb5d0e",
+    "category": "Spirits > Sugarcane-based spirits",
+    "created_at": null,
+    "updated_at": null,
+    "images": [
+        {
+            "uri": "file:///arrack-2.webp",
+            "sort": 1,
+            "placeholder_hash": "KJuCDQIefayAeXlmRyN/JfZXBweHh4d3eA",
+            "copyright": "Rockland"
+        }
+    ],
+    "ingredient_parts": [],
+    "prices": [],
+    "calculator_id": null,
+    "sugar_g_per_ml": 2,
+    "acidity": null,
+    "distillery": null,
+    "units": "ml",
+    "taste_descriptors": [
+        "Warming"
+    ]
+}

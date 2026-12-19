@@ -14,8 +14,8 @@
     "utensils": [],
     "parent_cocktail_id": null,
     "year": null,
-    "author": null,
-    "origin_bar": null,
+    "author": "Dale DeGroff",
+    "origin_bar": "",
     "images": [
         {
             "uri": "file:///ritz-cocktail.webp",

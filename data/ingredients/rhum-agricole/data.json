@@ -25,9 +25,9 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "vegetal",
-        "herbaceous",
-        "herbal",
-        "warming"
+        "Herbaceous",
+        "Herbal",
+        "Vegetal",
+        "Warming"
     ]
 }

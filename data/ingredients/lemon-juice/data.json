@@ -33,10 +33,11 @@
             "ingredient_parts": [],
             "prices": [],
             "calculator_id": null,
-            "sugar_g_per_ml": 25,
+            "sugar_g_per_ml": null,
             "acidity": null,
             "distillery": null,
-            "units": null
+            "units": null,
+            "taste_descriptors": []
         }
     ],
     "prices": [],
@@ -46,10 +47,10 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "sour",
-        "citrusy",
-        "fruity",
-        "refreshing",
-        "simple"
+        "Citrusy",
+        "Fruity",
+        "Refreshing",
+        "Simple",
+        "Sour"
     ]
 }

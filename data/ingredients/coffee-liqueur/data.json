@@ -25,12 +25,12 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "sweet",
-        "coffee",
-        "complex",
-        "roasty",
-        "bitter",
-        "toasty",
-        "full body"
+        "Bitter",
+        "Coffee",
+        "Complex",
+        "Full body",
+        "Roasty",
+        "Sweet",
+        "Toasty"
     ]
 }

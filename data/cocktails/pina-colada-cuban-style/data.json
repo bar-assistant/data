@@ -1,0 +1,84 @@
+{
+    "_id": "pina-colada-cuban-style",
+    "name": "Piña Colada (Cuban Style)",
+    "instructions": "1. Pre-chill a Collins glass or pineapple shell glass.\n2. Shake all ingredients with ice.\n3. Strain into the ice-filled glass.\n4. Garnish with a lime wedge.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "A coconut-free Cuban-style Piña Colada, essentially a pineapple-flavoured Daiquiri with a smooth, balanced profile. This recipe is based on the December 1922 edition of Travel Magazine, the first known written reference to a Piña Colada.",
+    "source": "Raw text input",
+    "garnish": "Lime wedge",
+    "abv": 9.85,
+    "tags": [
+        "Fruity",
+        "Citrusy",
+        "Tropical",
+        "Sweet",
+        "Sour",
+        "Refreshing"
+    ],
+    "glass": "Highball",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": "pina-colada",
+    "year": 1922,
+    "author": "",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///pina-colada-cuban-style.webp",
+            "sort": 1,
+            "placeholder_hash": "7CkGNwRlUMxmY3uMmFh3h4d3Z3BnA3QG",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "demerara-rum",
+            "name": "Demerara Rum",
+            "sort": 1,
+            "amount": 60,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "pineapple-juice",
+            "name": "Pineapple juice",
+            "sort": 2,
+            "amount": 120,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lime-juice",
+            "name": "Lime juice",
+            "sort": 3,
+            "amount": 7.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "simple-syrup",
+            "name": "Simple Syrup",
+            "sort": 4,
+            "amount": 7.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

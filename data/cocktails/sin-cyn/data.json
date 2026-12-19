@@ -9,15 +9,20 @@
     "garnish": null,
     "abv": 20.69,
     "tags": [
-        "Negroni"
+        "Negroni",
+        "Bitter",
+        "Herbal",
+        "Sweet",
+        "rich",
+        "Complex"
     ],
     "glass": "Lowball",
     "method": "Stir",
     "utensils": [],
     "parent_cocktail_id": null,
     "year": null,
-    "author": null,
-    "origin_bar": null,
+    "author": "Paul Dellevigne",
+    "origin_bar": "",
     "images": [
         {
             "uri": "file:///sin-cyn.webp",

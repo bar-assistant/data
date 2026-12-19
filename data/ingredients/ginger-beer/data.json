@@ -1,12 +1,12 @@
 {
     "_id": "ginger-beer",
-    "_parent_id": "beverages",
+    "_parent_id": "beverages-sodas",
     "name": "Ginger beer",
     "strength": 0,
     "description": "Ginger ale is a non-alcoholic carbonated beverage flavored with ginger. It is known for its fizzy and slightly spicy taste, derived from the natural or artificial ginger flavorings used in its production. Ginger ale is often consumed on its own as a refreshing soft drink, and it is also a common mixer in various cocktails. There are both commercial and homemade versions of ginger ale, with variations that may include additional ingredients such as citrus or sweeteners.",
     "origin": "Worldwide",
     "color": "#edcdb6",
-    "category": "Beverages",
+    "category": "Beverages & Sodas",
     "created_at": null,
     "updated_at": null,
     "images": [
@@ -25,11 +25,11 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "spicy",
-        "fizzy",
-        "warming",
-        "refreshing",
-        "sweet",
-        "peppery"
+        "Fizzy",
+        "Peppery",
+        "Refreshing",
+        "Spicy",
+        "Sweet",
+        "Warming"
     ]
 }

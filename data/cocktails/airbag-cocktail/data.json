@@ -1,0 +1,117 @@
+{
+    "_id": "airbag-cocktail",
+    "name": "Airbag Cocktail",
+    "instructions": "1. Combine all ingredients in a mixing glass with ice.\n2. Stir until chilled.\n3. Strain into a chilled cocktail glass.\n4. Serve up.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "A stirred, spirit-forward cocktail built around reposado tequila, Batavia Arrack, and joven mezcal, rounded with sweet vermouth, allspice dram, and Benedictine, then finished with chocolate bitters. The recipe describes it as an unlikely but tasty combination created for a visiting guest.",
+    "source": "https://forums.egullet.org/topic/107674-batavia-arrack/#comment-1609852",
+    "garnish": null,
+    "abv": 27.99,
+    "tags": [
+        "Sweet",
+        "Herbal",
+        "Smokey"
+    ],
+    "glass": "Coupe",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 2008,
+    "author": "Phil Ward",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///airbag-cocktail.webp",
+            "sort": 1,
+            "placeholder_hash": "iygGFwQ1bHcDaqQ3dtmnqJZL2LYFOloA",
+            "copyright": "AI (gemini)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "tequila-reposado",
+            "name": "Tequila Reposado",
+            "sort": 1,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "arrack",
+            "name": "Arrack",
+            "sort": 2,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "mezcal",
+            "name": "Mezcal",
+            "sort": 3,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "sweet-vermouth",
+            "name": "Sweet Vermouth",
+            "sort": 4,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "allspice-dram",
+            "name": "Allspice dram",
+            "sort": 5,
+            "amount": 0.25,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "benedictine",
+            "name": "Bénédictine",
+            "sort": 6,
+            "amount": 0.25,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "angostura-cocoa-bitters",
+            "name": "Angostura cocoa bitters",
+            "sort": 7,
+            "amount": 1,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

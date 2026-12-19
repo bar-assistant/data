@@ -1,0 +1,33 @@
+{
+    "_id": "almonds",
+    "_parent_id": "fruits-and-vegetables",
+    "name": "Almonds",
+    "strength": 0,
+    "description": "The edible kernel of the almond tree has a mild, slightly sweet, nutty flavor that deepens when toasted. In cocktails, almonds are most often used to make orgeat, the syrup that gives a Mai Tai its nutty sweetness.",
+    "origin": "Western Asia",
+    "color": "#b68a60",
+    "category": "Fruits and vegetables",
+    "created_at": null,
+    "updated_at": null,
+    "images": [
+        {
+            "uri": "file:///almonds.webp",
+            "sort": 1,
+            "placeholder_hash": "3pqCBQAnlzudVGUHV5lIUAiVCGeAeWGpdw",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredient_parts": [],
+    "prices": [],
+    "calculator_id": null,
+    "sugar_g_per_ml": null,
+    "acidity": null,
+    "distillery": null,
+    "units": null,
+    "taste_descriptors": [
+        "Nutty",
+        "Simple",
+        "Sweet",
+        "Toasty"
+    ]
+}

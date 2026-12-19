@@ -25,11 +25,11 @@
     "distillery": "Underberg AG",
     "units": "ml",
     "taste_descriptors": [
-        "bitter",
-        "herbaceous",
-        "herbal",
-        "medicinal",
-        "complex",
-        "earthy"
+        "Bitter",
+        "Complex",
+        "Earthy",
+        "Herbaceous",
+        "Herbal",
+        "Medicinal"
     ]
 }

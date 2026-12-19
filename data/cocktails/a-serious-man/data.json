@@ -1,0 +1,82 @@
+{
+    "_id": "a-serious-man",
+    "name": "A Serious Man",
+    "instructions": "1. Stir all ingredients with ice.\n2. Strain into a rocks glass filled with ice.\n3. Garnish with an orange twist.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "A mezcal White Negroni variation with Chartreuse Elixir Vegetal. Orange, vegetal, and smoky aromas lead into a vaguely fruity sip, followed by herbal and smoky notes.",
+    "source": "https://cocktailvirgin.blogspot.com/2025/03/a-serious-man.html",
+    "garnish": "Orange twist",
+    "abv": 21.21,
+    "tags": [
+        "Herbal",
+        "Fruity",
+        "Citrusy",
+        "Smokey"
+    ],
+    "glass": "Lowball",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 2023,
+    "author": "",
+    "origin_bar": "Satans Whiskers",
+    "images": [
+        {
+            "uri": "file:///a-serious-man.webp",
+            "sort": 1,
+            "placeholder_hash": "kTkKHwJPfKeDaZdyeniHaIh5l0AoCoQB",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "mezcal",
+            "name": "Mezcal",
+            "sort": 1,
+            "amount": 25,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "suze",
+            "name": "Suze",
+            "sort": 2,
+            "amount": 25,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lillet-blanc",
+            "name": "Lillet Blanc",
+            "sort": 3,
+            "amount": 25,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "elixir-vegetal-de-la-grande-chartreuse",
+            "name": "Elixir Végétal de la Grande-Chartreuse",
+            "sort": 4,
+            "amount": 2.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

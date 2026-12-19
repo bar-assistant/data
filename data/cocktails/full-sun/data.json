@@ -1,0 +1,108 @@
+{
+    "_id": "full-sun",
+    "name": "Full Sun",
+    "instructions": "1. Combine all ingredients in a mixing tin and shake with ice.\n2. Strain into a hollowed out coconut or a double rocks glass over cracked or pebble ice.\n3. Garnish with a dehydrated lime wheel.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "In this cocktail recipe, allspice dram adds a baked spice note to a quasi-tropical mixture of vodka, coconut milk and lime juice.",
+    "source": "https://punchdrink.com/recipes/full-sun/",
+    "garnish": "dehydrated lime wheel",
+    "abv": 13.68,
+    "tags": [
+        "Creamy",
+        "Spicy",
+        "Citrusy",
+        "Sweet",
+        "Tropical",
+        "Tiki"
+    ],
+    "glass": "Coconut shell",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Kirk Estopinal",
+    "origin_bar": "Cane & Table",
+    "images": [
+        {
+            "uri": "file:///full-sun.webp",
+            "sort": 1,
+            "placeholder_hash": "5ygKDwLcpXhPhYiIh1WXuViIZ3AGBmUB",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "vodka",
+            "name": "Vodka",
+            "sort": 1,
+            "amount": 1.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "allspice-dram",
+            "name": "Allspice dram",
+            "sort": 2,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "coconut-milk",
+            "name": "Coconut milk",
+            "sort": 3,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "cream-of-coconut",
+            "name": "Cream of Coconut",
+            "sort": 4,
+            "amount": 1,
+            "units": "barspoon",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "demerara-syrup",
+            "name": "Demerara Syrup",
+            "sort": 5,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lime-juice",
+            "name": "Lime juice",
+            "sort": 6,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

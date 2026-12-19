@@ -25,11 +25,11 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "bitter",
-        "herbal",
-        "herbaceous",
-        "earthy",
-        "medicinal",
-        "funky"
+        "Bitter",
+        "Earthy",
+        "Funky",
+        "Herbaceous",
+        "Herbal",
+        "Medicinal"
     ]
 }

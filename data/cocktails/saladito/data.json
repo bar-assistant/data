@@ -1,0 +1,69 @@
+{
+    "_id": "saladito",
+    "name": "Saladito",
+    "instructions": "1. Shake the mezcal, honey syrup, and lime juice with ice.\n2. Strain into a coupe.\n3. Sprinkle with cayenne and fine sea salt.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "A mezcal riff on the Bee’s Knees that recalls a Margarita without the orange liqueur. Honey syrup balances the lime, while cayenne and sea salt give the smoky drink a spicy, savory finish.",
+    "source": "https://tuxedono2.com/saladito-cocktail-recipe",
+    "garnish": "Cayenne and fine sea salt",
+    "abv": 18.29,
+    "tags": [
+        "Smokey",
+        "Citrusy",
+        "Spicy"
+    ],
+    "glass": "Coupe",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Marcos Tello",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///saladito.webp",
+            "sort": 1,
+            "placeholder_hash": "jRgOHwIIh4iHd4h2iWeYV5h3eaBYB4sF",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "mezcal",
+            "name": "Mezcal",
+            "sort": 1,
+            "amount": 2,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "honey-syrup",
+            "name": "Honey Syrup",
+            "sort": 2,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lime-juice",
+            "name": "Lime juice",
+            "sort": 3,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

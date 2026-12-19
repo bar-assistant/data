@@ -1,0 +1,36 @@
+{
+    "_id": "southern-comfort",
+    "_parent_id": "liqueurs",
+    "name": "Southern Comfort",
+    "strength": 35,
+    "description": "An American whiskey-based liqueur flavored with fruit and spices, originally created in New Orleans. It has a sweet, fruity profile with citrus, vanilla, and warm spice notes, and is used in mixed drinks such as the Alabama Slammer.",
+    "origin": "United States",
+    "color": "#b87524",
+    "category": "Liqueurs",
+    "created_at": null,
+    "updated_at": null,
+    "images": [
+        {
+            "uri": "file:///southern-comfort.webp",
+            "sort": 1,
+            "placeholder_hash": "2nmGDQJFhV2FWYf4d5d/j/jnCLd2iYZ4iA",
+            "copyright": "Southern Comfort"
+        }
+    ],
+    "ingredient_parts": [],
+    "prices": [],
+    "calculator_id": null,
+    "sugar_g_per_ml": null,
+    "acidity": null,
+    "distillery": "Sazerac Company",
+    "units": null,
+    "taste_descriptors": [
+        "Citrusy",
+        "Complex",
+        "Fruity",
+        "Spicy",
+        "Sweet",
+        "Vanilla",
+        "Warming"
+    ]
+}

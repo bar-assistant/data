@@ -18,8 +18,8 @@
     "utensils": [],
     "parent_cocktail_id": "bijou",
     "year": null,
-    "author": null,
-    "origin_bar": null,
+    "author": "Estelle Bossy",
+    "origin_bar": "",
     "images": [
         {
             "uri": "file:///bijou-blanc.webp",

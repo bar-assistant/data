@@ -25,12 +25,12 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "sweet",
-        "fruity",
-        "complex",
-        "caramel",
-        "full body",
-        "coffee",
-        "chocolatey"
+        "Caramel",
+        "Chocolatey",
+        "Coffee",
+        "Complex",
+        "Fruity",
+        "Full body",
+        "Sweet"
     ]
 }

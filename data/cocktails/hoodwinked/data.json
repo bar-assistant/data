@@ -8,18 +8,25 @@
     "source": "https://imbibemagazine.com/recipe/hoodwinked-a-pineapple-mezcal-cocktail/",
     "garnish": "Harissa spice–coated pineapple slice, 2 pineapple fronds",
     "abv": 13.68,
-    "tags": [],
+    "tags": [
+        "Smokey",
+        "Fruity",
+        "Citrusy",
+        "Bitter",
+        "Sour",
+        "Tropical"
+    ],
     "glass": "Lowball",
     "method": "Shake",
     "utensils": [],
     "parent_cocktail_id": null,
     "year": null,
-    "author": null,
-    "origin_bar": null,
+    "author": "Devon Espinosa",
+    "origin_bar": "Djinn",
     "images": [
         {
             "uri": "file:///hoodwinked.webp",
-            "sort": 0,
+            "sort": 1,
             "placeholder_hash": "FQgKFwIlp2dQlmmVe4Z3d2d4SbApI5oA",
             "copyright": "Imbibe Magazine | Caroline Pardilla"
         }

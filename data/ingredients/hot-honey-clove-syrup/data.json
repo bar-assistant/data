@@ -6,10 +6,17 @@
     "description": "Heat a pan over medium and briefly warm 2 whole cloves until aromatic. Add 2 cups of water, 2 cups of honey, and 1/4 of sliced jalapeño. Stir gently. Bring to a boil, then reduce heat and simmer for 5 minutes. Remove from heat and allow to cool completely. Strain out the solids and store the syrup in a sealed container in the fridge for up to one week.",
     "origin": null,
     "color": "#ffbe6f",
-    "category": "Syrups > Simple Syrup",
+    "category": "Sweeteners > Syrups > Simple Syrup",
     "created_at": null,
     "updated_at": null,
-    "images": [],
+    "images": [
+        {
+            "uri": "file:///hot-honey-clove-syrup.webp",
+            "sort": 1,
+            "placeholder_hash": "24qGDQJGaKOPg2emSFSSIFMLB6d0iIhpiA",
+            "copyright": "AI"
+        }
+    ],
     "ingredient_parts": [],
     "prices": [],
     "calculator_id": null,
@@ -18,12 +25,12 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "sweet",
-        "spicy",
-        "clove",
-        "warming",
-        "peppery",
-        "complex",
-        "floral"
+        "Clove",
+        "Complex",
+        "Floral",
+        "Peppery",
+        "Spicy",
+        "Sweet",
+        "Warming"
     ]
 }

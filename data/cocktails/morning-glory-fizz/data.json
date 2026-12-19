@@ -9,15 +9,20 @@
     "garnish": null,
     "abv": 12.06,
     "tags": [
-        "Sour"
+        "Sour",
+        "Citrusy",
+        "Creamy",
+        "Herbal",
+        "Fizz",
+        "Classic"
     ],
     "glass": "Highball",
     "method": "Shake",
     "utensils": [],
     "parent_cocktail_id": null,
-    "year": null,
-    "author": null,
-    "origin_bar": null,
+    "year": 1884,
+    "author": "George Winter",
+    "origin_bar": "",
     "images": [
         {
             "uri": "file:///morning-glory-fizz.webp",

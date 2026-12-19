@@ -25,8 +25,8 @@
     "distillery": null,
     "units": "barspoon",
     "taste_descriptors": [
-        "sweet",
-        "floral",
-        "complex"
+        "Complex",
+        "Floral",
+        "Sweet"
     ]
 }

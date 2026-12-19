@@ -9,15 +9,20 @@
     "garnish": "half orange wheel",
     "abv": 3.2,
     "tags": [
-        "Savory"
+        "Savory",
+        "Citrusy",
+        "Sour",
+        "Herbal",
+        "Sweet",
+        "Bitter"
     ],
     "glass": "Highball",
     "method": "Shake",
     "utensils": [],
     "parent_cocktail_id": null,
     "year": null,
-    "author": null,
-    "origin_bar": null,
+    "author": "Dan Greenbaum",
+    "origin_bar": "",
     "images": [
         {
             "uri": "file:///second-serve.webp",

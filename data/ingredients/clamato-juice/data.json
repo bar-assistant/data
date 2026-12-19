@@ -1,12 +1,12 @@
 {
     "_id": "clamato-juice",
-    "_parent_id": "beverages",
+    "_parent_id": "beverages-sodas",
     "name": "Clamato juice",
     "strength": 0,
     "description": "Clamato juice is a tangy, slightly sweet beverage made from a blend of **tomato juice** and **clam juice** (typically from Alaska king crab or other shellfish). It has a bright, acidic flavor with a subtle briny undertone. The drink was originally created in the 1970s as a non-alcoholic alternative to Bloody Marys but later became popular in mixed drinks. It’s known for its vibrant, citrusy kick and ability to balance rich or savory ingredients.",
     "origin": "United States",
     "color": "#FF6B35",
-    "category": "Beverages",
+    "category": "Beverages & Sodas",
     "created_at": null,
     "updated_at": null,
     "images": [
@@ -25,12 +25,12 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "citrusy",
-        "sweet",
-        "complex",
-        "sour",
-        "balanced",
-        "vegetal",
-        "refreshing"
+        "Balanced",
+        "Citrusy",
+        "Complex",
+        "Refreshing",
+        "Sour",
+        "Sweet",
+        "Vegetal"
     ]
 }

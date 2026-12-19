@@ -8,20 +8,26 @@
     "source": "https://stevethebartender.com.au/left-hand/",
     "garnish": "Garnish with a maraschino cherry",
     "abv": 25.67,
-    "tags": [],
+    "tags": [
+        "Bitter",
+        "Sweet",
+        "Herbal",
+        "Classic",
+        "Complex"
+    ],
     "glass": "Cocktail",
     "method": "Stir",
     "utensils": [],
     "parent_cocktail_id": null,
     "year": null,
-    "author": null,
-    "origin_bar": null,
+    "author": "Sam Ross",
+    "origin_bar": "",
     "images": [
         {
             "uri": "file:///left-hand.webp",
             "sort": 1,
-            "placeholder_hash": "10gGFwRqjNaoTGbgDEZyOpNLfgYGjmAC",
-            "copyright": "Steve the Bartender"
+            "placeholder_hash": "mSgSDwSfaYd2eIeoeIiZd3d2N7EJFIkA",
+            "copyright": "AI (gemini)"
         }
     ],
     "ingredients": [

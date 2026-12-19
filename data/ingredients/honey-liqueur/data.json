@@ -25,11 +25,11 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "sweet",
-        "floral",
-        "caramel",
-        "smooth",
-        "complex",
-        "warming"
+        "Caramel",
+        "Complex",
+        "Floral",
+        "Smooth",
+        "Sweet",
+        "Warming"
     ]
 }

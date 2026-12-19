@@ -16,8 +16,8 @@
     "utensils": [],
     "parent_cocktail_id": null,
     "year": null,
-    "author": null,
-    "origin_bar": null,
+    "author": "Chris Santos",
+    "origin_bar": "",
     "images": [
         {
             "uri": "file:///coronado-cocktail.webp",

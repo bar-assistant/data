@@ -1,0 +1,96 @@
+{
+    "_id": "a-moment-of-silence",
+    "name": "A Moment of Silence",
+    "instructions": "1. Fill a rocks glass with ice. Rinse ice in glass with Campari.\n2. Combine remaining ingredients in a mixing glass over ice and stir until chilled.\n3. Strain into rocks glass.\n4. Garnish with orange twist.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Maks Pazuniak riffs on the rye-based La Louisiane cocktail recipe for a more bitter, fruitier punch with apricot liqueur and apple brandy.",
+    "source": "https://punchdrink.com/recipes/a-moment-of-silence/",
+    "garnish": "orange twist",
+    "abv": 28.19,
+    "tags": [
+        "Bitter",
+        "Fruity",
+        "Spicy",
+        "Sweet",
+        "Herbal",
+        "Complex"
+    ],
+    "glass": null,
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Maks Pazuniak",
+    "origin_bar": "Cure",
+    "images": [
+        {
+            "uri": "file:///a-moment-of-silence.webp",
+            "sort": 1,
+            "placeholder_hash": "W1kKJwzNmHdvZoeHmFaXqGeJeHA4BoQF",
+            "copyright": "Punch Staff | Lizzie Munro"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "rye-whiskey",
+            "name": "Rye whiskey",
+            "sort": 1,
+            "amount": 1.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "apricot-liqueur",
+            "name": "Apricot liqueur",
+            "sort": 2,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "preferably Marie Brizard Apry",
+            "substitutes": []
+        },
+        {
+            "_id": "amaro-averna",
+            "name": "Amaro Averna",
+            "sort": 3,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "angostura-aromatic-bitters",
+            "name": "Angostura aromatic bitters",
+            "sort": 4,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "apple-brandy",
+            "name": "Apple Brandy",
+            "sort": 5,
+            "amount": 0.25,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "preferably Laird's Bonded",
+            "substitutes": []
+        }
+    ]
+}

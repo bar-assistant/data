@@ -1,12 +1,12 @@
 {
     "_id": "coffee",
-    "_parent_id": "beverages",
+    "_parent_id": "beverages-sodas",
     "name": "Coffee",
     "strength": 0,
     "description": "Coffee is a beverage made from roasted coffee beans. The beans are ground and brewed with hot water to produce a flavorful and aromatic drink. Coffee is enjoyed worldwide and comes in various styles, including espresso, drip coffee, and specialty beverages. It contains caffeine, a natural stimulant, and is often consumed for its energizing effects and rich, complex taste.",
     "origin": "Africa",
     "color": "#654332",
-    "category": "Beverages",
+    "category": "Beverages & Sodas",
     "created_at": null,
     "updated_at": null,
     "images": [
@@ -25,12 +25,12 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "complex",
-        "coffee",
-        "roasty",
-        "bitter",
-        "toasty",
-        "full body",
-        "earthy"
+        "Bitter",
+        "Coffee",
+        "Complex",
+        "Earthy",
+        "Full body",
+        "Roasty",
+        "Toasty"
     ]
 }

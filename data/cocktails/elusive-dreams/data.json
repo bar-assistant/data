@@ -1,0 +1,108 @@
+{
+    "_id": "elusive-dreams",
+    "name": "Elusive Dreams",
+    "instructions": "1. Combine all the ingredients in a cocktail shaker. Add 1 large ice cube and shake until chilled, about 30 seconds.\n2. Strain through a fine-mesh strainer into a coupe.\n3. Garnish with a pineapple crescent and an edible orchid.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Demi Natoli’s spin on Cuba’s Hotel Nacional cocktail recipe takes a tropical turn as she swaps out the apricot in favor of banana liqueur.",
+    "source": "https://punchdrink.com/recipes/elusive-dreams/",
+    "garnish": "pineapple crescent, edible orchid",
+    "abv": 12.8,
+    "tags": [
+        "Tropical",
+        "Fruity",
+        "Sour",
+        "Spicy",
+        "Sweet",
+        "Refreshing"
+    ],
+    "glass": "Coupe",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Demi Natoli",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///elusive-dreams.webp",
+            "sort": 1,
+            "placeholder_hash": "cRgGFwahRMT4f4e2Vnk2hql3d/RkFm8H",
+            "copyright": "Punch Staff | Lizzie Munro"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "pineapple-rum",
+            "name": "Pineapple Rum",
+            "sort": 1,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "light-rum",
+            "name": "Light Rum",
+            "sort": 2,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "preferably Plantation 3 Stars",
+            "substitutes": []
+        },
+        {
+            "_id": "pineapple-juice",
+            "name": "Pineapple juice",
+            "sort": 3,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lime-juice",
+            "name": "Lime juice",
+            "sort": 4,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "cinnamon-syrup",
+            "name": "Cinnamon syrup",
+            "sort": 5,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "creme-de-banane",
+            "name": "Crème de banane",
+            "sort": 6,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

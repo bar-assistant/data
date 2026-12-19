@@ -1,0 +1,93 @@
+{
+    "_id": "old-flame",
+    "name": "Old Flame",
+    "instructions": "1. Pre-chill a Martini glass and prepare an orange zest twist.\n2. Shake all ingredients with ice.\n3. Fine strain into the chilled glass.\n4. Express the flamed orange zest twist over the cocktail, then use it as the garnish.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Created in 2001 by Dale DeGroff in New York and also known as the Fancy Nancy, the Old Flame is a Negroni variation softened with fresh orange juice and triple sec.",
+    "source": "Raw text input",
+    "garnish": "Flamed orange zest twist",
+    "abv": 18.63,
+    "tags": [
+        "Citrusy",
+        "Bitter",
+        "Sweet"
+    ],
+    "glass": "Cocktail",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 2001,
+    "author": "Dale DeGroff",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///old-flame.webp",
+            "sort": 1,
+            "placeholder_hash": "CFkGFwR8vIp9h4d4iQeVJnWE9+h3TV8H",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "gin",
+            "name": "Gin",
+            "sort": 1,
+            "amount": 30,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "triple-sec",
+            "name": "Triple Sec",
+            "sort": 2,
+            "amount": 15,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "sweet-vermouth",
+            "name": "Sweet Vermouth",
+            "sort": 3,
+            "amount": 15,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "campari",
+            "name": "Campari",
+            "sort": 4,
+            "amount": 15,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "orange-juice",
+            "name": "Orange juice",
+            "sort": 5,
+            "amount": 30,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

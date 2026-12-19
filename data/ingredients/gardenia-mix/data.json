@@ -9,7 +9,14 @@
     "category": "Batter",
     "created_at": null,
     "updated_at": null,
-    "images": [],
+    "images": [
+        {
+            "uri": "file:///gardenia-mix.webp",
+            "sort": 1,
+            "placeholder_hash": "H4yCDQBGeYR/gXrFt2OAUAYYB6iHeId4eA",
+            "copyright": "AI (openai)"
+        }
+    ],
     "ingredient_parts": [],
     "prices": [],
     "calculator_id": null,
@@ -18,12 +25,12 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "sweet",
-        "buttery",
-        "vanilla",
-        "floral",
-        "warming",
-        "complex",
-        "citrusy"
+        "Buttery",
+        "Citrusy",
+        "Complex",
+        "Floral",
+        "Sweet",
+        "Vanilla",
+        "Warming"
     ]
 }

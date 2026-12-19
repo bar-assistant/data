@@ -10,21 +10,26 @@
     "abv": 10.43,
     "tags": [
         "IBA Cocktail",
-        "New Era Drinks"
+        "New Era Drinks",
+        "Bitter",
+        "Herbal",
+        "Sweet",
+        "Minty",
+        "Fizz"
     ],
     "glass": "Highball",
     "method": "Build",
     "utensils": [],
     "parent_cocktail_id": null,
-    "year": null,
-    "author": null,
-    "origin_bar": null,
+    "year": 1980,
+    "author": "",
+    "origin_bar": "",
     "images": [
         {
             "uri": "file:///fernandito.webp",
             "sort": 1,
-            "placeholder_hash": "CkkGHwgKmYZShHqNmWbHCHeHlASlWWAJ",
-            "copyright": "Cocktail Wave"
+            "placeholder_hash": "x0gGDwIv3OutpqysmReYN1NR9dWqDY8H",
+            "copyright": "AI (openai)"
         }
     ],
     "ingredients": [

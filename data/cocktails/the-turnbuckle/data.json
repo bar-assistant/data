@@ -16,8 +16,8 @@
     "utensils": [],
     "parent_cocktail_id": null,
     "year": null,
-    "author": null,
-    "origin_bar": null,
+    "author": "Jen Akin",
+    "origin_bar": "",
     "images": [
         {
             "uri": "file:///the-turnbuckle.webp",

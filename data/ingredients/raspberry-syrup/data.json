@@ -6,7 +6,7 @@
     "description": "Fruit syrup made from raspberries.",
     "origin": null,
     "color": "#b71f23",
-    "category": "Syrups",
+    "category": "Sweeteners > Syrups",
     "created_at": null,
     "updated_at": null,
     "images": [
@@ -25,7 +25,7 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "fruity",
-        "sweet"
+        "Fruity",
+        "Sweet"
     ]
 }

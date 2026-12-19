@@ -1,0 +1,84 @@
+{
+    "_id": "under-the-mistletoe",
+    "name": "Under The Mistletoe",
+    "instructions": "1. Add all ingredients (including the lemon peels) to a mixing glass with ice.\n2. Strain into a rocks glass over ice.\n3. Garnish with a rosemary sprig.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Under the Mistletoe is a Vieux Carre cocktail recipe made with mezcal, pear brandy, St. George Spiced Pear, blanc vermouth and lemon peel.",
+    "source": "https://punchdrink.com/recipes/under-mistletoe/",
+    "garnish": "rosemary sprig",
+    "abv": 22.86,
+    "tags": [
+        "Fruity",
+        "Smokey",
+        "Spicy",
+        "Sweet",
+        "Herbal",
+        "Complex"
+    ],
+    "glass": "Lowball",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": "vieux-carre",
+    "year": null,
+    "author": "Demi Natoli",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///under-the-mistletoe.webp",
+            "sort": 1,
+            "placeholder_hash": "oTgJFww7q9pYepbwdkh0hpeFiAAoSZAC",
+            "copyright": "Punch Staff | Victoria Quirk"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "mezcal",
+            "name": "Mezcal",
+            "sort": 1,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "such as Del Maguey Vida",
+            "substitutes": []
+        },
+        {
+            "_id": "pear-liqueur",
+            "name": "Pear liqueur",
+            "sort": 2,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "such as St. George Spiced Pear",
+            "substitutes": []
+        },
+        {
+            "_id": "vermouth-bianco",
+            "name": "Vermouth Bianco",
+            "sort": 3,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "such as Mariol Alta Blanco Vermut",
+            "substitutes": []
+        },
+        {
+            "_id": "pear-brandy",
+            "name": "Pear Brandy",
+            "sort": 4,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "such as Clear Creek",
+            "substitutes": []
+        }
+    ]
+}

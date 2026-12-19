@@ -18,9 +18,9 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "complex",
-        "caramel",
-        "vegetal",
-        "vanilla"
+        "Caramel",
+        "Complex",
+        "Vanilla",
+        "Vegetal"
     ]
 }

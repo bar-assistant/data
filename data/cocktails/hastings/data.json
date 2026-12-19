@@ -1,0 +1,81 @@
+{
+    "_id": "hastings",
+    "name": "Hastings",
+    "instructions": "1. Stir all ingredients with ice.\n2. Strain into an old fashioned glass over a large ice cube.\n3. Garnish with an orange twist.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Created by Adam Manning for an apple-themed Mixology Monday event in 2014, the Hastings is a Scotch variation of the Norman Conquest. It combines orange, apple, and Scotch aromas with grape, honey, and herbal flavors and a lightly smoky finish.",
+    "source": "https://cocktailvirgin.blogspot.com/2024/03/hastings.html",
+    "garnish": "Orange twist",
+    "abv": 27.54,
+    "tags": [
+        "Fruity",
+        "Herbal",
+        "Smokey"
+    ],
+    "glass": "Lowball",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 2014,
+    "author": "Adam Manning",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///hastings.webp",
+            "sort": 1,
+            "placeholder_hash": "5igODwLZ95eNhXaMhnaIl2d4CaESE0UA",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "islay-scotch-whiskey",
+            "name": "Islay Scotch Whiskey",
+            "sort": 1,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "apple-brandy",
+            "name": "Apple Brandy",
+            "sort": 2,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "sweet-vermouth",
+            "name": "Sweet Vermouth",
+            "sort": 3,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "drambuie",
+            "name": "Drambuie",
+            "sort": 4,
+            "amount": 1,
+            "units": "tsp",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

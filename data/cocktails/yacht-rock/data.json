@@ -1,0 +1,131 @@
+{
+    "_id": "yacht-rock",
+    "name": "Yacht Rock",
+    "instructions": "1. In a shaker tin, combine all ingredients except garnishes and shake with three cubes of ice.\n2. Strain into a snifter over crushed ice.\n3. Garnish with a lime boat and an orchid.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "In this cocktail recipe, the tiki classic Jungle Bird receives a twist that is bitter and light with hints of orange and chocolate.",
+    "source": "https://punchdrink.com/recipes/yacht-rock/",
+    "garnish": "lime boat, orchid",
+    "abv": 16.63,
+    "tags": [
+        "Bitter",
+        "Citrusy",
+        "Sweet",
+        "Complex",
+        "Tiki"
+    ],
+    "glass": "Wine",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Garret Richard",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///yacht-rock.webp",
+            "sort": 1,
+            "placeholder_hash": "6EgKNwxyMWYgZIeYlWqXKJh4dWEHCJgC",
+            "copyright": "Punch Staff | Lizzie Munro"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "jamaican-rum",
+            "name": "Jamaican Rum",
+            "sort": 1,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "such as Coruba",
+            "substitutes": []
+        },
+        {
+            "_id": "dark-rum",
+            "name": "Dark Rum",
+            "sort": 2,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "such as Smith & Cross",
+            "substitutes": []
+        },
+        {
+            "_id": "campari",
+            "name": "Campari",
+            "sort": 3,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "vermouth-bianco",
+            "name": "Vermouth Bianco",
+            "sort": 4,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "such as Dolin Blanc",
+            "substitutes": []
+        },
+        {
+            "_id": "creme-de-cacao-white",
+            "name": "Crème de Cacao (White)",
+            "sort": 5,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "such as Tempus Fugit",
+            "substitutes": []
+        },
+        {
+            "_id": "simple-syrup",
+            "name": "Simple Syrup",
+            "sort": 6,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lime-juice",
+            "name": "Lime juice",
+            "sort": 7,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "orange-juice",
+            "name": "Orange juice",
+            "sort": 8,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

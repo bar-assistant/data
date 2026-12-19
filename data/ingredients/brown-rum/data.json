@@ -3,7 +3,7 @@
     "_parent_id": "rum",
     "name": "Brown Rum",
     "strength": 40,
-    "description": "Gold rum, also referred to as amber or golden rum, is a type of rum that falls between light and dark rum in terms of color and flavor. It is a versatile and widely used category of rum with characteristics that make it suitable for various cocktails and sipping neat.\n\nWhile not aged as long as dark rum, gold rum often undergoes some degree of aging in barrels. The aging contributes to the development of color, flavor, and a smoother texture.",
+    "description": "Brown rum, also referred to as amber, aged or golden rum, is a type of rum that falls between light and dark rum in terms of color and flavor. It is a versatile and widely used category of rum with characteristics that make it suitable for various cocktails and sipping neat.\n\nWhile not aged as long as dark rum, brown rum often undergoes some degree of aging in barrels. The aging contributes to the development of color, flavor, and a smoother texture.\n\nNote that the color of rum is not necessarily indicative of aging. Moreover, caramel color is often introduced to rums to darken their coloration.",
     "origin": "Caribbean",
     "color": "#c79141",
     "category": "Spirits > Sugarcane-based spirits > Rum",
@@ -25,10 +25,10 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "smooth",
-        "complex",
-        "caramel",
-        "warming",
-        "medium body"
+        "Caramel",
+        "Complex",
+        "Medium body",
+        "Smooth",
+        "Warming"
     ]
 }

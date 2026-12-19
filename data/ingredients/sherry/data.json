@@ -25,10 +25,10 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "complex",
-        "nutty",
-        "dry",
-        "fruity",
-        "lingering finish"
+        "Complex",
+        "Dry",
+        "Fruity",
+        "Lingering finish",
+        "Nutty"
     ]
 }

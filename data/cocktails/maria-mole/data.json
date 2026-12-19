@@ -8,14 +8,19 @@
     "source": "https://punchdrink.com/recipes/maria-mole/",
     "garnish": "orange twist",
     "abv": 23.86,
-    "tags": [],
+    "tags": [
+        "Sweet",
+        "Herbal",
+        "Fruity",
+        "Floral"
+    ],
     "glass": null,
     "method": "Stir",
     "utensils": [],
     "parent_cocktail_id": null,
     "year": null,
-    "author": null,
-    "origin_bar": null,
+    "author": "Diogo Sevilio",
+    "origin_bar": "Pindura Bar",
     "images": [
         {
             "uri": "file:///maria-mole.webp",

@@ -1,0 +1,105 @@
+{
+    "_id": "fire-brimstone",
+    "name": "Fire & Brimstone",
+    "instructions": "1. Pre-chill an Old-fashioned glass and prepare a lemon zest twist.\n2. Muddle the chili slices in the base of a shaker.\n3. Add the remaining ingredients and shake with ice.\n4. Fine-strain into the glass filled with ice.\n5. Express the lemon zest twist over the cocktail and use it as garnish.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Adapted from a recipe created by Kyle Damien in 2012 at Palmer & Co. in Sydney, this refreshing riff on a Mezcal Margarita features chili heat and Earl Grey-infused triple sec.",
+    "source": "Raw text input",
+    "garnish": "Lemon zest twist",
+    "abv": 21.95,
+    "tags": [
+        "Spicy",
+        "Citrusy",
+        "Refreshing"
+    ],
+    "glass": "Lowball",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 2012,
+    "author": "Kyle Damien",
+    "origin_bar": "Palmer & Co",
+    "images": [
+        {
+            "uri": "file:///fire-brimstone.webp",
+            "sort": 1,
+            "placeholder_hash": "DykKLwQGd7dzmYdze5hoh3h5ZyA3BXED",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "mezcal",
+            "name": "Mezcal",
+            "sort": 1,
+            "amount": 45,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "triple-sec",
+            "name": "Triple Sec",
+            "sort": 2,
+            "amount": 15,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "chilli-pepper",
+            "name": "Chilli Pepper",
+            "sort": 3,
+            "amount": 2,
+            "units": "slice",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "Jalapeño/Fresno, deseeded",
+            "substitutes": []
+        },
+        {
+            "_id": "lemon-juice",
+            "name": "Lemon juice",
+            "sort": 4,
+            "amount": 20,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "orange-bitters",
+            "name": "Orange bitters",
+            "sort": 5,
+            "amount": 2,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "agave-syrup",
+            "name": "Agave Syrup",
+            "sort": 6,
+            "amount": 7.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

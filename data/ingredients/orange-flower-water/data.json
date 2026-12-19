@@ -1,20 +1,20 @@
 {
     "_id": "orange-flower-water",
-    "_parent_id": "beverages",
+    "_parent_id": "beverages-sodas",
     "name": "Orange Flower Water",
     "strength": 0,
     "description": "Clear aromatic by-product of the distillation of fresh bitter-orange blossoms for their essential oil.",
     "origin": "Mediterranean",
-    "color": "#fff",
-    "category": "Beverages",
+    "color": "#ffffff",
+    "category": "Beverages & Sodas",
     "created_at": null,
     "updated_at": null,
     "images": [
         {
             "uri": "file:///orange-flower-water.webp",
             "sort": 1,
-            "placeholder_hash": "bCmCBQAieIaIZ38BN4d/c9kHB+iHeIaJdw",
-            "copyright": ""
+            "placeholder_hash": "cQiGDQBGEe/JS2Jped4jT/K6B5p1iIhohw",
+            "copyright": "AI (openai)"
         }
     ],
     "ingredient_parts": [],
@@ -25,7 +25,7 @@
     "distillery": null,
     "units": "dashes",
     "taste_descriptors": [
-        "floral",
-        "citrusy"
+        "Citrusy",
+        "Floral"
     ]
 }

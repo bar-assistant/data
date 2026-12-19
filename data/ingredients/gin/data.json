@@ -25,12 +25,12 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "complex",
-        "herbal",
-        "piney",
-        "herbaceous",
-        "floral",
-        "spicy",
-        "citrusy"
+        "Citrusy",
+        "Complex",
+        "Floral",
+        "Herbaceous",
+        "Herbal",
+        "Piney",
+        "Spicy"
     ]
 }

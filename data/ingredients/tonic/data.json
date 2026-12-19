@@ -1,12 +1,12 @@
 {
     "_id": "tonic",
-    "_parent_id": "beverages",
+    "_parent_id": "beverages-sodas",
     "name": "Tonic",
     "strength": 0,
     "description": "Tonic water is a carbonated beverage that is flavored with quinine, a bitter compound derived from the bark of the cinchona tree. Originally used as a prophylactic against malaria due to its quinine content, tonic water has evolved into a popular mixer for various cocktails, especially the classic Gin and Tonic.",
     "origin": "Worldwide",
     "color": "#ffffff",
-    "category": "Beverages",
+    "category": "Beverages & Sodas",
     "created_at": null,
     "updated_at": null,
     "images": [
@@ -25,11 +25,11 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "bitter",
-        "fizzy",
-        "medicinal",
-        "complex",
-        "astringent",
-        "funky"
+        "Astringent",
+        "Bitter",
+        "Complex",
+        "Fizzy",
+        "Funky",
+        "Medicinal"
     ]
 }

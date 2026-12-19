@@ -1,0 +1,104 @@
+{
+    "_id": "screaming-orgasm",
+    "name": "Screaming Orgasm",
+    "instructions": "1. Pre-chill a Hurricane glass.\n2. Shake all ingredients with ice.\n3. Fill the glass with crushed ice and strain the mixture into it.\n4. Dust with cocoa powder.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "A well-known cocktail from the 1980s, the Screaming Orgasm is a creamy dessert-style drink combining vodka, coffee liqueur, amaretto, Irish cream, whipping cream, and milk.",
+    "source": "Raw text input",
+    "garnish": "Cocoa powder dusting",
+    "abv": 13.47,
+    "tags": [
+        "Creamy",
+        "Coffee"
+    ],
+    "glass": "Hurricane",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 1980,
+    "author": "",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///screaming-orgasm.webp",
+            "sort": 1,
+            "placeholder_hash": "IWoGDwIJN4dIdndIapl3eHaoxNCJDbsG",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "vodka",
+            "name": "Vodka",
+            "sort": 1,
+            "amount": 37.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "coffee-liqueur",
+            "name": "Coffee liqueur",
+            "sort": 2,
+            "amount": 37.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "amaretto",
+            "name": "Amaretto",
+            "sort": 3,
+            "amount": 37.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "baileys-irish-cream",
+            "name": "Baileys Irish Cream",
+            "sort": 4,
+            "amount": 37.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "cream",
+            "name": "Cream",
+            "sort": 5,
+            "amount": 37.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "milk",
+            "name": "Milk",
+            "sort": 6,
+            "amount": 37.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "Full-fat, 3–4% fat",
+            "substitutes": []
+        }
+    ]
+}

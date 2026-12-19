@@ -9,7 +9,14 @@
     "category": "Bitters",
     "created_at": null,
     "updated_at": null,
-    "images": [],
+    "images": [
+        {
+            "uri": "file:///bouquet-bitters.webp",
+            "sort": 1,
+            "placeholder_hash": "3CmGDQBGeIZ/gYlmWIdzcCkHB6iHeId4eA",
+            "copyright": "AI (openai)"
+        }
+    ],
     "ingredient_parts": [],
     "prices": [],
     "calculator_id": null,
@@ -18,12 +25,12 @@
     "distillery": null,
     "units": "dash",
     "taste_descriptors": [
-        "herbal",
-        "herbaceous",
-        "complex",
-        "warming",
-        "spicy",
-        "earthy",
-        "refreshing"
+        "Complex",
+        "Earthy",
+        "Herbaceous",
+        "Herbal",
+        "Refreshing",
+        "Spicy",
+        "Warming"
     ]
 }

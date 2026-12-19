@@ -9,27 +9,26 @@
     "garnish": "Grapefruit Twist",
     "abv": 31.9,
     "tags": [
-        "Dry"
+        "Dry",
+        "Smokey",
+        "Bitter",
+        "Herbal",
+        "Sweet",
+        "Complex"
     ],
     "glass": "Lowball",
     "method": "Stir",
     "utensils": [],
     "parent_cocktail_id": null,
-    "year": null,
-    "author": null,
-    "origin_bar": null,
+    "year": 2011,
+    "author": "Jessica Gonzalez",
+    "origin_bar": "",
     "images": [
         {
-            "uri": "file:///spaghetti-western-1.webp",
+            "uri": "file:///spaghetti-western.webp",
             "sort": 1,
-            "placeholder_hash": "kxgKFwI8a5mbl3gwiVeHiJmHSTA3ApAC",
+            "placeholder_hash": "2CgKFwI8WnqflodCeHhnaIecOiAYMqAA",
             "copyright": "Reddit"
-        },
-        {
-            "uri": "file:///spaghetti-western-2.webp",
-            "sort": 2,
-            "placeholder_hash": "5VkGJwT6VnNzp2eVdzemiIV0ebMHOHwA",
-            "copyright": "Sips From Scripts"
         }
     ],
     "ingredients": [

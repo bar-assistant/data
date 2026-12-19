@@ -1,0 +1,69 @@
+{
+    "_id": "augie-march",
+    "name": "Augie March",
+    "instructions": "1. Combine the tequila, sweet vermouth, and Cynar in a mixing glass with ice.\n2. Stir until well chilled and diluted.\n3. Strain into a chilled coupe.\n4. Garnish with a brandied cherry.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Created by Phil Ward at Death & Co in 2008, Augie March pairs reposado tequila with sweet vermouth and Cynar in a Manhattan-style drink. It is named after Saul Bellow's novel The Adventures of Augie March.",
+    "source": "Raw text input",
+    "garnish": "Brandied cherry",
+    "abv": 26.09,
+    "tags": [
+        "Sweet",
+        "Bitter",
+        "Herbal"
+    ],
+    "glass": "Coupe",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 2008,
+    "author": "Phil Ward",
+    "origin_bar": "Death & Co",
+    "images": [
+        {
+            "uri": "file:///augie-march.webp",
+            "sort": 1,
+            "placeholder_hash": "R+cFFwR/iXdVZ3WbiEiYd3d1B9IaEK8A",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "tequila-reposado",
+            "name": "Tequila Reposado",
+            "sort": 1,
+            "amount": 2,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "sweet-vermouth",
+            "name": "Sweet Vermouth",
+            "sort": 2,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "cynar",
+            "name": "Cynar",
+            "sort": 3,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

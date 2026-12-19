@@ -18,8 +18,8 @@
     "utensils": [],
     "parent_cocktail_id": null,
     "year": 1977,
-    "author": null,
-    "origin_bar": null,
+    "author": "Jesús Gomez",
+    "origin_bar": "",
     "images": [
         {
             "uri": "file:///prado.webp",

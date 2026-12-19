@@ -8,18 +8,24 @@
     "source": "https://imbibemagazine.com/recipe/jimmy-dean-cocktail-recipe/",
     "garnish": "mint sprig",
     "abv": 9.93,
-    "tags": [],
+    "tags": [
+        "Sweet",
+        "Citrusy",
+        "Minty",
+        "Refreshing",
+        "Light"
+    ],
     "glass": "Highball",
     "method": "Shake",
     "utensils": [],
     "parent_cocktail_id": null,
-    "year": null,
-    "author": null,
-    "origin_bar": null,
+    "year": 2011,
+    "author": "Jeff Hagley",
+    "origin_bar": "Restaurant Eugene",
     "images": [
         {
             "uri": "file:///jimmy-dean.webp",
-            "sort": 0,
+            "sort": 1,
             "placeholder_hash": "aBkONwJXeoeQZHZ5dbaVeYeVqZB1ClYF",
             "copyright": "Imbibe Magazine | Beall & Thomas"
         }

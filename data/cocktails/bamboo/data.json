@@ -1,0 +1,81 @@
+{
+    "_id": "bamboo",
+    "name": "Bamboo",
+    "instructions": "1. Stir the sherry, vermouth, and both bitters with cracked ice until chilled and diluted.\n2. Strain into a chilled coupe.\n3. Express the lemon peel over the drink and add it as garnish.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "The Bamboo is a light, dry cocktail made with equal parts fino sherry and dry vermouth in this version. An 1886 newspaper report called for three parts sherry to one part vermouth. Louis Eppinger helped popularize the drink, but its inventor remains uncertain.",
+    "source": "https://old.reddit.com/r/cocktails/comments/1yf7tof/advent_of_cocktails_2026_december_7_bamboo/",
+    "garnish": "Lemon peel",
+    "abv": 7.81,
+    "tags": [
+        "Citrusy",
+        "Bitter",
+        "Light"
+    ],
+    "glass": "Coupe",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 1886,
+    "author": "Louis Eppinger",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///bamboo.webp",
+            "sort": 1,
+            "placeholder_hash": "0igKFwJ/e5dShod1aFiYZ4iHyHAGD2QB",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "fino",
+            "name": "Fino",
+            "sort": 1,
+            "amount": 1.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "dry-vermouth",
+            "name": "Dry Vermouth",
+            "sort": 2,
+            "amount": 1.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "angostura-aromatic-bitters",
+            "name": "Angostura aromatic bitters",
+            "sort": 3,
+            "amount": 2,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "orange-bitters",
+            "name": "Orange bitters",
+            "sort": 4,
+            "amount": 2,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

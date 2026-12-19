@@ -1,0 +1,81 @@
+{
+    "_id": "camerons-kick",
+    "name": "Cameron's Kick",
+    "instructions": "1. Chill a coupe.\n2. Shake the orgeat bottle before measuring if it has separated.\n3. Add both whiskies, lemon juice, and orgeat to a shaker with ice.\n4. Shake until cold, then strain into the chilled coupe.\n5. Express the orange peel over the drink and add it as garnish.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "This classic whiskey sour pairs equal parts blended Scotch and Irish whiskey with tart lemon and nutty orgeat. It appeared in Harry MacElhone's ABC in the early 1920s, and David Wondrich's Killer Cocktails helped bring it back to modern menus.",
+    "source": "Killer Cocktails",
+    "garnish": "Orange peel",
+    "abv": 21.33,
+    "tags": [
+        "Citrusy",
+        "Nutty",
+        "Classic"
+    ],
+    "glass": "Coupe",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 1920,
+    "author": "David Wondrich",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///camerons-kick.webp",
+            "sort": 1,
+            "placeholder_hash": "jBgKFwIHmIiGh4h6h0eoV4eJaJBXBnkF",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "blended-scotch-whisky",
+            "name": "Blended Scotch Whisky",
+            "sort": 1,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "irish-whiskey",
+            "name": "Irish whiskey",
+            "sort": 2,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lemon-juice",
+            "name": "Lemon juice",
+            "sort": 3,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "orgeat-syrup",
+            "name": "Orgeat Syrup",
+            "sort": 4,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

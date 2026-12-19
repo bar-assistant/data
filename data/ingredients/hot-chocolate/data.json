@@ -1,12 +1,12 @@
 {
     "_id": "hot-chocolate",
-    "_parent_id": "beverages",
+    "_parent_id": "beverages-sodas",
     "name": "Hot chocolate",
     "strength": 0,
     "description": "Hot chocolate, also known as hot cocoa, is a warm beverage made from melted chocolate or cocoa powder mixed with milk or water, often sweetened and garnished with toppings like whipped cream or marshmallows. It has a rich history dating back thousands of years, originating in Mesoamerica and becoming popular in Europe after being introduced from the New World.",
     "origin": null,
     "color": "#63452c",
-    "category": "Beverages",
+    "category": "Beverages & Sodas",
     "created_at": null,
     "updated_at": null,
     "images": [
@@ -25,7 +25,7 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "chocolatey",
-        "sweet"
+        "Chocolatey",
+        "Sweet"
     ]
 }

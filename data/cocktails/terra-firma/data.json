@@ -1,0 +1,95 @@
+{
+    "_id": "terra-firma",
+    "name": "Terra Firma",
+    "instructions": "1. Stir with ice cubes and strain into a chilled cocktail glass.\n2. Garnish with a lemon twist.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "A cocktail recipe for a Vieux Carré riff made with Japanese whisky, apple brandy, blanc vermouth, Bénédictine and Angostura bitters.",
+    "source": "https://punchdrink.com/recipes/terra-firma/",
+    "garnish": "lemon twist",
+    "abv": 27.13,
+    "tags": [
+        "Herbal",
+        "Fruity",
+        "Sweet",
+        "Spicy",
+        "Complex"
+    ],
+    "glass": "Nick and Nora",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Jeffrey Morgenthaler",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///terra-firma.webp",
+            "sort": 1,
+            "placeholder_hash": "lkkOHwRGd4hwdoeWh3iIeJdmZQFHB2YD",
+            "copyright": "Punch Staff | Kelly Puleio"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "japanese-whiskey",
+            "name": "Japanese Whiskey",
+            "sort": 1,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "such as Suntory Toki",
+            "substitutes": []
+        },
+        {
+            "_id": "apple-brandy",
+            "name": "Apple Brandy",
+            "sort": 2,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "such as Laird's Bonded Apple Brandy",
+            "substitutes": []
+        },
+        {
+            "_id": "vermouth-bianco",
+            "name": "Vermouth Bianco",
+            "sort": 3,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "such as Dolin",
+            "substitutes": []
+        },
+        {
+            "_id": "benedictine",
+            "name": "Bénédictine",
+            "sort": 4,
+            "amount": 0.25,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "angostura-aromatic-bitters",
+            "name": "Angostura aromatic bitters",
+            "sort": 5,
+            "amount": 1,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

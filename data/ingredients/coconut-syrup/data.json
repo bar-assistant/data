@@ -6,15 +6,15 @@
     "description": "Syrup infused with coconut flavor",
     "origin": "Tropical",
     "color": "#ffffff",
-    "category": "Syrups",
+    "category": "Sweeteners > Syrups",
     "created_at": null,
     "updated_at": null,
     "images": [
         {
             "uri": "file:///coconut-syrup.webp",
             "sort": 1,
-            "placeholder_hash": "c/iJDQIeN6Z/iHh2iHhwjdYICQmIiHiIhw",
-            "copyright": "Monin"
+            "placeholder_hash": "LSmGDQI4sA23droVdop68IY1QjlgqZaYeQ",
+            "copyright": "AI (openai)"
         }
     ],
     "ingredient_parts": [],
@@ -25,7 +25,7 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "sweet",
-        "tropical"
+        "Sweet",
+        "Tropical"
     ]
 }

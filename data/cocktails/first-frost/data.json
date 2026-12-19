@@ -8,14 +8,20 @@
     "source": "https://imbibemagazine.com/recipe/first-frost-carrot-cocktail/",
     "garnish": "Sprig of fresh dill",
     "abv": 10.67,
-    "tags": [],
+    "tags": [
+        "Earthy",
+        "Sweet",
+        "Spicy",
+        "Herbal",
+        "Complex"
+    ],
     "glass": null,
     "method": "Shake",
     "utensils": [],
     "parent_cocktail_id": null,
-    "year": null,
-    "author": null,
-    "origin_bar": null,
+    "year": 2025,
+    "author": "Isai Xolapa",
+    "origin_bar": "Living Room",
     "images": [
         {
             "uri": "file:///first-frost.webp",
@@ -28,7 +34,7 @@
         {
             "_id": "carrot-juice",
             "name": "Carrot juice",
-            "sort": 0,
+            "sort": 1,
             "amount": 3,
             "units": "oz",
             "optional": false,
@@ -40,7 +46,7 @@
         {
             "_id": "vodka",
             "name": "Vodka",
-            "sort": 0,
+            "sort": 2,
             "amount": 2,
             "units": "oz",
             "optional": false,
@@ -52,7 +58,7 @@
         {
             "_id": "hot-honey-clove-syrup",
             "name": "Hot honey-clove syrup",
-            "sort": 0,
+            "sort": 3,
             "amount": 1,
             "units": "oz",
             "optional": false,

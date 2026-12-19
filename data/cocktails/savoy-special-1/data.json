@@ -9,15 +9,19 @@
     "garnish": "orange twist",
     "abv": 26.14,
     "tags": [
-        "Sweet"
+        "Sweet",
+        "Herbal",
+        "Dry",
+        "Citrusy",
+        "Classic"
     ],
     "glass": "Cocktail",
     "method": "Stir",
     "utensils": [],
     "parent_cocktail_id": null,
-    "year": null,
-    "author": null,
-    "origin_bar": null,
+    "year": 1930,
+    "author": "Harry Craddock",
+    "origin_bar": "",
     "images": [
         {
             "uri": "file:///savoy-special-1.webp",
@@ -35,7 +39,7 @@
             "units": "ml",
             "optional": false,
             "is_specified": false,
-            "amount_max": 0,
+            "amount_max": null,
             "note": null,
             "substitutes": []
         },
@@ -47,7 +51,7 @@
             "units": "ml",
             "optional": false,
             "is_specified": false,
-            "amount_max": 0,
+            "amount_max": null,
             "note": null,
             "substitutes": []
         },
@@ -59,7 +63,7 @@
             "units": "ml",
             "optional": false,
             "is_specified": false,
-            "amount_max": 0,
+            "amount_max": null,
             "note": null,
             "substitutes": []
         },
@@ -71,7 +75,7 @@
             "units": "barspoon",
             "optional": false,
             "is_specified": false,
-            "amount_max": 0,
+            "amount_max": null,
             "note": null,
             "substitutes": []
         }

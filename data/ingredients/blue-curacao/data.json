@@ -25,9 +25,9 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "sweet",
-        "citrusy",
-        "bitter",
-        "fruity"
+        "Bitter",
+        "Citrusy",
+        "Fruity",
+        "Sweet"
     ]
 }

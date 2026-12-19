@@ -1,0 +1,132 @@
+{
+    "_id": "shady-grove",
+    "name": "Shady Grove",
+    "instructions": "1. Combine all the ingredients except the grapefruit soda in a mixing tin filled with ice.\n2. Shake until chilled, and fine-strain into a Collins glass filled with ice.\n3. Top with grapefruit soda.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Jon Mullen’s cocktail recipe is an aperitivo twist on the Paloma, with a brief layover in France—what he dubs a “Palomaperitivo.”",
+    "source": "https://punchdrink.com/recipes/shady-grove-3/",
+    "garnish": null,
+    "abv": 7.68,
+    "tags": [
+        "Citrusy",
+        "Bitter",
+        "Herbal",
+        "Sour",
+        "Refreshing",
+        "Aperitivo"
+    ],
+    "glass": "Highball",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Jon Mullen",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///shady-grove.webp",
+            "sort": 1,
+            "placeholder_hash": "7igKNwZ5d3l/Z3dFhnlpaIdnVkBoBYYG",
+            "copyright": "punchdrink.com"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "vermouth-bianco",
+            "name": "Vermouth Bianco",
+            "sort": 1,
+            "amount": 1.33,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "such as Bordiga Vermouth Bianco",
+            "substitutes": []
+        },
+        {
+            "_id": "suze",
+            "name": "Suze",
+            "sort": 2,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "apple-brandy",
+            "name": "Apple Brandy",
+            "sort": 3,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "such as Roger Groult 3",
+            "substitutes": []
+        },
+        {
+            "_id": "lemon-juice",
+            "name": "Lemon juice",
+            "sort": 4,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "simple-syrup",
+            "name": "Simple Syrup",
+            "sort": 5,
+            "amount": 0.33,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "angostura-aromatic-bitters",
+            "name": "Angostura aromatic bitters",
+            "sort": 6,
+            "amount": 1,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "salt",
+            "name": "Salt",
+            "sort": 7,
+            "amount": 1,
+            "units": "pinch",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "grapefruit-soda",
+            "name": "Grapefruit soda",
+            "sort": 8,
+            "amount": 2.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

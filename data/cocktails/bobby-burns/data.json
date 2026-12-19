@@ -1,0 +1,92 @@
+{
+    "_id": "bobby-burns",
+    "name": "Bobby Burns",
+    "instructions": "1. Pre-chill a Nick & Nora glass and prepare lemon zest and a slice of shortbread.\n2. Stir all liquid ingredients with ice.\n3. Fine strain into the chilled glass.\n4. Express the lemon zest over the cocktail and discard.\n5. Rest the shortbread across the rim.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Simon Difford's 2017 Bobby Burns variation combines Scotch whisky, rosso vermouth and Bénédictine with Creole-style bitters and absinthe. It draws on recipes by Harry Craddock, David Embury and Albert Stevens Crockett.",
+    "source": "Raw text input",
+    "garnish": "Lemon zest expressed and discarded; a slice of shortbread rested across the rim",
+    "abv": 26.34,
+    "tags": [
+        "Herbal",
+        "Bitter"
+    ],
+    "glass": "Nick and Nora",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 2017,
+    "author": "Simon Difford",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///bobby-burns.webp",
+            "sort": 1,
+            "placeholder_hash": "ShgKDwQLdXZziIicd3eIV5eGhpB4CHoF",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "blended-scotch-whisky",
+            "name": "Blended Scotch Whisky",
+            "sort": 1,
+            "amount": 37.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "sweet-vermouth",
+            "name": "Sweet Vermouth",
+            "sort": 2,
+            "amount": 30,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "benedictine",
+            "name": "Bénédictine",
+            "sort": 3,
+            "amount": 10,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "peychauds-bitters",
+            "name": "Peychauds Bitters",
+            "sort": 4,
+            "amount": 2,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "absinthe",
+            "name": "Absinthe",
+            "sort": 5,
+            "amount": 1,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

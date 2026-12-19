@@ -1,0 +1,105 @@
+{
+    "_id": "100-year-old-cigar",
+    "name": "100 Year Old Cigar",
+    "instructions": "1. Select and pre-chill a coupe glass.\n2. Rinse the chilled glass with absinthe, swirling to coat, and discard the excess.\n3. Stir the remaining ingredients with ice.\n4. Strain into the absinthe-rinsed glass and serve without garnish.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "A stirred, spirit-forward rum cocktail with herbal liqueurs, peated whisky and an absinthe rinse, described as cigar-like and suited to late-night sipping. Created by Maks Pazuniak, it was first published in Brooklyn Bartender in 2016.",
+    "source": "Raw text input",
+    "garnish": null,
+    "abv": 30.36,
+    "tags": [
+        "Herbal",
+        "Bitter",
+        "Smokey"
+    ],
+    "glass": "Coupe",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 2016,
+    "author": "Maksym Pazuniak",
+    "origin_bar": "Counting Room",
+    "images": [
+        {
+            "uri": "file:///100-year-old-cigar.webp",
+            "sort": 1,
+            "placeholder_hash": "SxgGDwIGeIeReHh8d4d4V4h6ZpB4B4sG",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "absinthe",
+            "name": "Absinthe",
+            "sort": 1,
+            "amount": 2.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "brown-rum",
+            "name": "Brown Rum",
+            "sort": 2,
+            "amount": 50,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "Aged 6–10 years",
+            "substitutes": []
+        },
+        {
+            "_id": "benedictine",
+            "name": "Bénédictine",
+            "sort": 3,
+            "amount": 15,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "cynar",
+            "name": "Cynar",
+            "sort": 4,
+            "amount": 15,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "islay-scotch-whiskey",
+            "name": "Islay Scotch Whiskey",
+            "sort": 5,
+            "amount": 5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "angostura-aromatic-bitters",
+            "name": "Angostura aromatic bitters",
+            "sort": 6,
+            "amount": 1,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

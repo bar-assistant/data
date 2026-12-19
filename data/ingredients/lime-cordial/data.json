@@ -1,15 +1,22 @@
 {
     "_id": "lime-cordial",
-    "_parent_id": "infusions",
+    "_parent_id": "cordials",
     "name": "Lime cordial",
     "strength": 0,
     "description": "Lime cordial is a non-alcoholic syrup or concentrate composed primarily of concentrated lime juice, sugar, and water. It is traditionally diluted with still or sparkling water for beverages, or used directly to impart citrus sweetness and acidity in mixed drinks. Commercial formulations typically contain citric acid and preservatives to maintain consistent tartness and shelf stability.",
     "origin": null,
     "color": "#ffffff",
-    "category": "Infusions",
+    "category": "Sweeteners > Cordials",
     "created_at": null,
     "updated_at": null,
-    "images": [],
+    "images": [
+        {
+            "uri": "file:///lime-cordial.webp",
+            "sort": 1,
+            "placeholder_hash": "rxqCDQBEWfN/kXmmp4aAYgkYCMeHeId4dw",
+            "copyright": "AI (openai)"
+        }
+    ],
     "ingredient_parts": [
         {
             "_id": "lime-juice",
@@ -29,7 +36,8 @@
             "sugar_g_per_ml": null,
             "acidity": null,
             "distillery": null,
-            "units": null
+            "units": null,
+            "taste_descriptors": []
         },
         {
             "_id": "simple-syrup",
@@ -49,7 +57,8 @@
             "sugar_g_per_ml": null,
             "acidity": null,
             "distillery": null,
-            "units": null
+            "units": null,
+            "taste_descriptors": []
         }
     ],
     "prices": [],
@@ -59,11 +68,11 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "sweet",
-        "sour",
-        "citrusy",
-        "fruity",
-        "refreshing",
-        "light body"
+        "Citrusy",
+        "Fruity",
+        "Light body",
+        "Refreshing",
+        "Sour",
+        "Sweet"
     ]
 }

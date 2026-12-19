@@ -25,11 +25,11 @@
     "distillery": null,
     "units": "slice",
     "taste_descriptors": [
-        "refreshing",
-        "crisp",
-        "clean finish",
-        "vegetal",
-        "light body",
-        "simple"
+        "Clean finish",
+        "Crisp",
+        "Light body",
+        "Refreshing",
+        "Simple",
+        "Vegetal"
     ]
 }

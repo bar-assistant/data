@@ -25,12 +25,12 @@
     "distillery": "Antica Erboristeria Cappelletti",
     "units": null,
     "taste_descriptors": [
-        "bitter",
-        "dry",
-        "clean finish",
-        "lingering finish",
-        "refreshing",
-        "astringent",
-        "complex"
+        "Astringent",
+        "Bitter",
+        "Clean finish",
+        "Complex",
+        "Dry",
+        "Lingering finish",
+        "Refreshing"
     ]
 }

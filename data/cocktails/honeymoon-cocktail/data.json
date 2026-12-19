@@ -1,0 +1,81 @@
+{
+    "_id": "honeymoon-cocktail",
+    "name": "Honeymoon Cocktail",
+    "instructions": "1. Add the apple brandy, fresh lemon juice, Curacao or Cointreau, and Benedictine to a shaker.\n2. Add ice and shake until frosty cold.\n3. Strain into a pre-chilled coupe glass.\n4. Garnish with a lemon twist.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "An apple brandy variation on a brandy sour, sweetened with Benedictine and Curacao and balanced with fresh lemon juice. It first appeared in Hugo Ensslin’s 1917 book Recipes for Mixed Drinks and later became a signature drink at the Brown Derby restaurants in Los Angeles.",
+    "source": "https://drunkardsalmanac.com/the-honeymoon-cocktail/",
+    "garnish": "Lemon twist",
+    "abv": 25.14,
+    "tags": [
+        "Citrusy",
+        "Sweet",
+        "Sour"
+    ],
+    "glass": "Coupe",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 1917,
+    "author": "",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///honeymoon-cocktail.webp",
+            "sort": 1,
+            "placeholder_hash": "EPgJDwIEi4V+lnaCiXd3Z4iJtwcL3LAF",
+            "copyright": "drunkardsalmanac"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "apple-brandy",
+            "name": "Apple Brandy",
+            "sort": 1,
+            "amount": 2,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "Calvados or other apple brandy",
+            "substitutes": []
+        },
+        {
+            "_id": "lemon-juice",
+            "name": "Lemon juice",
+            "sort": 2,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "orange-curacao",
+            "name": "Orange Curaçao",
+            "sort": 3,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "benedictine",
+            "name": "Bénédictine",
+            "sort": 4,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

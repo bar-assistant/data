@@ -8,18 +8,25 @@
     "source": "https://imbibemagazine.com/recipe/mezchine-head-tropical-mezcal-cocktail/",
     "garnish": "Pineapple frond",
     "abv": 12.85,
-    "tags": [],
+    "tags": [
+        "Smokey",
+        "Tropical",
+        "Spicy",
+        "Bitter",
+        "Sweet",
+        "Sour"
+    ],
     "glass": "Highball",
     "method": "Shake",
     "utensils": [],
     "parent_cocktail_id": null,
     "year": null,
-    "author": null,
-    "origin_bar": null,
+    "author": "Jeffrey Talbert",
+    "origin_bar": "",
     "images": [
         {
             "uri": "file:///mezchine-head.webp",
-            "sort": 0,
+            "sort": 1,
             "placeholder_hash": "iSgGHwQKYstSinhlqKl3eHmJtwNGS3AF",
             "copyright": "Imbibe Magazine | Damian AhChing"
         }

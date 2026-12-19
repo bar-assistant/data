@@ -8,14 +8,21 @@
     "source": "https://imbibemagazine.com/recipe/navel-duties-spirit-free-mai-tai-riff/",
     "garnish": "Fresh mint sprig, orange slice",
     "abv": 0,
-    "tags": [],
+    "tags": [
+        "Coffee",
+        "Citrusy",
+        "Sweet",
+        "Sour",
+        "Refreshing",
+        "Tropical"
+    ],
     "glass": "Highball",
     "method": "Shake",
     "utensils": [],
     "parent_cocktail_id": null,
     "year": null,
-    "author": null,
-    "origin_bar": null,
+    "author": "Morgan Eckroth",
+    "origin_bar": "",
     "images": [
         {
             "uri": "file:///navel-duties.webp",
@@ -28,7 +35,7 @@
         {
             "_id": "orgeat-syrup",
             "name": "Orgeat Syrup",
-            "sort": 0,
+            "sort": 1,
             "amount": 0.75,
             "units": "oz",
             "optional": false,
@@ -40,7 +47,7 @@
         {
             "_id": "orange-juice",
             "name": "Orange juice",
-            "sort": 0,
+            "sort": 2,
             "amount": 0.75,
             "units": "oz",
             "optional": false,
@@ -52,7 +59,7 @@
         {
             "_id": "lime-juice",
             "name": "Lime juice",
-            "sort": 0,
+            "sort": 3,
             "amount": 0.75,
             "units": "oz",
             "optional": false,
@@ -64,7 +71,7 @@
         {
             "_id": "club-soda",
             "name": "Club soda",
-            "sort": 0,
+            "sort": 4,
             "amount": 3,
             "units": "oz",
             "optional": false,
@@ -76,7 +83,7 @@
         {
             "_id": "espresso",
             "name": "Espresso",
-            "sort": 0,
+            "sort": 5,
             "amount": 2,
             "units": "shot",
             "optional": false,

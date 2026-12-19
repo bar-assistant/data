@@ -9,7 +9,14 @@
     "category": "Spirits > Whiskey > Bourbon Whiskey",
     "created_at": null,
     "updated_at": null,
-    "images": [],
+    "images": [
+        {
+            "uri": "file:///bacon-fat-infused-bourbon.webp",
+            "sort": 1,
+            "placeholder_hash": "maqGDQJFiVR/gHujZ4aAdQdICLeGeHZ4eA",
+            "copyright": "AI"
+        }
+    ],
     "ingredient_parts": [
         {
             "_id": "bourbon-whiskey",
@@ -29,7 +36,8 @@
             "sugar_g_per_ml": null,
             "acidity": null,
             "distillery": null,
-            "units": null
+            "units": null,
+            "taste_descriptors": []
         }
     ],
     "prices": [],
@@ -39,6 +47,6 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "smoky"
+        "Smoky"
     ]
 }

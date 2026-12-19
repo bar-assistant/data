@@ -1,0 +1,95 @@
+{
+    "_id": "crown-chelsea",
+    "name": "Crown Chelsea",
+    "instructions": "1. Combine ingredients in a double Old-Fashioned glass.\n2. Add one large ice cube and stir approximately 20 times.\n3. Express an orange peel over the drink and discard.\n4. Garnish with another orange peel, spiked with cloves.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "An easy-drinking cocktail recipe, the Crown Chelsea uses a base of bourbon mixed with just a hint of rum and orgeat syrup as a sweetener.",
+    "source": "https://punchdrink.com/recipes/crown-chelsea/",
+    "garnish": "orange twist, orange peel spiked with cloves",
+    "abv": 29.98,
+    "tags": [
+        "Spicy",
+        "Sweet",
+        "Nutty",
+        "Citrusy",
+        "spirit-forward"
+    ],
+    "glass": "Lowball",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Meaghan Dorman",
+    "origin_bar": "Raines Law Room",
+    "images": [
+        {
+            "uri": "file:///crown-chelsea.webp",
+            "sort": 1,
+            "placeholder_hash": "oDkOLwR+fHagaIdydmiVWIZlZUBYBIYF",
+            "copyright": "Punch Staff | Lizzie Munro"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "bourbon-whiskey",
+            "name": "Bourbon Whiskey",
+            "sort": 1,
+            "amount": 1.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "brown-rum",
+            "name": "Brown Rum",
+            "sort": 2,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "orgeat-syrup",
+            "name": "Orgeat Syrup",
+            "sort": 3,
+            "amount": 1,
+            "units": "barspoon",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "allspice-dram",
+            "name": "Allspice dram",
+            "sort": 4,
+            "amount": 1,
+            "units": "barspoon",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "angostura-aromatic-bitters",
+            "name": "Angostura aromatic bitters",
+            "sort": 5,
+            "amount": 2,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

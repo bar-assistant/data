@@ -25,9 +25,9 @@
     "distillery": null,
     "units": "leaves",
     "taste_descriptors": [
-        "peppery",
-        "spicy",
-        "vegetal",
-        "bitter"
+        "Bitter",
+        "Peppery",
+        "Spicy",
+        "Vegetal"
     ]
 }

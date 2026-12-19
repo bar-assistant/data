@@ -19,13 +19,13 @@
     ],
     "ingredient_parts": [],
     "prices": [],
-    "calculator_id": null,
+    "calculator_id": "saline-solution-15",
     "sugar_g_per_ml": 0,
     "acidity": null,
     "distillery": null,
     "units": "drops",
     "taste_descriptors": [
-        "simple",
-        "balanced"
+        "Balanced",
+        "Simple"
     ]
 }

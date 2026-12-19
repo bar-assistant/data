@@ -14,8 +14,8 @@
     "utensils": [],
     "parent_cocktail_id": null,
     "year": null,
-    "author": null,
-    "origin_bar": null,
+    "author": "Seth Odland",
+    "origin_bar": "The Long Goodbye",
     "images": [
         {
             "uri": "file:///femme-fatale.webp",
@@ -28,7 +28,7 @@
         {
             "_id": "vodka",
             "name": "Vodka",
-            "sort": 0,
+            "sort": 1,
             "amount": 1.25,
             "units": "oz",
             "optional": false,
@@ -40,7 +40,7 @@
         {
             "_id": "lime-juice",
             "name": "Lime juice",
-            "sort": 0,
+            "sort": 2,
             "amount": 1,
             "units": "oz",
             "optional": false,
@@ -52,7 +52,7 @@
         {
             "_id": "falernum",
             "name": "Falernum",
-            "sort": 0,
+            "sort": 3,
             "amount": 0.75,
             "units": "oz",
             "optional": false,
@@ -64,7 +64,7 @@
         {
             "_id": "sparkling-wine",
             "name": "Sparkling wine",
-            "sort": 0,
+            "sort": 4,
             "amount": 1,
             "units": "oz",
             "optional": false,
@@ -76,7 +76,7 @@
         {
             "_id": "passionfruit-syrup",
             "name": "Passionfruit syrup",
-            "sort": 3,
+            "sort": 5,
             "amount": 22.5,
             "units": "ml",
             "optional": false,
@@ -88,7 +88,7 @@
         {
             "_id": "vanilla-syrup",
             "name": "Vanilla syrup",
-            "sort": 4,
+            "sort": 6,
             "amount": 7.5,
             "units": "ml",
             "optional": false,

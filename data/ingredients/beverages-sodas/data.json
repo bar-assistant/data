@@ -1,0 +1,28 @@
+{
+    "_id": "beverages-sodas",
+    "_parent_id": null,
+    "name": "Beverages & Sodas",
+    "strength": 0,
+    "description": "Beverages are liquids intended for human consumption, which include a wide variety of drinks such as water, milk, juice, coffee, tea, and alcoholic drinks like beer and wine. They play important roles in satisfying thirst and are significant in many cultures.",
+    "origin": null,
+    "color": null,
+    "category": null,
+    "created_at": null,
+    "updated_at": null,
+    "images": [
+        {
+            "uri": "file:///beverages-sodas.webp",
+            "sort": 1,
+            "placeholder_hash": "oXqKLQYq8ymZdIdmd89V91R0WFdweHR4hw",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredient_parts": [],
+    "prices": [],
+    "calculator_id": null,
+    "sugar_g_per_ml": 100,
+    "acidity": null,
+    "distillery": null,
+    "units": null,
+    "taste_descriptors": []
+}

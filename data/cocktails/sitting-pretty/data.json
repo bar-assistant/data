@@ -1,0 +1,95 @@
+{
+    "_id": "sitting-pretty",
+    "name": "Sitting Pretty",
+    "instructions": "1. In the bottom half of a mixing tin, add the mint and simple syrup and muddle to combine.\n2. Add rum, coconut water and lime. Fill with ice and shake until chilled.\n3. Add the grapefruit soda to a Collins glass and fill the glass with fresh ice.\n4. Strain the contents of the shaker into the glass and give it a quick stir.\n5. Garnish with a lime wedge.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Demi Natoli’s cocktail recipe is a tropical highball, bursting with bright citrus flavor from grapefruit soda along with fresh lime, mint and coconut.",
+    "source": "https://punchdrink.com/recipes/sitting-pretty/",
+    "garnish": "lime wedge",
+    "abv": 14.55,
+    "tags": [
+        "Citrusy",
+        "Minty",
+        "Sweet",
+        "Tropical",
+        "Refreshing"
+    ],
+    "glass": "Highball",
+    "method": "Muddle",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Demi Natoli",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///sitting-pretty.webp",
+            "sort": 1,
+            "placeholder_hash": "FQgSJwQqlHpwd4d4qneHaIeIiAZ4Z4AH",
+            "copyright": "Punch Staff | Eric Medsker"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "light-rum",
+            "name": "Light Rum",
+            "sort": 1,
+            "amount": 2,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "coconut-water",
+            "name": "Coconut water",
+            "sort": 2,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lime-juice",
+            "name": "Lime juice",
+            "sort": 3,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "simple-syrup",
+            "name": "Simple Syrup",
+            "sort": 4,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "grapefruit-soda",
+            "name": "Grapefruit soda",
+            "sort": 5,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

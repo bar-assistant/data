@@ -25,12 +25,12 @@
     "distillery": "Angostura",
     "units": null,
     "taste_descriptors": [
-        "bitter",
-        "herbal",
-        "herbaceous",
-        "balanced",
-        "complex",
-        "spicy",
-        "citrusy"
+        "Balanced",
+        "Bitter",
+        "Citrusy",
+        "Complex",
+        "Herbaceous",
+        "Herbal",
+        "Spicy"
     ]
 }

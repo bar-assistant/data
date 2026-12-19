@@ -1,0 +1,35 @@
+{
+    "_id": "spices-seasonings",
+    "_parent_id": null,
+    "name": "Spices & Seasonings",
+    "strength": 0,
+    "description": "Spices are a powerful tool in cocktail crafting, adding layers of warmth, depth, and aromatic complexity beyond just sweetness or acidity. From common baking spices like cinnamon, nutmeg, and cloves, which evoke comforting, seasonal flavors, to more exotic notes like cardamom, star anise, or even chili for a subtle kick, spices can fundamentally transform a drink's character. They can be introduced through infusions (steeping spices directly in spirits), in homemade syrups, as concentrated bitters, or simply as a fragrant garnish, allowing mixologists to fine-tune a cocktail's profile, create intriguing contrasts, and add a memorable sensory experience.",
+    "origin": null,
+    "color": null,
+    "category": null,
+    "created_at": null,
+    "updated_at": null,
+    "images": [
+        {
+            "uri": "file:///spices-seasonings.webp",
+            "sort": 1,
+            "placeholder_hash": "llmGDQA4hLp/h5QY2TmvtPzrNlhmh4CYWQ",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredient_parts": [],
+    "prices": [],
+    "calculator_id": null,
+    "sugar_g_per_ml": 0,
+    "acidity": null,
+    "distillery": null,
+    "units": null,
+    "taste_descriptors": [
+        "Clove",
+        "Complex",
+        "Earthy",
+        "Lingering finish",
+        "Spicy",
+        "Warming"
+    ]
+}

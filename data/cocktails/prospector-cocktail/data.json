@@ -1,0 +1,82 @@
+{
+    "_id": "prospector-cocktail",
+    "name": "Prospector Cocktail",
+    "instructions": "1. Stir all ingredients with ice.\n2. Strain into a double rocks glass.\n3. Add ice cubes and garnish with a lemon twist.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Created by Vancouver Pourhouse co-owner Jay Jones and named after pioneering saloon keeper and former prospector Gassy Jack Deighton, this Cognac cocktail combines orange peel, grassy herbal, and chocolate notes with a surprisingly dry balance.",
+    "source": "https://cocktailvirgin.blogspot.com/2009/12/prospector-cocktail.html",
+    "garnish": "Lemon twist",
+    "abv": 33.33,
+    "tags": [
+        "Citrusy",
+        "Herbal",
+        "Dry",
+        "Chocolatey"
+    ],
+    "glass": "Lowball",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Jay Jones",
+    "origin_bar": "Pourhouse",
+    "images": [
+        {
+            "uri": "file:///prospector-cocktail.webp",
+            "sort": 1,
+            "placeholder_hash": "JGoGFwJXWbgIZ5VmaYeXeHqXdoA7Cv0H",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "cognac",
+            "name": "Cognac",
+            "sort": 1,
+            "amount": 1.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "Château de Plassons VSOP",
+            "substitutes": []
+        },
+        {
+            "_id": "green-chartreuse",
+            "name": "Green Chartreuse",
+            "sort": 2,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "cointreau",
+            "name": "Cointreau",
+            "sort": 3,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "creme-de-cacao-white",
+            "name": "Crème de Cacao (White)",
+            "sort": 4,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

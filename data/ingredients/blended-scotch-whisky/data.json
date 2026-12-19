@@ -9,7 +9,14 @@
     "category": "Spirits > Whiskey > Scotch whiskey",
     "created_at": null,
     "updated_at": null,
-    "images": [],
+    "images": [
+        {
+            "uri": "file:///blended-scotch-whisky.webp",
+            "sort": 1,
+            "placeholder_hash": "3YqGFQQrf1ZNhmh3aEtAAwBaFzeAh4R4iA",
+            "copyright": "AI (openai)"
+        }
+    ],
     "ingredient_parts": [],
     "prices": [],
     "calculator_id": null,
@@ -18,10 +25,10 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "smooth",
-        "light body",
-        "malty",
-        "cereal",
-        "warming"
+        "Cereal",
+        "Light body",
+        "Malty",
+        "Smooth",
+        "Warming"
     ]
 }

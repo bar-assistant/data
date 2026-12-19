@@ -1,0 +1,108 @@
+{
+    "_id": "amari-palmer",
+    "name": "Amari Palmer",
+    "instructions": "1. Add all of the ingredients, except the sparkling water, to a Collins glass over ice.\n2. Top with sparkling water and gently stir to combine.\n3. Garnish.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "For something to brighten an evening or lighten the rich flavors of a decadent feast, stir up this amaro highball. The palate-priming cocktail combines Cynar, Amaro Montenegro, and Italicus \"while delivering a bright, herbaceous, slightly bitter, and incredibly easy beverage to enjoy,\" says Carlos Hugo Meza, beverage director of Denver's BearLeek.",
+    "source": "https://imbibemagazine.com/recipe/amari-palmer-amaro-highball/",
+    "garnish": "Dehydrated lemon slice",
+    "abv": 7.63,
+    "tags": [
+        "Herbal",
+        "Citrusy",
+        "Sweet",
+        "Floral",
+        "Refreshing",
+        "Bitter"
+    ],
+    "glass": "Highball",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Carlos Hugo Meza",
+    "origin_bar": "BearLeek",
+    "images": [
+        {
+            "uri": "file:///amari-palmer.webp",
+            "sort": 1,
+            "placeholder_hash": "zSgKNwgKyIdZh4hkimaXeJiIiGBICIQF",
+            "copyright": "Imbibe Magazine | Jeff Fierberg"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "cynar",
+            "name": "Cynar",
+            "sort": 1,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "amaro-montenegro",
+            "name": "Amaro Montenegro",
+            "sort": 2,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "italicus-rosolio-di-bergamotto",
+            "name": "Italicus Rosolio di Bergamotto",
+            "sort": 3,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "demerara-syrup",
+            "name": "Demerara Syrup",
+            "sort": 4,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "2:1",
+            "substitutes": []
+        },
+        {
+            "_id": "lemon-juice",
+            "name": "Lemon juice",
+            "sort": 5,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "club-soda",
+            "name": "Club soda",
+            "sort": 6,
+            "amount": 1,
+            "units": "topup",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

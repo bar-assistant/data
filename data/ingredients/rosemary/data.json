@@ -1,12 +1,12 @@
 {
     "_id": "rosemary",
-    "_parent_id": "spices",
+    "_parent_id": "spices-seasonings",
     "name": "Rosemary",
     "strength": 0,
     "description": "Rosemary is an aromatic evergreen herb belonging to the mint family, known for its distinctive piney and resinous fragrance. The plant itself is a woody shrub with needle-like leaves that are typically used fresh or dried in culinary applications. The intense aroma comes from volatile oils within the leaves, which contribute to a complex, slightly camphoraceous flavor profile. It's commonly used to infuse oils, vinegars, and other flavorings, and its strong scent makes it a versatile addition to both sweet and savory dishes.",
     "origin": "Mediterranean",
     "color": "#556B2F",
-    "category": "Spices",
+    "category": "Spices & Seasonings",
     "created_at": null,
     "updated_at": null,
     "images": [
@@ -25,11 +25,11 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "piney",
-        "complex",
-        "herbal",
-        "herbaceous",
-        "woody",
-        "medicinal"
+        "Complex",
+        "Herbaceous",
+        "Herbal",
+        "Medicinal",
+        "Piney",
+        "Woody"
     ]
 }

@@ -25,10 +25,10 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "bitter",
-        "malty",
-        "hoppy",
-        "cereal",
-        "toasty"
+        "Bitter",
+        "Cereal",
+        "Hoppy",
+        "Malty",
+        "Toasty"
     ]
 }

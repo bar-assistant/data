@@ -18,9 +18,9 @@
     "method": "Shake",
     "utensils": [],
     "parent_cocktail_id": null,
-    "year": null,
-    "author": null,
-    "origin_bar": null,
+    "year": 2025,
+    "author": "Morgan Eckroth",
+    "origin_bar": "",
     "images": [
         {
             "uri": "file:///reading-nook.webp",

@@ -1,0 +1,33 @@
+{
+    "_id": "cordials",
+    "_parent_id": "sweeteners",
+    "name": "Cordials",
+    "strength": 25,
+    "description": "Typically a concentrated syrup made with sugar, botanicals, fruit, or citrus, often balanced with acid. Combines sweetness, aromatics, and sometimes acidity in one prep, giving drinks consistency and longer shelf life than fresh juice.",
+    "origin": "Europe",
+    "color": "#daa520",
+    "category": "Sweeteners",
+    "created_at": null,
+    "updated_at": null,
+    "images": [
+        {
+            "uri": "file:///cordials.webp",
+            "sort": 1,
+            "placeholder_hash": "1dmGDQRGeZR/gXuEZ3dwcgcnB6iGeHd4eA",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredient_parts": [],
+    "prices": [],
+    "calculator_id": null,
+    "sugar_g_per_ml": null,
+    "acidity": null,
+    "distillery": null,
+    "units": null,
+    "taste_descriptors": [
+        "Balanced",
+        "Complex",
+        "Fruity",
+        "Sweet"
+    ]
+}

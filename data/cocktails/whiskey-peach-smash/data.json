@@ -17,12 +17,12 @@
     "utensils": [],
     "parent_cocktail_id": null,
     "year": null,
-    "author": null,
-    "origin_bar": null,
+    "author": "Dale DeGroff",
+    "origin_bar": "",
     "images": [
         {
             "uri": "file:///whiskey-peach-smash.webp",
-            "sort": 0,
+            "sort": 1,
             "placeholder_hash": "CAgGDwJVl3d7hniweQept5ZdOEAIl4AE",
             "copyright": "Punch Staff"
         }

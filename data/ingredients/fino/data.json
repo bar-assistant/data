@@ -25,12 +25,12 @@
     "distillery": null,
     "units": "oz",
     "taste_descriptors": [
-        "dry",
-        "nutty",
-        "light body",
-        "crisp",
-        "refreshing",
-        "complex",
-        "yeasty"
+        "Complex",
+        "Crisp",
+        "Dry",
+        "Light body",
+        "Nutty",
+        "Refreshing",
+        "Yeasty"
     ]
 }

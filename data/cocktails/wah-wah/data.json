@@ -1,0 +1,92 @@
+{
+    "_id": "wah-wah",
+    "name": "Wah-Wah",
+    "instructions": "1. Chill a coupe glass and prepare an orange zest twist.\n2. Shake all ingredients with ice.\n3. Fine-strain into the chilled coupe.\n4. Express the orange zest twist over the cocktail and use it as the garnish.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Created at Range in San Francisco in 2007, this bittersweet pisco cocktail has notes of elderflower and pink grapefruit.",
+    "source": "Raw text input",
+    "garnish": "Orange zest twist",
+    "abv": 17.7,
+    "tags": [
+        "Floral",
+        "Citrusy"
+    ],
+    "glass": "Coupe",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 2007,
+    "author": "",
+    "origin_bar": "Range, San Francisco",
+    "images": [
+        {
+            "uri": "file:///wah-wah.webp",
+            "sort": 1,
+            "placeholder_hash": "ihgKFwQIh4h6doZ4iCe3SJeGedBXB3wF",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "pisco",
+            "name": "Pisco",
+            "sort": 1,
+            "amount": 45,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "st-germain",
+            "name": "St-Germain",
+            "sort": 2,
+            "amount": 30,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "aperol",
+            "name": "Aperol",
+            "sort": 3,
+            "amount": 22.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "grapefruit-juice",
+            "name": "Grapefruit juice",
+            "sort": 4,
+            "amount": 22.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "angostura-aromatic-bitters",
+            "name": "Angostura aromatic bitters",
+            "sort": 5,
+            "amount": 1,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

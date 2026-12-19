@@ -1,0 +1,77 @@
+{
+    "_id": "the-vanderbilt",
+    "name": "The Vanderbilt",
+    "instructions": "1. Stir all the ingredients with ice.\n2. Strain into a double rocks glass over a large ice cube.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "A stirred apple brandy cocktail that pairs pear liqueur with the herbal bitterness of Gran Classico.",
+    "source": "Death&Co",
+    "garnish": null,
+    "abv": 26.6,
+    "tags": [
+        "Fruity",
+        "Bitter",
+        "Herbal"
+    ],
+    "glass": "Lowball",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 2013,
+    "author": "Scott Teague",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///the-vanderbilt.webp",
+            "sort": 1,
+            "placeholder_hash": "ZikGHwbQdWp8lGh4eVeIl3eHWAF3JXAJ",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "apple-brandy",
+            "name": "Apple Brandy",
+            "sort": 1,
+            "amount": 1.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "Laird’s",
+            "substitutes": []
+        },
+        {
+            "_id": "gran-classico-bitter",
+            "name": "Gran Classico Bitter",
+            "sort": 2,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": [
+                {
+                    "_id": "campari",
+                    "name": "Campari",
+                    "amount": null,
+                    "units": null,
+                    "amount_max": null
+                }
+            ]
+        },
+        {
+            "_id": "pear-liqueur",
+            "name": "Pear liqueur",
+            "sort": 3,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "Mathilde Poire",
+            "substitutes": []
+        }
+    ]
+}

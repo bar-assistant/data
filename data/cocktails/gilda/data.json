@@ -1,0 +1,83 @@
+{
+    "_id": "gilda",
+    "name": "Gilda",
+    "instructions": "1. Shake the tequila, pineapple juice, lime juice, and cinnamon bark syrup with ice.\n2. Strain into a coupe.\n3. Garnish with a lime wheel.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "This blanco tequila cocktail combines pineapple, lime, and cinnamon, a trio that became popular at D&C and inspired drinks such as the Tom Bomb and Blown Rose.",
+    "source": "Death&Co",
+    "garnish": "1 lime wheel",
+    "abv": 18.29,
+    "tags": [
+        "Tropical",
+        "Citrusy",
+        "Spicy",
+        "Sour",
+        "Refreshing"
+    ],
+    "glass": "Coupe",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 2009,
+    "author": "Brian Miller",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///gilda.webp",
+            "sort": 1,
+            "placeholder_hash": "jhgKFwI4m5tMdZWJiQfIF5iFmfREb1wE",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "tequila-blanco",
+            "name": "Tequila Blanco",
+            "sort": 1,
+            "amount": 2,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "Siembra Azul",
+            "substitutes": []
+        },
+        {
+            "_id": "pineapple-juice",
+            "name": "Pineapple juice",
+            "sort": 2,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lime-juice",
+            "name": "Lime juice",
+            "sort": 3,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "cinnamon-syrup",
+            "name": "Cinnamon syrup",
+            "sort": 4,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

@@ -9,7 +9,14 @@
     "category": "Sweeteners > Syrups",
     "created_at": null,
     "updated_at": null,
-    "images": [],
+    "images": [
+        {
+            "uri": "file:///fish-sauce-syrup.webp",
+            "sort": 1,
+            "placeholder_hash": "XWqGDQQ3/iNIgX5FuEKQuKAkCJdwhneZaA",
+            "copyright": "AI (openai)"
+        }
+    ],
     "ingredient_parts": [
         {
             "_id": "fish-sauce",
@@ -29,7 +36,8 @@
             "sugar_g_per_ml": null,
             "acidity": null,
             "distillery": null,
-            "units": null
+            "units": null,
+            "taste_descriptors": []
         },
         {
             "_id": "water",
@@ -49,7 +57,8 @@
             "sugar_g_per_ml": null,
             "acidity": null,
             "distillery": null,
-            "units": null
+            "units": null,
+            "taste_descriptors": []
         },
         {
             "_id": "sugar",
@@ -69,7 +78,8 @@
             "sugar_g_per_ml": null,
             "acidity": null,
             "distillery": null,
-            "units": null
+            "units": null,
+            "taste_descriptors": []
         },
         {
             "_id": "ginger",
@@ -89,7 +99,8 @@
             "sugar_g_per_ml": null,
             "acidity": null,
             "distillery": null,
-            "units": null
+            "units": null,
+            "taste_descriptors": []
         },
         {
             "_id": "lime",
@@ -109,7 +120,8 @@
             "sugar_g_per_ml": null,
             "acidity": null,
             "distillery": null,
-            "units": null
+            "units": null,
+            "taste_descriptors": []
         }
     ],
     "prices": [],
@@ -119,10 +131,10 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "sweet",
-        "funky",
-        "complex",
-        "warming",
-        "citrusy"
+        "Citrusy",
+        "Complex",
+        "Funky",
+        "Sweet",
+        "Warming"
     ]
 }

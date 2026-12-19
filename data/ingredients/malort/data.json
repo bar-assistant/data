@@ -25,12 +25,12 @@
     "distillery": "Jeppson",
     "units": "ml",
     "taste_descriptors": [
-        "bitter",
-        "herbal",
-        "herbaceous",
-        "funky",
-        "lingering finish",
-        "astringent",
-        "medicinal"
+        "Astringent",
+        "Bitter",
+        "Funky",
+        "Herbaceous",
+        "Herbal",
+        "Lingering finish",
+        "Medicinal"
     ]
 }

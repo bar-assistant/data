@@ -1,0 +1,93 @@
+{
+    "_id": "miss-behavin",
+    "name": "Miss Behavin'",
+    "instructions": "1. Stir the pear brandy, apple brandy, lemon juice, and simple syrup with ice.\n2. Strain into a flute and top with dry Champagne.\n3. Garnish with an Anjou pear slice.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "A sweet-tart sour made with pear and apple brandies and topped with dry Champagne. It is about 15% ABV.",
+    "source": "Death&Co",
+    "garnish": "Anjou pear slice",
+    "abv": 15.38,
+    "tags": [
+        "Fruity",
+        "Sweet",
+        "Sour"
+    ],
+    "glass": "Champagne",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 2008,
+    "author": "Brian Miller",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///miss-behavin.webp",
+            "sort": 1,
+            "placeholder_hash": "TAgKFwIJ50iNg4qIiFeXiHeIh7B3CIwH",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "pear-brandy",
+            "name": "Pear Brandy",
+            "sort": 1,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "apple-brandy",
+            "name": "Apple Brandy",
+            "sort": 2,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lemon-juice",
+            "name": "Lemon juice",
+            "sort": 3,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "simple-syrup",
+            "name": "Simple Syrup",
+            "sort": 4,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "champagne",
+            "name": "Champagne",
+            "sort": 5,
+            "amount": 60,
+            "units": "g",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "Dry, for topping",
+            "substitutes": []
+        }
+    ]
+}

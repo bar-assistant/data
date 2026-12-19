@@ -6,7 +6,7 @@
     "description": "Espresso is generally thicker than coffee brewed by other methods, with a viscosity similar to that of warm honey.",
     "origin": "Italy",
     "color": "#743c0e",
-    "category": "Beverages > Coffee",
+    "category": "Beverages & Sodas > Coffee",
     "created_at": null,
     "updated_at": null,
     "images": [
@@ -25,10 +25,10 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "coffee",
-        "bitter",
-        "roasty",
-        "full body",
-        "toasty"
+        "Bitter",
+        "Coffee",
+        "Full body",
+        "Roasty",
+        "Toasty"
     ]
 }

@@ -1,0 +1,108 @@
+{
+    "_id": "sana-sana",
+    "name": "Sana Sana",
+    "instructions": "1. Combine all ingredients in Collins glass or tiki mug and fill with crushed ice.\n2. Swizzle the ingredients until the drink is properly chilled.\n3. Garnish with mint and an edible orchid.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "In this riff on the Saturn, Demi Natoli swaps mango for passionfruit and adds a subtle savory note by way of garlic-infused falernum.",
+    "source": "https://punchdrink.com/recipes/sana-sana/",
+    "garnish": "mint, edible orchid",
+    "abv": 20.91,
+    "tags": [
+        "Fruity",
+        "Citrusy",
+        "Savory",
+        "Spicy",
+        "Tropical",
+        "Tiki"
+    ],
+    "glass": "Highball",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Demi Natoli",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///sana-sana.webp",
+            "sort": 1,
+            "placeholder_hash": "FDkSJwRreImFaIiPmGiHaXeKd2j4eIcP",
+            "copyright": "Punch Staff | Danielle Adkins"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "navy-strength-gin",
+            "name": "Navy Strength Gin",
+            "sort": 1,
+            "amount": 1.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "preferably Hayman's Royal Dock",
+            "substitutes": []
+        },
+        {
+            "_id": "mango-puree",
+            "name": "Mango puree",
+            "sort": 2,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "preferably Perfect Puree",
+            "substitutes": []
+        },
+        {
+            "_id": "lime-juice",
+            "name": "Lime juice",
+            "sort": 3,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "garlic-falernum",
+            "name": "Garlic falernum",
+            "sort": 4,
+            "amount": 0.25,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "demerara-syrup",
+            "name": "Demerara Syrup",
+            "sort": 5,
+            "amount": 0.25,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "allspice-dram",
+            "name": "Allspice dram",
+            "sort": 6,
+            "amount": 1,
+            "units": "barspoon",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "preferably St. Elizabeth",
+            "substitutes": []
+        }
+    ]
+}

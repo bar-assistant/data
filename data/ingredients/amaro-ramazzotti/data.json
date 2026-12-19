@@ -25,12 +25,12 @@
     "distillery": "Pernod",
     "units": null,
     "taste_descriptors": [
-        "herbal",
-        "complex",
-        "bitter",
-        "herbaceous",
-        "sweet",
-        "lingering finish",
-        "earthy"
+        "Bitter",
+        "Complex",
+        "Earthy",
+        "Herbaceous",
+        "Herbal",
+        "Lingering finish",
+        "Sweet"
     ]
 }

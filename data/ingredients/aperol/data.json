@@ -25,12 +25,12 @@
     "distillery": "Campari Group",
     "units": "ml",
     "taste_descriptors": [
-        "bitter",
-        "citrusy",
-        "fruity",
-        "complex",
-        "herbal",
-        "herbaceous",
-        "sweet"
+        "Bitter",
+        "Citrusy",
+        "Complex",
+        "Fruity",
+        "Herbaceous",
+        "Herbal",
+        "Sweet"
     ]
 }

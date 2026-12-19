@@ -25,11 +25,11 @@
     "distillery": null,
     "units": "dash",
     "taste_descriptors": [
-        "chocolatey",
-        "spicy",
-        "complex",
-        "roasty",
-        "warming",
-        "bitter"
+        "Bitter",
+        "Chocolatey",
+        "Complex",
+        "Roasty",
+        "Spicy",
+        "Warming"
     ]
 }

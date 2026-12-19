@@ -1,12 +1,12 @@
 {
     "_id": "pimms-1",
-    "_parent_id": "beverages",
+    "_parent_id": "beverages-sodas",
     "name": "Pimm’s #1",
     "strength": 40,
     "description": "Proprietary British bottled spiced gin sling cocktail to which is added a mixer, like soda water, ginger ale, ginger beer, or 7-Up in a tall glass with ice.",
     "origin": "England",
     "color": "#f66151",
-    "category": "Beverages",
+    "category": "Beverages & Sodas",
     "created_at": null,
     "updated_at": null,
     "images": [
@@ -25,10 +25,10 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "spicy",
-        "complex",
-        "herbal",
-        "herbaceous",
-        "sweet"
+        "Complex",
+        "Herbaceous",
+        "Herbal",
+        "Spicy",
+        "Sweet"
     ]
 }

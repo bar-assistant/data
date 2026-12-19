@@ -1,7 +1,7 @@
 {
     "_id": "endless-summer",
     "name": "Endless Summer",
-    "instructions": "1. In a large shaking tin, add all ingredients. Add ice, and shake well.\n2. Fine strain into a Collins glass over ice.\n\n\n ## Editors note:\n\nThis drink can easily be scaled up into a large-format cocktail; for guidelines, see &lt;a href=&quot;https://punchdrink.com/articles/five-batched-summer-cocktails-recipes/&quot;&gt;here&lt;/a&gt;.",
+    "instructions": "1. In a large shaking tin, add all ingredients. Add ice, and shake well.\n2. Fine strain into a Collins glass over ice.",
     "created_at": null,
     "updated_at": null,
     "description": "Yanni Kehagiaras riffs on the Negroni cocktail recipe with Campari, gin, sweet vermouth, and an ounce of pineapple.",
@@ -16,12 +16,12 @@
     "utensils": [],
     "parent_cocktail_id": null,
     "year": null,
-    "author": null,
-    "origin_bar": null,
+    "author": "Yanni Kehagiaras",
+    "origin_bar": "Liholiho Yacht Club",
     "images": [
         {
             "uri": "file:///endless-summer.webp",
-            "sort": 0,
+            "sort": 1,
             "placeholder_hash": "oSgOJwh6hodQhnh0lnmYZ5iGRyB5BIQG",
             "copyright": "Punch Staff | Jim Sullivan"
         }

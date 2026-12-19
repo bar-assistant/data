@@ -1,0 +1,93 @@
+{
+    "_id": "smoky-embrace",
+    "name": "Smoky Embrace",
+    "instructions": "1. Combine the rye, mezcal, maple syrup, and Angostura bitters in a mixing glass.\n2. Light the rosemary sprig and invert a rocks glass over it to extinguish the flame and trap the smoke.\n3. Add ice to the mixing glass and stir until well chilled.\n4. Turn the smoked rocks glass upright, add a large ice cube, and strain the cocktail into the glass.\n5. Garnish with an orange twist.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "A spirit-forward rye and mezcal cocktail sweetened with maple syrup, with aromatic bitters, rosemary smoke, and an orange twist.",
+    "source": "https://old.reddit.com/r/cocktails/comments/1yirdzh/smoky_embrace/",
+    "garnish": "Orange twist",
+    "abv": 26.75,
+    "tags": [
+        "Smokey",
+        "Herbal",
+        "Citrusy"
+    ],
+    "glass": "Lowball",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///smoky-embrace.webp",
+            "sort": 1,
+            "placeholder_hash": "iRgGHwQJZ4lgmGl1i7ZpdWWZhjBGCHME",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "rye-whiskey",
+            "name": "Rye whiskey",
+            "sort": 1,
+            "amount": 1.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "mezcal",
+            "name": "Mezcal",
+            "sort": 2,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "maple-syrup",
+            "name": "Maple syrup",
+            "sort": 3,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "angostura-aromatic-bitters",
+            "name": "Angostura aromatic bitters",
+            "sort": 4,
+            "amount": 2,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "rosemary",
+            "name": "Rosemary",
+            "sort": 5,
+            "amount": 1,
+            "units": "sprig",
+            "optional": true,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "To smoke glass",
+            "substitutes": []
+        }
+    ]
+}

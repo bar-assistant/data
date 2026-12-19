@@ -25,10 +25,10 @@
     "distillery": null,
     "units": "leaves",
     "taste_descriptors": [
-        "herbal",
-        "herbaceous",
-        "warming",
-        "vegetal",
-        "earthy"
+        "Earthy",
+        "Herbaceous",
+        "Herbal",
+        "Vegetal",
+        "Warming"
     ]
 }

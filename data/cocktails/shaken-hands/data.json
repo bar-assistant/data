@@ -1,0 +1,108 @@
+{
+    "_id": "shaken-hands",
+    "name": "Shaken Hands",
+    "instructions": "1. Combine all of the ingredients in a shaker.\n2. Add a small handful of ice and whip shake vigorously to create a light, frothy foam on top.\n3. Strain into the glass.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "For a tropical take on Audrey Saunders' Intro to Aperol cocktail, Aurele Berdoz, food and beverage director of The Rhymers' Club in New York City, trades out gin for tequila and introduces ginger and pineapple. Whip shaking the cocktail gives it a delightfully airy texture.",
+    "source": "https://imbibemagazine.com/recipe/shaken-hands-aperol-cocktail/",
+    "garnish": null,
+    "abv": 10.33,
+    "tags": [
+        "Citrusy",
+        "Tropical",
+        "Bitter",
+        "Spicy",
+        "Sweet",
+        "Refreshing"
+    ],
+    "glass": null,
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Aurele Berdoz",
+    "origin_bar": "The Rhymers’ Club",
+    "images": [
+        {
+            "uri": "file:///shaken-hands.webp",
+            "sort": 1,
+            "placeholder_hash": "0igOFwRweYiWeXi1dWZ4Z4iXdlCpCKYL",
+            "copyright": "Imbibe Magazine | Alexandro Loayza/@alexandroloayza"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "tequila-blanco",
+            "name": "Tequila Blanco",
+            "sort": 1,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "aperol",
+            "name": "Aperol",
+            "sort": 2,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lemon-juice",
+            "name": "Lemon juice",
+            "sort": 3,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "pineapple-juice",
+            "name": "Pineapple juice",
+            "sort": 4,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "ginger-syrup",
+            "name": "Ginger syrup",
+            "sort": 5,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "angostura-aromatic-bitters",
+            "name": "Angostura aromatic bitters",
+            "sort": 6,
+            "amount": 2,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

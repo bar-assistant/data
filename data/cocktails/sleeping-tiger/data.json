@@ -1,0 +1,94 @@
+{
+    "_id": "sleeping-tiger",
+    "name": "Sleeping Tiger",
+    "instructions": "1. Rim an old fashioned glass with a mixture of cayenne pepper and Demerara sugar in a 1:4 ratio.\n2. Shake the mezcal, lime juice, ginger syrup, honey syrup, and pineapple juice with ice.\n3. Strain into the prepared glass.\n4. Garnish with a lime wheel and a light dusting of cayenne pepper; omit the lime wheel if following the source's adaptation.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Louis 649's most popular cocktail combines smoky mezcal with pineapple, lime, honey, and ginger. Its fruity, vegetal aroma leads into honeyed citrus flavors and a smoky finish with ginger and pepper spice.",
+    "source": "https://cocktailvirgin.blogspot.com/2026/04/sleeping-tiger.html",
+    "garnish": "Cayenne pepper–Demerara sugar rim, lime wheel (omitted in the adaptation), and a light dusting of cayenne pepper",
+    "abv": 14.77,
+    "tags": [
+        "Fruity",
+        "Citrusy",
+        "Spicy",
+        "Smokey"
+    ],
+    "glass": "Lowball",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "",
+    "origin_bar": "Louis 649",
+    "images": [
+        {
+            "uri": "file:///sleeping-tiger.webp",
+            "sort": 1,
+            "placeholder_hash": "2kkOLwZveYeHd4iFeHiHZ4h3l1BICIYE",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "mezcal",
+            "name": "Mezcal",
+            "sort": 1,
+            "amount": 1.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lime-juice",
+            "name": "Lime juice",
+            "sort": 2,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "ginger-syrup",
+            "name": "Ginger syrup",
+            "sort": 3,
+            "amount": 0.25,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "honey-syrup",
+            "name": "Honey Syrup",
+            "sort": 4,
+            "amount": 0.25,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "pineapple-juice",
+            "name": "Pineapple juice",
+            "sort": 5,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

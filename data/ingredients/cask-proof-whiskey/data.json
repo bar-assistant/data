@@ -25,9 +25,9 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "warming",
-        "full body",
-        "complex",
-        "woody"
+        "Complex",
+        "Full body",
+        "Warming",
+        "Woody"
     ]
 }

@@ -1,0 +1,36 @@
+{
+    "_id": "elixir-vegetal-de-la-grande-chartreuse",
+    "_parent_id": "liqueurs",
+    "name": "Elixir Végétal de la Grande-Chartreuse",
+    "strength": 69,
+    "description": "A concentrated herbal elixir made by Carthusian monks from a blend of 130 plants, flowers, roots, and spices. It has an intensely herbal, bittersweet, and spicy flavor. Traditionally taken in small quantities on sugar or diluted in water, it is also used sparingly in cocktails.",
+    "origin": "France",
+    "color": "#6b742d",
+    "category": "Liqueurs",
+    "created_at": null,
+    "updated_at": null,
+    "images": [
+        {
+            "uri": "file:///elixir-vegetal-de-la-grande-chartreuse.webp",
+            "sort": 1,
+            "placeholder_hash": "rAiGDQI5XYCTaG+XJZV9IPnJWQaEeIV4dw",
+            "copyright": "Chartreuse"
+        }
+    ],
+    "ingredient_parts": [],
+    "prices": [],
+    "calculator_id": null,
+    "sugar_g_per_ml": null,
+    "acidity": null,
+    "distillery": "Chartreuse",
+    "units": null,
+    "taste_descriptors": [
+        "Bitter",
+        "Complex",
+        "Herbaceous",
+        "Herbal",
+        "Medicinal",
+        "Spicy",
+        "Vegetal"
+    ]
+}

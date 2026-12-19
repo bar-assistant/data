@@ -25,12 +25,12 @@
     "distillery": "Elmegirab's Bitters",
     "units": null,
     "taste_descriptors": [
-        "bitter",
-        "complex",
-        "herbal",
-        "spicy",
-        "herbaceous",
-        "citrusy",
-        "warming"
+        "Bitter",
+        "Citrusy",
+        "Complex",
+        "Herbaceous",
+        "Herbal",
+        "Spicy",
+        "Warming"
     ]
 }

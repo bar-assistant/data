@@ -9,7 +9,14 @@
     "category": "Juices",
     "created_at": null,
     "updated_at": null,
-    "images": [],
+    "images": [
+        {
+            "uri": "file:///carrot-juice.webp",
+            "sort": 1,
+            "placeholder_hash": "3euGDQJGe4B8lHmWh31icAYHB6iGeId4eA",
+            "copyright": "AI"
+        }
+    ],
     "ingredient_parts": [],
     "prices": [],
     "calculator_id": null,
@@ -18,8 +25,8 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "earthy",
-        "sweet",
-        "vegetal"
+        "Earthy",
+        "Sweet",
+        "Vegetal"
     ]
 }

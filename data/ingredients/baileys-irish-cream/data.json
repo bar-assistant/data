@@ -25,11 +25,11 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "creamy",
-        "sweet",
-        "chocolatey",
-        "smooth",
-        "roasty",
-        "warming"
+        "Chocolatey",
+        "Creamy",
+        "Roasty",
+        "Smooth",
+        "Sweet",
+        "Warming"
     ]
 }

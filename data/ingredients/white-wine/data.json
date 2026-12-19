@@ -25,11 +25,11 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "refreshing",
-        "crisp",
-        "light body",
-        "fruity",
-        "medium body",
-        "clean finish"
+        "Clean finish",
+        "Crisp",
+        "Fruity",
+        "Light body",
+        "Medium body",
+        "Refreshing"
     ]
 }

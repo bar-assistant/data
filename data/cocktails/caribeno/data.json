@@ -1,0 +1,80 @@
+{
+    "_id": "caribeno",
+    "name": "Caribeño",
+    "instructions": "1. Shake the rum or gin, coconut water, lime juice, and syrup with ice.\n2. Strain into a tall glass filled with ice.\n3. Squeeze a lime wedge over the drink and drop it into the glass.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "The Caribeño is often attributed to Martin Cate, though his book presents it as an older Caribbean recipe. Light rum and gin are both traditional choices, paired with mildly sweet coconut water and tart lime juice.",
+    "source": "https://cocktailpartyapp.com/drinks/caribeno/",
+    "garnish": "Lime wedge, squeezed over the drink and dropped into the glass",
+    "abv": 9.48,
+    "tags": [
+        "Citrusy",
+        "Tropical"
+    ],
+    "glass": "Highball",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Martin Cate",
+    "origin_bar": "Smuggler’s Cove",
+    "images": [
+        {
+            "uri": "file:///caribeno.webp",
+            "sort": 1,
+            "placeholder_hash": "TggSFwAHtmiFeXd3enZ4eIh4d1BoBpMJ",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "light-rum",
+            "name": "Light Rum",
+            "sort": 1,
+            "amount": 2,
+            "units": "part",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "coconut-water",
+            "name": "Coconut water",
+            "sort": 2,
+            "amount": 4,
+            "units": "part",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lime-juice",
+            "name": "Lime juice",
+            "sort": 3,
+            "amount": 0.5,
+            "units": "part",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "simple-syrup",
+            "name": "Simple Syrup",
+            "sort": 4,
+            "amount": 0.25,
+            "units": "part",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

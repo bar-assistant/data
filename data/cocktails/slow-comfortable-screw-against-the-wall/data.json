@@ -1,0 +1,102 @@
+{
+    "_id": "slow-comfortable-screw-against-the-wall",
+    "name": "Slow Comfortable Screw Against The Wall",
+    "instructions": "1. Pre-chill a Collins glass and prepare an orange wheel garnish.\n2. Stir the vodka, whisky liqueur, and orange juice with ice.\n3. Strain into the Collins glass filled with ice.\n4. Drizzle the sloe gin over the surface so it bleeds into the drink.\n5. Float the Galliano on top.\n6. Garnish with the orange wheel.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "A member of the Slow Screw family combining vodka, Southern-style whisky liqueur, fresh orange juice, and sloe gin, topped with Galliano for herbal peppermint notes. The Galliano addition echoes the Harvey Wallbanger.",
+    "source": "Raw text input",
+    "garnish": "Orange wheel",
+    "abv": 16.48,
+    "tags": [
+        "Citrusy",
+        "Fruity",
+        "Herbal",
+        "Minty"
+    ],
+    "glass": "Highball",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///slow-comfortable-screw-against-the-wall.webp",
+            "sort": 1,
+            "placeholder_hash": "y2kKLwgL2nhnmHdXiIZneHeZp2BmCWgG",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "vodka",
+            "name": "Vodka",
+            "sort": 1,
+            "amount": 45,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "southern-comfort",
+            "name": "Southern Comfort",
+            "sort": 2,
+            "amount": 15,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": [
+                {
+                    "_id": "drambuie",
+                    "name": "Drambuie",
+                    "amount": null,
+                    "units": null,
+                    "amount_max": null
+                }
+            ]
+        },
+        {
+            "_id": "orange-juice",
+            "name": "Orange juice",
+            "sort": 3,
+            "amount": 90,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "sloe-gin",
+            "name": "Sloe Gin",
+            "sort": 4,
+            "amount": 15,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "galliano",
+            "name": "Galliano",
+            "sort": 5,
+            "amount": 15,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

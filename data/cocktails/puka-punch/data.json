@@ -1,0 +1,177 @@
+{
+    "_id": "puka-punch",
+    "name": "Puka Punch",
+    "instructions": "1. Add all ingredients except the 151-proof Demerara rum to a blender.\n2. Blend on high for 5 seconds.\n3. Pour unstrained into a tall glass.\n4. Float the reserved Demerara rum on top.\n5. Garnish with a cocktail cherry skewered with pineapple and orange slices.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Created by Ray Buhen at the Tiki-Ti in Los Angeles around the 1960s, Puka Punch is a blended tiki drink with citrus, pineapple, passion fruit, honey, and an overproof Demerara rum float.",
+    "source": "https://www.saveur.com/article/Recipes/Puka-Punch/",
+    "garnish": "Cocktail cherry skewered with pineapple and orange slices",
+    "abv": 7.27,
+    "tags": [
+        "Citrusy",
+        "Spicy",
+        "Tiki"
+    ],
+    "glass": null,
+    "method": "Blend",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Ray Buhen",
+    "origin_bar": "Tiki-Ti, Los Angeles",
+    "images": [
+        {
+            "uri": "file:///puka-punch.webp",
+            "sort": 1,
+            "placeholder_hash": "rSkGLwT5JZqSdomIhol4p1d2d1BXBnQF",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "lime-juice",
+            "name": "Lime juice",
+            "sort": 1,
+            "amount": 30,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "Fresh",
+            "substitutes": []
+        },
+        {
+            "_id": "orange-juice",
+            "name": "Orange juice",
+            "sort": 2,
+            "amount": 22.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "pineapple-juice",
+            "name": "Pineapple juice",
+            "sort": 3,
+            "amount": 22.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "Unsweetened",
+            "substitutes": []
+        },
+        {
+            "_id": "passionfruit-syrup",
+            "name": "Passionfruit syrup",
+            "sort": 4,
+            "amount": 22.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "honey-syrup",
+            "name": "Honey Syrup",
+            "sort": 5,
+            "amount": 22.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "falernum",
+            "name": "Falernum",
+            "sort": 6,
+            "amount": 7.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "light-rum",
+            "name": "Light Rum",
+            "sort": 7,
+            "amount": 30,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "brown-rum",
+            "name": "Brown Rum",
+            "sort": 8,
+            "amount": 30,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "jamaican-rum",
+            "name": "Jamaican Rum",
+            "sort": 9,
+            "amount": 22.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "angostura-aromatic-bitters",
+            "name": "Angostura aromatic bitters",
+            "sort": 10,
+            "amount": 1,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "crushed-ice",
+            "name": "Crushed ice",
+            "sort": 11,
+            "amount": 240,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "demerara-rum",
+            "name": "Demerara Rum",
+            "sort": 12,
+            "amount": 22.5,
+            "units": "ml",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "151-proof Demerara rum, Reserve for the float",
+            "substitutes": []
+        }
+    ]
+}

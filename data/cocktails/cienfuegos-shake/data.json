@@ -1,0 +1,108 @@
+{
+    "_id": "cienfuegos-shake",
+    "name": "Cienfuegos Shake",
+    "instructions": "1. In a shaker, muddle the mint with the simple syrup.\n2. Add the remaining ingredients, shake with ice to chill and double strain into a chilled coupe.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "This rum cocktail from the new Cuban Cocktails book is a sturdy drink fit for whiskey sour lovers.",
+    "source": "https://imbibemagazine.com/recipe/cienfuegos-shake/",
+    "garnish": null,
+    "abv": 18.95,
+    "tags": [
+        "Citrusy",
+        "Sour",
+        "Minty",
+        "Herbal",
+        "Refreshing",
+        "Complex"
+    ],
+    "glass": "Coupe",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///cienfuegos-shake.webp",
+            "sort": 1,
+            "placeholder_hash": "rhgODwJtW3lveHh3WGiXeWl5BxkzVSAC",
+            "copyright": "Imbibe Magazine | Gabi Porter"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "mint",
+            "name": "Mint",
+            "sort": 1,
+            "amount": 6,
+            "units": "leaves",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "simple-syrup",
+            "name": "Simple Syrup",
+            "sort": 2,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "brown-rum",
+            "name": "Brown Rum",
+            "sort": 3,
+            "amount": 2,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "benedictine",
+            "name": "Bénédictine",
+            "sort": 4,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lime-juice",
+            "name": "Lime juice",
+            "sort": 5,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "angostura-aromatic-bitters",
+            "name": "Angostura aromatic bitters",
+            "sort": 6,
+            "amount": 3,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

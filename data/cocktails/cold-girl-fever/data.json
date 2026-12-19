@@ -1,0 +1,81 @@
+{
+    "_id": "cold-girl-fever",
+    "name": "Cold Girl Fever",
+    "instructions": "1. Stir the Scotches, raisin honey syrup, and bitters with ice.\n2. Strain into an Old-Fashioned glass over a large ice cube.\n3. Express the orange twist over the drink, gently rub it around the rim, and drop it into the glass.\n4. Express the lemon twist over the drink and drop it into the glass.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Inspired by the Golden Boy, this Scotch cocktail balances the peat smoke of Laphroaig with raisin-infused honey syrup. Orange and lemon twists add a citrus aroma.",
+    "source": "Cocktail Codex",
+    "garnish": "Orange twist and lemon twist",
+    "abv": 30.83,
+    "tags": [
+        "Honey",
+        "Citrusy",
+        "Smokey"
+    ],
+    "glass": "Lowball",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 2016,
+    "author": "Devon Tarby",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///cold-girl-fever.webp",
+            "sort": 1,
+            "placeholder_hash": "iygGHwYDl5iCmWeEa6doh3h5Z0A3B3MC",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "scotch-whiskey",
+            "name": "Scotch whiskey",
+            "sort": 1,
+            "amount": 1.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "islay-scotch-whiskey",
+            "name": "Islay Scotch Whiskey",
+            "sort": 2,
+            "amount": 0.25,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "honey-syrup",
+            "name": "Honey Syrup",
+            "sort": 3,
+            "amount": 1,
+            "units": "tsp",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "angostura-aromatic-bitters",
+            "name": "Angostura aromatic bitters",
+            "sort": 4,
+            "amount": 2,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

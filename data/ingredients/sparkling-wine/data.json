@@ -25,12 +25,12 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "fizzy",
-        "crisp",
-        "refreshing",
-        "yeasty",
-        "fruity",
-        "complex",
-        "light body"
+        "Complex",
+        "Crisp",
+        "Fizzy",
+        "Fruity",
+        "Light body",
+        "Refreshing",
+        "Yeasty"
     ]
 }

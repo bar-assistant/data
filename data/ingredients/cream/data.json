@@ -25,9 +25,9 @@
     "distillery": null,
     "units": "ml",
     "taste_descriptors": [
-        "creamy",
-        "smooth",
-        "full body",
-        "buttery"
+        "Buttery",
+        "Creamy",
+        "Full body",
+        "Smooth"
     ]
 }

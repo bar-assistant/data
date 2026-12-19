@@ -1,0 +1,84 @@
+{
+    "_id": "kill-devil",
+    "name": "Kill-Devil",
+    "instructions": "1. Stir with ice for 45 seconds.\n2. Strain into a chilled coupe.\n3. Cut a disk of lime peel, remove the pith by hand, and dry it with a clean napkin or towel.\n4. Invert the lime disk into a shallow cup, place it on a bar spoon, and slowly lower it onto the surface of the cocktail.\n5. Use an eye dropper to add droplets of over-proof rum, then ignite with a match.\n6. Allow the flame to diminish before sipping.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "An herbaceous, potent, and singular drink made with rhum agricole; it is not a riff on a classic. The flamed lime garnish is functional, as the caramelized essential oils add flavor and aroma.",
+    "source": null,
+    "garnish": "Flamed lime peel disk with over-proof rum",
+    "abv": 38.62,
+    "tags": [
+        "Herbal",
+        "Bitter",
+        "Citrusy",
+        "Floral",
+        "Spicy",
+        "Sweet"
+    ],
+    "glass": "Coupe",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 2008,
+    "author": "Erin Williams",
+    "origin_bar": "Pegu Club",
+    "images": [
+        {
+            "uri": "file:///kill-devil.webp",
+            "sort": 1,
+            "placeholder_hash": "XhgSFwSfeHaWinend2iHh5d4GWQJQJUB",
+            "copyright": "AI (gemini)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "rhum-agricole",
+            "name": "Rhum agricole",
+            "sort": 1,
+            "amount": 2,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "green-chartreuse",
+            "name": "Green Chartreuse",
+            "sort": 2,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "demerara-syrup",
+            "name": "Demerara Syrup",
+            "sort": 3,
+            "amount": 0.25,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "angostura-aromatic-bitters",
+            "name": "Angostura aromatic bitters",
+            "sort": 4,
+            "amount": 3,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

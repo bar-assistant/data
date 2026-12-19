@@ -25,11 +25,11 @@
     "distillery": null,
     "units": "peel",
     "taste_descriptors": [
-        "citrusy",
-        "bitter",
-        "refreshing",
-        "sour",
-        "fruity",
-        "complex"
+        "Bitter",
+        "Citrusy",
+        "Complex",
+        "Fruity",
+        "Refreshing",
+        "Sour"
     ]
 }

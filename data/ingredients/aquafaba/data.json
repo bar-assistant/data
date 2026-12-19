@@ -1,20 +1,20 @@
 {
     "_id": "aquafaba",
-    "_parent_id": null,
+    "_parent_id": "egg-white",
     "name": "Aquafaba",
     "strength": 0,
-    "description": "The starchy liquid found in a can of chickpeas.",
-    "origin": null,
-    "color": null,
-    "category": null,
+    "description": "This is the liquid left after cooking legumes, most commonly the liquid drained from canned chickpeas. It has a mild, slightly bean-like flavor and can be lightly salty. Bartenders shake it into sours and other cocktails as an egg-white substitute to create a foamy top.",
+    "origin": "France",
+    "color": "#d9c89e",
+    "category": "Dairy > Egg White",
     "created_at": null,
     "updated_at": null,
     "images": [
         {
             "uri": "file:///aquafaba.webp",
-            "sort": 0,
-            "placeholder_hash": "LTqGDQA2cp92mbineAyK8KEICGeJd3B6Zw",
-            "copyright": ""
+            "sort": 1,
+            "placeholder_hash": "azqCFQJH+Fd+hXkCGAeDdiBoSGh2iXCIdw",
+            "copyright": "AI (openai)"
         }
     ],
     "ingredient_parts": [],
@@ -25,6 +25,7 @@
     "distillery": null,
     "units": null,
     "taste_descriptors": [
-        "light body"
+        "Light body",
+        "Simple"
     ]
 }

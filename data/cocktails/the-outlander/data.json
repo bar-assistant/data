@@ -1,0 +1,80 @@
+{
+    "_id": "the-outlander",
+    "name": "The Outlander",
+    "instructions": "1. Add the Scotch whisky, maraschino liqueur, absinthe, and Peychaud's bitters to a rocks glass.\n2. Add ice and stir until well chilled and diluted.\n3. Express the lemon peel over the drink, then garnish with the peel and a cocktail cherry.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "Credited to Mikki Kristola, this Scotch-based Old Fashioned variation uses maraschino liqueur for sweetness, absinthe and Peychaud's bitters for herbal notes, and expressed lemon peel for citrus aroma.",
+    "source": "https://theeducatedbarfly.com/blogs/recipes/outlander",
+    "garnish": "Lemon peel and a cocktail cherry",
+    "abv": 32.09,
+    "tags": [
+        "Herbal",
+        "Citrusy"
+    ],
+    "glass": "Lowball",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Mikki Kristola",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///the-outlander.webp",
+            "sort": 1,
+            "placeholder_hash": "nEkWJwZ4h3iAdod2d4eXeId3hwEIGIAB",
+            "copyright": "theeducatedbarfly"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "blended-scotch-whisky",
+            "name": "Blended Scotch Whisky",
+            "sort": 1,
+            "amount": 2,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "maraschino",
+            "name": "Maraschino",
+            "sort": 2,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "absinthe",
+            "name": "Absinthe",
+            "sort": 3,
+            "amount": 2,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "peychauds-bitters",
+            "name": "Peychauds Bitters",
+            "sort": 4,
+            "amount": 2,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

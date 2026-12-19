@@ -25,9 +25,9 @@
     "distillery": null,
     "units": "dashes",
     "taste_descriptors": [
-        "complex",
-        "funky",
-        "sour",
-        "lingering finish"
+        "Complex",
+        "Funky",
+        "Lingering finish",
+        "Sour"
     ]
 }

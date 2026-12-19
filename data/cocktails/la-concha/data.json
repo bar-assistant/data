@@ -8,19 +8,26 @@
     "source": "https://imbibemagazine.com/recipe/la-concha-tropical-cocktail/",
     "garnish": "2 pineapple leaves",
     "abv": 11.42,
-    "tags": [],
+    "tags": [
+        "Tropical",
+        "Fruity",
+        "Citrusy",
+        "Dry",
+        "Refreshing",
+        "Light"
+    ],
     "glass": "Lowball",
     "method": "Shake",
     "utensils": [],
     "parent_cocktail_id": null,
     "year": null,
-    "author": null,
-    "origin_bar": null,
+    "author": "Kate Houser",
+    "origin_bar": "Kalimotxo",
     "images": [
         {
             "uri": "file:///la-concha.webp",
-            "sort": 0,
-            "placeholder_hash": "pOgNHwSfeHd5eYmKmIhXl4iJdwK4d5AM",
+            "sort": 1,
+            "placeholder_hash": "5+gJFwR/douXmXibeoV1p1p7KAa5dsAM",
             "copyright": "Imbibe Magazine | Courtesy of Kalimoxto Austin"
         }
     ],

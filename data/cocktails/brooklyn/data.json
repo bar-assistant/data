@@ -1,0 +1,83 @@
+{
+    "_id": "brooklyn",
+    "name": "Brooklyn",
+    "instructions": "1. Stir all ingredients with ice.\n2. Strain into a coupe.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "A rye-forward cocktail with dry vermouth, bittersweet amaro, and a touch of maraschino liqueur.",
+    "source": "Death&Co",
+    "garnish": null,
+    "abv": 27.98,
+    "tags": [
+        "Spicy",
+        "Dry",
+        "Bitter",
+        "Herbal",
+        "Classic"
+    ],
+    "glass": "Coupe",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": 1908,
+    "author": "Jacob. A. Grohusko",
+    "origin_bar": "",
+    "images": [
+        {
+            "uri": "file:///brooklyn.webp",
+            "sort": 1,
+            "placeholder_hash": "BwgGDwIRhKmDiIRueAi3aXd2eJBKB5sD",
+            "copyright": "AI (openai)"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "rye-whiskey",
+            "name": "Rye whiskey",
+            "sort": 1,
+            "amount": 2,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": "Rittenhouse 100",
+            "substitutes": []
+        },
+        {
+            "_id": "dry-vermouth",
+            "name": "Dry Vermouth",
+            "sort": 2,
+            "amount": 0.75,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "amaro-ciociaro",
+            "name": "Amaro CioCiaro",
+            "sort": 3,
+            "amount": 0.25,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "maraschino",
+            "name": "Maraschino",
+            "sort": 4,
+            "amount": 1,
+            "units": "tsp",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

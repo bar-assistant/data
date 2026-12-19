@@ -1,0 +1,116 @@
+{
+    "_id": "maracuya-caipirinha",
+    "name": "Maracuya Caipirinha",
+    "instructions": "Combine all ingredients in shaker with ice, shake vigorously to chill and pour contents into a rocks glass.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "A little passion fruit and peach go a long way in this Caipirinha remix.",
+    "source": "https://imbibemagazine.com/recipe/maracuya-caipirinha/",
+    "garnish": null,
+    "abv": 19.01,
+    "tags": [
+        "Fruity",
+        "Citrusy",
+        "Sour",
+        "Herbal",
+        "Tropical",
+        "Refreshing"
+    ],
+    "glass": "Lowball",
+    "method": "Shake",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Andrew Larson",
+    "origin_bar": "The Nolen Rooftop",
+    "images": [
+        {
+            "uri": "file:///maracuya-caipirinha.webp",
+            "sort": 1,
+            "placeholder_hash": "4QgKLwRHeKlHd3iQiHiXh3eHWBB5JZAJ",
+            "copyright": "Imbibe Magazine | MediumRaw Arts"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "cachaca",
+            "name": "Cachaça",
+            "sort": 1,
+            "amount": 1.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lime-juice",
+            "name": "Lime juice",
+            "sort": 2,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "passionfruit-puree",
+            "name": "Passionfruit puree",
+            "sort": 3,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": [
+                {
+                    "_id": "passionfruit-syrup",
+                    "name": "Passionfruit syrup",
+                    "amount": null,
+                    "units": null,
+                    "amount_max": null
+                }
+            ]
+        },
+        {
+            "_id": "peach-liqueur",
+            "name": "Peach liqueur",
+            "sort": 4,
+            "amount": 0.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "absinthe",
+            "name": "Absinthe",
+            "sort": 5,
+            "amount": 4,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "lime",
+            "name": "Lime",
+            "sort": 6,
+            "amount": 2,
+            "units": "wheels",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}

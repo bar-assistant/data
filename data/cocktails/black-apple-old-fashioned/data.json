@@ -1,0 +1,72 @@
+{
+    "_id": "black-apple-old-fashioned",
+    "name": "Black Apple Old-Fashioned",
+    "instructions": "1. Add all ingredients to an ice-filled tumbler.\n2. Garnish with an orange twist.",
+    "created_at": null,
+    "updated_at": null,
+    "description": "This riff on the Old-Fashioned cocktail recipe pairs Jägermeister with apple brandy and apple bitters for a bitter take on the classic.",
+    "source": "https://punchdrink.com/recipes/black-apple-old-fashioned/",
+    "garnish": "orange twist",
+    "abv": 30.58,
+    "tags": [
+        "Bitter",
+        "Herbal",
+        "Fruity",
+        "Sweet",
+        "Spicy",
+        "Complex"
+    ],
+    "glass": "Lowball",
+    "method": "Stir",
+    "utensils": [],
+    "parent_cocktail_id": null,
+    "year": null,
+    "author": "Damon Boelte",
+    "origin_bar": "Prime Meats",
+    "images": [
+        {
+            "uri": "file:///black-apple-old-fashioned.webp",
+            "sort": 1,
+            "placeholder_hash": "ligWHwZ3d3eQeHd4h3h2iHiH94cXf2YB",
+            "copyright": "Punch Staff | Lizzie Munro"
+        }
+    ],
+    "ingredients": [
+        {
+            "_id": "jagermeister",
+            "name": "Jägermeister",
+            "sort": 1,
+            "amount": 1.5,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "apple-brandy",
+            "name": "Apple Brandy",
+            "sort": 2,
+            "amount": 1,
+            "units": "oz",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        },
+        {
+            "_id": "apple-bitters",
+            "name": "Apple bitters",
+            "sort": 3,
+            "amount": 2,
+            "units": "dash",
+            "optional": false,
+            "is_specified": false,
+            "amount_max": null,
+            "note": null,
+            "substitutes": []
+        }
+    ]
+}
