@@ -17,6 +17,23 @@ Data structure is defined by JSON schema.
 
 Merge requests with new recipes suggestions, or recipe edits are welcome.
 
+## Translations and recipe knowledge
+
+The [knowledge directory](knowledge) adds text and teaching material to the starter pack. The records in `data/` remain authoritative for ingredients, quantities, strengths, images and attribution. Applications can continue to import them independently.
+
+| File | Purpose |
+| --- | --- |
+| `cocktails.json`, `ingredients.json` | Simplified Chinese names, aliases, descriptions, preparation notes and flavor vocabulary, keyed by the original `_id`. A name marked `editorial` is a suggested rendering. |
+| `translations/`, `vocabulary/` | Recipe text, ingredient descriptions and names, and catalog terms for Czech, Dutch, Finnish, French, German, Croatian, Italian, Polish and Swedish. The English text index lets clients recognize unchanged source text on public menus without IDs. |
+| `gear.json`, `techniques.json` | Glassware, utensils, method names, technique instructions and examples. Examples refer to recipe IDs and tools to model identifiers. |
+| `terms.json`, `units.json` | Chinese search terms and flavor mappings, and the server's volume conversions in milliliters. A missing conversion means the unit cannot be treated as a known volume. |
+
+Colors, suggested vessel sizes and flavor descriptions are educational estimates. Keep unknown values unknown. The `strength_unverified` flag distinguishes missing evidence from a verified alcohol-free ingredient.
+
+When updating starter records, match translations by ID and review changed text, notes and garnishes. A garnish may be specified in the instructions. The English index contains only translatable source fields and does not replace a recipe. Update it with the reviewed translations.
+
+Run `node knowledge/check.mjs` with Node.js 22 or later from the repository root to check references, source text, language keys, quantities in translated instructions and equipment examples. This read-only check requires no packages. Editorial review is still necessary.
+
 ## Cleaning an export
 
 Run `./cleanup.sh --dry-run` to validate and preview an imported dataset, then
