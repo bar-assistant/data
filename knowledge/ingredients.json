@@ -1,0 +1,6346 @@
+{
+  "absinthe": {
+    "name": "苦艾酒",
+    "aliases": [
+      "艾碧斯",
+      "艾酒",
+      "Absinthe verte"
+    ],
+    "naming": "common",
+    "description": "以苦艾、茴芹和小茴香等植物浸渍蒸馏的高度烈酒，常见绿色和无色两类。19 世纪末至 20 世纪初在欧洲艺术圈风行，曾因致幻传言在多国遭禁。后来对老酒的研究并不支持把传说中的效果归因于苦艾中的侧柏酮。传统饮法是在镂空勺上放一块方糖，缓缓淋冷水入杯。原本透明的酒液会泛出乳白雾感，称为 louche，茴香味也随之舒展。",
+    "category": "烈酒",
+    "flavor": [
+      "苦味",
+      "草本香"
+    ],
+    "uses": "少量涮杯即可留下明显草本香。搭配黑麦威士忌或干邑时，注意别盖过基酒。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "activated-charcoal": {
+    "name": "食品级活性炭",
+    "aliases": [
+      "活性炭"
+    ],
+    "naming": "common",
+    "description": "黑色多孔粉末。原资料提到，2016 年前后曾流行用食品级活性炭把冰淇淋、面包等染成黑色，据称还会带来淡淡的烟熏味。活性炭有吸附性，可能影响多种口服药物的吸收。",
+    "category": "着色辅料",
+    "flavor": [
+      "烟熏"
+    ],
+    "uses": "在模拟中观察颜色变化即可，实际制作建议省略，尤其是正在服药时。",
+    "storage": "密闭防潮并妥善标识，避免粉末飞扬。切勿用烧烤炭替代。",
+    "vessel": "solid",
+    "estimated_color": "#242729",
+    "strength_unverified": false
+  },
+  "agave-syrup": {
+    "name": "龙舌兰糖浆",
+    "aliases": [
+      "龙舌兰花蜜",
+      "Agave nectar"
+    ],
+    "naming": "common",
+    "description": "以龙舌兰汁加工而成的甜味剂，也叫龙舌兰花蜜，常以墨西哥的蓝色龙舌兰为原料。味道柔和，甜味较集中，少量就能改变酒液的酸甜平衡。不同产品浓度不一。",
+    "category": "甜味剂 › 糖浆 › 基础糖浆",
+    "flavor": [
+      "甜味"
+    ],
+    "uses": "适合搭配青柠和龙舌兰酒。与基础糖浆或蜂蜜互换时先比较甜度与流动性，别直接套用原来的体积。",
+    "storage": "自制品装入洁净容器，标注日期并冷藏。商品糖浆按标签存放。",
+    "vessel": "syrup",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "allspice": {
+    "name": "多香果",
+    "aliases": [
+      "众香子",
+      "牙买加胡椒",
+      "Pimento"
+    ],
+    "naming": "common",
+    "description": "多香果树原产加勒比海及中美洲。果实尚青时采下，干燥后香气浓缩，兼有肉桂、肉豆蔻、丁香和胡椒的特点。英文名 allspice 说的正是这种复合香气。",
+    "category": "香料与调味品",
+    "flavor": [
+      "香料",
+      "木香"
+    ],
+    "uses": "可用来给潘趣或糖浆添香。整粒与磨粉的出味速度不同。",
+    "storage": "密封、防潮、避光，远离热源和有强烈气味的原料。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "allspice-dram": {
+    "name": "多香果利口酒",
+    "aliases": [
+      "多香果甜酒",
+      "Pimento dram"
+    ],
+    "naming": "common",
+    "description": "多香果干经压碎、酒精浸泡和加糖制成的利口酒，有肉桂、丁香和肉豆蔻般的温暖香气。",
+    "category": "利口酒",
+    "flavor": [
+      "香料",
+      "甜味",
+      "酒感"
+    ],
+    "uses": "在提基鸡尾酒中用小剂量衬托朗姆酒和热带果汁。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "almonds": {
+    "name": "巴旦木",
+    "aliases": [
+      "扁桃仁",
+      "甜杏仁"
+    ],
+    "naming": "common",
+    "description": "扁桃的可食种仁，味道温和，略带甜味。烘烤后坚果香更浓。",
+    "category": "果蔬",
+    "flavor": [
+      "坚果",
+      "甜味"
+    ],
+    "uses": "常用来制作杏仁糖浆，为迈泰增添坚果香和甜味。留意坚果过敏。",
+    "storage": "密封避热，防潮并避免油脂氧化，按包装要求冷藏。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "amaretto": {
+    "name": "杏仁利口酒",
+    "aliases": [
+      "阿玛雷托",
+      "意大利杏仁甜酒"
+    ],
+    "naming": "common",
+    "description": "意大利甜味利口酒，特色是浓郁的苦杏仁香。酒名源自意大利语 amaro，意为“苦”，如今常见的产品却以甜味为主。制作时，可用酒精浸渍杏核仁、扁桃仁或两者的混合物，提取香气后加糖，有时再用香草或其他香料调味。",
+    "category": "利口酒",
+    "flavor": [
+      "坚果",
+      "甜味"
+    ],
+    "uses": "调杏仁酸酒时，鲜柠檬汁能平衡利口酒的甜味。也可用它给咖啡或提拉米苏增添坚果香。对坚果过敏者需先核对产品标签。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": "#a95c1d",
+    "strength_unverified": false
+  },
+  "amargo-vallet": {
+    "name": "瓦莱特苦味利口酒",
+    "aliases": [
+      "Amargo Vallet"
+    ],
+    "naming": "editorial",
+    "description": "安哥斯图拉树皮、樱桃、丁香和其他根茎香料构成这款苦酒的骨架，可辨出黑巧克力、柑橘皮和泥土气息。原库产地栏写西班牙，进口商资料标明产自墨西哥特斯科科。",
+    "category": "开胃酒 › 阿玛罗苦酒",
+    "flavor": [
+      "苦味",
+      "可可",
+      "香料",
+      "草本香",
+      "柑橘"
+    ],
+    "uses": "少量混入陈年烈酒，比较可可苦味与橙皮香的呼应。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "amaro": {
+    "name": "阿玛罗苦酒",
+    "aliases": [
+      "意式草本苦酒",
+      "Amari"
+    ],
+    "naming": "common",
+    "description": "意大利语 amaro 意为“苦”，复数为 amari。这类苦甜的草本利口酒常在餐后饮用。制作时，将草本植物、根、花、树皮和柑橘皮等浸入烈酒或葡萄酒中，浸渍后通常会加糖，再陈放一段时间。不同产区和品牌的风格差异很大，有的以龙胆、金鸡纳、大黄或苦艾的苦味为主，有的则更突出橙皮、薄荷、甘草、焦糖和烘焙香料的香气。",
+    "category": "开胃酒",
+    "flavor": [
+      "苦味",
+      "焦糖",
+      "柑橘",
+      "草本香"
+    ],
+    "uses": "少量加入就能给偏甜的配方添一丝草本苦味。换用其他品牌时，先比较苦味、甜度和主导香气，再决定加多少。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": "#874223",
+    "strength_unverified": false
+  },
+  "amaro-averna": {
+    "name": "阿维纳苦酒",
+    "aliases": [
+      "Averna"
+    ],
+    "naming": "editorial",
+    "description": "常见的琥珀色阿玛罗，草本清苦中透着焦糖甜香，酒体圆润。",
+    "category": "开胃酒 › 阿玛罗苦酒",
+    "flavor": [
+      "苦味",
+      "焦糖",
+      "草本香",
+      "甜味",
+      "酒感"
+    ],
+    "uses": "「黑曼哈顿」用它配黑麦威士忌。手边缺少蒙特内格罗、拉玛佐蒂或乔恰罗苦酒时，也可试用阿维纳，比较甜度和口中苦味持续的时间。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "amaro-ciociaro": {
+    "name": "乔恰罗苦酒",
+    "aliases": [
+      "CioCiaro"
+    ],
+    "naming": "editorial",
+    "description": "意式草本苦酒，色泽深棕。原库将它归于 1860 年都灵的 Ciarlo 家族，生产商 Paolucci 则把自家配方追溯到 1873 年。原库描述的风味包括苦橙皮、龙胆根、大黄与肉桂般的辛香，甜味缓和了植物的苦调。",
+    "category": "开胃酒 › 阿玛罗苦酒",
+    "flavor": [
+      "苦味",
+      "草本香",
+      "甜味",
+      "酒感"
+    ],
+    "uses": "和橙皮或木桶陈酿的烈酒搭配，可延长尾韵。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "amaro-delletna": {
+    "name": "埃特纳苦酒",
+    "aliases": [
+      "Amaro dell’Etna"
+    ],
+    "naming": "editorial",
+    "description": "配方始于 1901 年。原料含 26 种以上的草本与芳香植物，许多生长在西西里埃特纳火山脚下。原资料记载，浸渍后还需熟成两个月。苦橙皮、甘草、香草与肉桂交织，大黄带来酸苦，尾韵有烟熏与矿物感。2017 年底，进口商 M.S. Walker 将它引入美国市场。",
+    "category": "开胃酒 › 阿玛罗苦酒",
+    "flavor": [
+      "苦味",
+      "柑橘",
+      "草本香",
+      "香料"
+    ],
+    "uses": "适合加冰品尝，也可以少量搭配威士忌，观察烟熏尾韵。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "amaro-di-angostura": {
+    "name": "安格斯图拉草本苦酒",
+    "aliases": [
+      "Angostura Amaro"
+    ],
+    "naming": "editorial",
+    "description": "特立尼达出品的苦甜利口酒，融合芳香草本、香料和柑橘皮，收尾有均衡的苦感。",
+    "category": "开胃酒 › 阿玛罗苦酒",
+    "flavor": [
+      "苦味",
+      "柑橘",
+      "草本香",
+      "香料"
+    ],
+    "uses": "常与陈年烈酒搭配。注意区分同厂以“振”为单位的芳香苦精。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "amaro-lazzaroni": {
+    "name": "拉扎罗尼苦酒",
+    "aliases": [
+      "Lazzaroni Amaro"
+    ],
+    "naming": "editorial",
+    "description": "源自 19 世纪末家族配方的意式利口酒，以阿尔卑斯山草本、根和浆果浸制，苦甜均衡，余味悠长。厂家列出 25% 的产品，原库记为 32%，使用前请核对版本。",
+    "category": "开胃酒 › 阿玛罗苦酒",
+    "flavor": [
+      "苦味",
+      "草本香",
+      "甜味"
+    ],
+    "uses": "适合餐后加冰，或与柑橘皮同用，突出草本余韵。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": true
+  },
+  "amaro-lucano": {
+    "name": "卢卡诺苦酒",
+    "aliases": [
+      "Lucano"
+    ],
+    "naming": "editorial",
+    "description": "这款意式利口酒混合三十多种草本，入口苦甜并存，带柑橘皮与温暖香料的气息。",
+    "category": "开胃酒 › 阿玛罗苦酒",
+    "flavor": [
+      "苦味",
+      "柑橘",
+      "草本香",
+      "香料",
+      "酒感"
+    ],
+    "uses": "既可净饮，也可与深色烈酒同用以增加草本苦味。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "amaro-meletti": {
+    "name": "梅莱蒂苦酒",
+    "aliases": [
+      "Meletti"
+    ],
+    "naming": "editorial",
+    "description": "意大利马尔凯产的草本利口酒，龙胆根、当归与柑橘皮等植物经浸渍、蒸馏和熟成，形成层次丰富的甜苦口感。",
+    "category": "开胃酒 › 阿玛罗苦酒",
+    "flavor": [
+      "苦味",
+      "草本香",
+      "甜味"
+    ],
+    "uses": "可少量搭配葡萄酒或陈年烈酒，比较草本香停留的时间。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "amaro-montenegro": {
+    "name": "蒙特内格罗苦酒",
+    "aliases": [
+      "Montenegro"
+    ],
+    "naming": "editorial",
+    "description": "兼有焦糖、巧克力与类似查特酒的草本香，甜苦交织。",
+    "category": "开胃酒 › 阿玛罗苦酒",
+    "flavor": [
+      "苦味",
+      "焦糖",
+      "可可",
+      "草本香",
+      "甜味"
+    ],
+    "uses": "可加冰单独品尝，也可加苏打水调成长饮，比较稀释前后焦糖香和草本香的变化。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "amaro-nonino": {
+    "name": "诺尼诺苦酒",
+    "aliases": [
+      "Nonino"
+    ],
+    "naming": "editorial",
+    "description": "意大利弗留利的诺尼诺家族制作的阿玛罗，香草、香料和柑橘气息均衡，口感顺滑。",
+    "category": "开胃酒 › 阿玛罗苦酒",
+    "flavor": [
+      "苦味",
+      "柑橘",
+      "草本香"
+    ],
+    "uses": "搭配波本威士忌和柠檬汁，让草本苦味平衡酸甜。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "amaro-ramazzotti": {
+    "name": "拉玛佐蒂苦酒",
+    "aliases": [
+      "Ramazzotti"
+    ],
+    "naming": "editorial",
+    "description": "意式草本利口酒，甜苦之间带有泥土和草叶气息，收尾持久。",
+    "category": "开胃酒 › 阿玛罗苦酒",
+    "flavor": [
+      "苦味",
+      "草本香",
+      "甜味"
+    ],
+    "uses": "尝试搭配橙皮和苏打水，逐步调整苦甜强度。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "amaro-sibilla": {
+    "name": "西比拉苦酒",
+    "aliases": [
+      "Sibilla"
+    ],
+    "naming": "editorial",
+    "description": "1868 年，意大利马尔凯的草药师吉罗拉莫·瓦尔内利创制了这款苦酒。以柴火煎煮西比利尼山区的草本、根和树皮，加入当地蜂蜜与酒精，静置澄清并熟成数月。原文提到 19 世纪流传的药用说法，只能作为历史背景。1902 年，这款酒在罗马获奖。",
+    "category": "开胃酒 › 阿玛罗苦酒",
+    "flavor": [
+      "苦味",
+      "草本香",
+      "甜味"
+    ],
+    "uses": "龙胆和金鸡纳赋予它突出的苦感，初试时适合少量加入带蜂蜜或柑橘风味的配方。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "amer-picon": {
+    "name": "皮孔苦酒",
+    "aliases": [
+      "皮康苦酒",
+      "Picon"
+    ],
+    "naming": "common",
+    "description": "法国柑橘风味苦酒。法语 amer 意为“苦”，此类酒常用水果、草本和香料调味，风格与意式阿玛罗有相通之处。",
+    "category": "开胃酒 › 阿玛罗苦酒",
+    "flavor": [
+      "苦味",
+      "柑橘",
+      "果香",
+      "草本香"
+    ],
+    "uses": "搭配啤酒或威士忌，突出橙皮香和收尾的苦味。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "amontillado": {
+    "name": "阿蒙蒂亚多雪莉酒",
+    "aliases": [
+      "阿蒙提亚多",
+      "Amontillado Sherry"
+    ],
+    "naming": "common",
+    "description": "西班牙加强葡萄酒。先像菲诺雪莉一样，在一层酵母膜下熟成，再让酒液接触氧气继续陈年。酒色逐渐加深，出现烤杏仁、果干、焦糖和香料的气息。酒体介于菲诺和欧罗索雪莉之间。",
+    "category": "加强葡萄酒 › 雪莉酒",
+    "flavor": [
+      "焦糖",
+      "清爽",
+      "干爽",
+      "坚果"
+    ],
+    "uses": "可与味美思、威士忌或朗姆酒搭配。本库的「竹子」用菲诺雪莉，试作变体时可以换成阿蒙蒂亚多，比较坚果香和酒体的变化。",
+    "storage": "开瓶后重新封好并冷藏，尽早用完以保留香气。",
+    "vessel": "wine",
+    "estimated_color": "#cc8e47",
+    "strength_unverified": false
+  },
+  "ancho-reyes": {
+    "name": "安乔雷耶斯辣椒利口酒",
+    "aliases": [
+      "Ancho Reyes Original"
+    ],
+    "naming": "editorial",
+    "description": "墨西哥普埃布拉的辣椒利口酒，源自当地 1927 年的配方。Ancho 是成熟的波布拉诺辣椒晒干后的名字。原资料写红版用日晒 2～3 周的辣椒，绿版另用较早采摘、经炙烤的青椒，带来更明显的鲜青香气。",
+    "category": "利口酒",
+    "flavor": [
+      "香料",
+      "酒感"
+    ],
+    "uses": "试作玛格丽特或帕洛玛变体时，取两杯相同的基底，各加少量红版或绿版，比较辣度与青椒香。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "angostura-aromatic-bitters": {
+    "name": "安格斯图拉芳香苦精",
+    "aliases": [
+      "安高斯杜拉苦精",
+      "安格斯特拉苦精",
+      "Angostura bitters"
+    ],
+    "naming": "common",
+    "description": "产自特立尼达和多巴哥的深褐色浓缩苦精。草本和香料的配方保密，瓶身上的超大标签和控制用量的瓶口很容易辨认。调酒和烹调时都只需少量。这款苦精含酒精，即使只用几振，也会把酒精带入饮品。",
+    "category": "苦精",
+    "flavor": [
+      "苦味",
+      "香料",
+      "草本香",
+      "酒感"
+    ],
+    "uses": "在古典或曼哈顿中，从瓶口向酒液中点入少量苦精，让辛香衬托威士忌的木香和甜味。配方里的“一振”指用苦精瓶点出一次，和“一滴”是两种量法。",
+    "storage": "用后拧紧瓶盖，避光放置，保持滴口清洁。",
+    "vessel": "bitters",
+    "estimated_color": "#6f2813",
+    "strength_unverified": false
+  },
+  "angostura-cocoa-bitters": {
+    "name": "安格斯图拉可可苦精",
+    "aliases": [
+      "安高斯杜拉可可苦精"
+    ],
+    "naming": "common",
+    "description": "将可可的苦味、花香和坚果气息与芳香植物叠加的浓缩苦精。",
+    "category": "苦精",
+    "flavor": [
+      "苦味",
+      "可可",
+      "花香",
+      "草本香",
+      "坚果"
+    ],
+    "uses": "适合朗姆酒、威士忌或咖啡风味的配方。试调时每次加一振，尝一尝可可苦味是否盖过了基酒。",
+    "storage": "用后拧紧瓶盖，避光放置，保持滴口清洁。",
+    "vessel": "bitters",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "aperitif": {
+    "name": "开胃酒",
+    "aliases": [
+      "餐前酒",
+      "Aperitif"
+    ],
+    "naming": "common",
+    "description": "此处指可用烈酒或葡萄酒为基底的苦甜型开胃酒。与用滴口量取的浓缩苦精相比，通常会用到更大的分量。",
+    "category": "开胃酒",
+    "flavor": [
+      "苦味",
+      "草本香",
+      "甜味"
+    ],
+    "uses": "金巴利、皮孔等彼此苦度和香气不同，适合在同一配方中分杯比较。",
+    "storage": "依瓶标保存，含葡萄酒的产品开瓶后宜冷藏。",
+    "vessel": "liqueur",
+    "estimated_color": "#d67236",
+    "strength_unverified": true
+  },
+  "aperitivo-cappelletti": {
+    "name": "卡佩莱蒂开胃酒",
+    "aliases": [
+      "Specialino"
+    ],
+    "naming": "editorial",
+    "description": "意大利卡佩莱蒂家族在特伦托附近制作的深红色苦味开胃酒，当地也叫 Specialino。它保留了葡萄酒基底的质感，甜度较低，收尾干爽。原资料注明绯红色来自胭脂虫红。",
+    "category": "加强葡萄酒",
+    "flavor": [
+      "苦味",
+      "干爽",
+      "清爽"
+    ],
+    "uses": "本库的金色失误尼格罗尼使用了它。也可在斯普利兹的变体中试用，观察收尾的干爽与清新感。",
+    "storage": "开瓶后重新封好并冷藏，尽早用完以保留香气。",
+    "vessel": "wine",
+    "estimated_color": "#b31e35",
+    "strength_unverified": false
+  },
+  "aperol": {
+    "name": "阿佩罗",
+    "aliases": [
+      "艾普罗",
+      "阿佩罗开胃酒"
+    ],
+    "naming": "common",
+    "description": "橙红色意大利开胃酒，由巴比耶里兄弟在 1919 年推出，后归入金巴利集团。橙香领衔，大黄、金鸡纳和龙胆带来苦味，口感比金巴利柔和。英文资料的 china 在此指金鸡纳。",
+    "category": "开胃酒",
+    "flavor": [
+      "苦味",
+      "柑橘",
+      "果香",
+      "草本香",
+      "甜味"
+    ],
+    "uses": "与普罗塞克起泡酒和苏打水同用，调制阿佩罗斯普利兹。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "apple": {
+    "name": "苹果",
+    "aliases": [
+      "鲜苹果"
+    ],
+    "naming": "common",
+    "description": "不同品种的苹果酸甜差异很大，果肉清脆，果皮也带香气。",
+    "category": "果蔬",
+    "flavor": [
+      "清爽",
+      "果香",
+      "甜味"
+    ],
+    "uses": "切薄片装饰苹果白兰地长饮，或切丁与香料一起浸泡潘趣。",
+    "storage": "清洗后再切配，切开的果蔬加盖冷藏，尽早使用。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "apple-bitters": {
+    "name": "苹果苦精",
+    "aliases": [],
+    "naming": "common",
+    "description": "以苹果和苦味植物调制的含酒精浓缩调料，有时还带温暖的烘焙香料气息。",
+    "category": "苦精",
+    "flavor": [
+      "苦味",
+      "果香",
+      "香料",
+      "酒感"
+    ],
+    "uses": "在黑苹果古典中与苹果白兰地相配。用苦精瓶少量点入威士忌或朗姆酒，也能添一丝苹果皮的香气。",
+    "storage": "用后拧紧瓶盖，避光放置，保持滴口清洁。",
+    "vessel": "bitters",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "apple-brandy": {
+    "name": "苹果白兰地",
+    "aliases": [
+      "苹果蒸馏酒"
+    ],
+    "naming": "common",
+    "description": "将发酵苹果汁或苹果酒蒸馏，部分产品再经橡木桶陈年。颜色可从透明至琥珀色，香气取决于苹果品种和熟成方式。",
+    "category": "烈酒 › 白兰地 › 水果白兰地",
+    "flavor": [
+      "果香",
+      "酒感"
+    ],
+    "uses": "适合与柑橘汁、威士忌或肉桂搭配，区分果香与橡木香。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": "#c98539",
+    "strength_unverified": false
+  },
+  "apple-celery-soda": {
+    "name": "苹果芹菜汽水",
+    "aliases": [
+      "苹果西芹苏打"
+    ],
+    "naming": "common",
+    "description": "这款气泡饮料将苹果汁的酸甜和西芹的清鲜放在一起。原方把澄清青苹果汁、西芹汁、基础糖浆和水调成底料，再加磷酸溶液和苹果酸溶液，冷却充气。两种酸液的浓度均未列出。",
+    "category": "饮料与汽水",
+    "flavor": [
+      "果香",
+      "草本香",
+      "酸味",
+      "甜味",
+      "气泡"
+    ],
+    "uses": "本库用它调制苹果气泡。可选择合适的成品为高球类饮品补足气泡，不要凭体积猜配浓酸。",
+    "storage": "遵照标签保存。开瓶后冷藏并尽快用完，以免跑气。",
+    "vessel": "soda",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "apple-cider": {
+    "name": "苹果酒",
+    "aliases": [
+      "苹果西打",
+      "Hard cider"
+    ],
+    "naming": "common",
+    "description": "本条指发酵后含酒精的苹果酒。北美语境中的 apple cider 也可能指未经滤清的鲜苹果汁，采购时应核对标签。",
+    "category": "饮料与汽水",
+    "flavor": [
+      "清爽",
+      "果香",
+      "甜味"
+    ],
+    "uses": "可冷饮或与肉桂、丁香搭配，选用有气版本时最后再加入。",
+    "storage": "按瓶标保存，开封后冷藏并尽快用完。",
+    "vessel": "wine",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "apple-cider-vinegar": {
+    "name": "苹果醋",
+    "aliases": [
+      "苹果酒醋"
+    ],
+    "naming": "common",
+    "description": "由苹果汁发酵而成，醋酸气息鲜明，尾味略甜。",
+    "category": "醋与调味品",
+    "flavor": [
+      "酸味"
+    ],
+    "uses": "少量加入果味饮料能减轻甜腻感，与柑橘汁的酸香不同。",
+    "storage": "依标签密封避光保存，保持瓶口清洁。",
+    "vessel": "other",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "apple-juice": {
+    "name": "苹果汁",
+    "aliases": [],
+    "naming": "common",
+    "description": "苹果压榨汁，青苹果汁通常更清脆酸爽，也有偏甜而柔和的品种。市售产品常经过巴氏杀菌。",
+    "category": "果蔬汁",
+    "flavor": [
+      "清爽",
+      "果香",
+      "甜味"
+    ],
+    "uses": "可与柠檬汁、姜或威士忌搭配，先尝果汁再决定加糖量。",
+    "storage": "现榨后尽快使用，暂存时用洁净容器加盖冷藏。市售产品遵照包装说明。",
+    "vessel": "juice",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "apricot-brandy": {
+    "name": "杏子白兰地",
+    "aliases": [
+      "杏桃白兰地"
+    ],
+    "naming": "common",
+    "description": "可指蒸馏杏酒，也可指以白兰地浸泡杏子制成的调味酒，产品之间的甜度和果香差异明显。",
+    "category": "烈酒 › 白兰地 › 水果白兰地",
+    "flavor": [
+      "果香",
+      "甜味"
+    ],
+    "uses": "搭配柠檬或朗姆酒前，先确认所用产品是干型蒸馏酒还是加糖甜酒。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": "#de9436",
+    "strength_unverified": false
+  },
+  "apricot-liqueur": {
+    "name": "杏子利口酒",
+    "aliases": [
+      "杏桃甜酒"
+    ],
+    "naming": "common",
+    "description": "以杏子或杏核仁给基酒增香，再加糖调味的果味利口酒。除杏香外，有些产品还略带坚果气息。",
+    "category": "利口酒",
+    "flavor": [
+      "果香",
+      "坚果",
+      "甜味"
+    ],
+    "uses": "搭配金酒或白兰地，在酸味鸡尾酒中同时提供果香和甜度。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "aquafaba": {
+    "name": "鹰嘴豆水",
+    "aliases": [
+      "豆煮液",
+      "鹰嘴豆罐头液"
+    ],
+    "naming": "common",
+    "description": "煮豆类留下的液体，调酒常用鹰嘴豆罐头中的汤汁。味道清淡，可能有轻微豆香和咸味。",
+    "category": "植物性起泡原料",
+    "flavor": [
+      "咸味"
+    ],
+    "uses": "用于酸酒时可代替蛋清，摇和出泡沫。先确认盐分是否适合配方。",
+    "storage": "及时加盖冷藏，标注开封或制作日期，尽快使用。",
+    "vessel": "other",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "aquavit": {
+    "name": "阿夸维特",
+    "aliases": [
+      "北欧香料烈酒",
+      "Akvavit"
+    ],
+    "naming": "common",
+    "description": "以葛缕子等植物为香气标志的北欧烈酒。部分产品会在运输途中随船桶陈，例如 Linie 的海上熟成使酒液呈浅琥珀色，口感也较柔和。",
+    "category": "烈酒",
+    "flavor": [
+      "草本香",
+      "香料",
+      "酒感"
+    ],
+    "uses": "可与柑橘汁或味美思搭配，观察葛缕子辛香如何改变酒体。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "armagnac": {
+    "name": "雅文邑",
+    "aliases": [
+      "阿马尼亚克白兰地"
+    ],
+    "naming": "common",
+    "description": "法国西南部加斯科涅地区的传统葡萄白兰地，生产历史已有数百年。它与夏朗德一带的干邑同属法国白兰地，产区和风格各有特点。",
+    "category": "烈酒 › 白兰地",
+    "flavor": [
+      "酒感",
+      "木香"
+    ],
+    "uses": "作基酒时可搭配橙味利口酒、柠檬或味美思，突出葡萄与木桶气息。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": "#b86b28",
+    "strength_unverified": false
+  },
+  "arrack": {
+    "name": "亚力酒",
+    "aliases": [
+      "亚力克酒"
+    ],
+    "naming": "common",
+    "description": "印度、斯里兰卡及东南亚常见的蒸馏酒。不同地区以椰花汁、甘蔗、谷物或水果为原料，风格差异大。",
+    "category": "烈酒 › 甘蔗蒸馏酒",
+    "flavor": [
+      "酒感"
+    ],
+    "uses": "可用于潘趣，配柑橘、糖与香料。选购时核对产地和原料，避免误用茴香味的 Arak。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "arrack-2": {
+    "name": "亚力酒",
+    "aliases": [
+      "亚力克酒"
+    ],
+    "naming": "common",
+    "description": "印度、斯里兰卡及东南亚常见的蒸馏酒。不同地区以椰花汁、甘蔗、谷物或水果为原料，风格差异大。",
+    "category": "烈酒 › 甘蔗蒸馏酒",
+    "flavor": [
+      "酒感"
+    ],
+    "uses": "可与柑橘、糖和香料混合调制潘趣。原库有两条同名记录，按当前配方关联选用。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "arugula": {
+    "name": "芝麻菜",
+    "aliases": [
+      "火箭菜",
+      "Rocket",
+      "Rucola"
+    ],
+    "naming": "common",
+    "description": "一种带胡椒辛香的绿叶蔬菜，叶片轻揉后会散发清晰的青蔬气息。",
+    "category": "果蔬",
+    "flavor": [
+      "苦味",
+      "香料"
+    ],
+    "uses": "搭配柠檬或金酒时轻轻捣压，最后用细滤网拦去碎叶。",
+    "storage": "拣去受损部分，妥善冷藏，使用前用流动清水洗净。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "aveze": {
+    "name": "阿韦兹龙胆利口酒",
+    "aliases": [
+      "Avèze",
+      "Aveze"
+    ],
+    "naming": "editorial",
+    "description": "法国龙胆开胃酒，源自埃米尔·勒富韦莱 1929 年开发的配方，使用奥弗涅火山区的野生黄龙胆增香。",
+    "category": "利口酒",
+    "flavor": [
+      "苦味",
+      "草本香"
+    ],
+    "uses": "借助柠檬或苏打水衬托根茎苦香，替换其他龙胆酒前先尝苦度。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "bacon-fat-infused-bourbon": {
+    "name": "培根脂洗波本威士忌",
+    "aliases": [
+      "培根波本酒",
+      "Bacon-washed bourbon"
+    ],
+    "naming": "common",
+    "description": "唐·李为纽约 PDT 酒吧的本顿古典设计了这款脂洗波本。原方以 750 毫升波本配 1½ 盎司培根脂，借脂肪浸渍带入烟熏和咸鲜气息，再低温凝脂、去掉固体并细滤。原文提到波本选用 Four Roses，培根优先用 Benton’s。",
+    "category": "烈酒 › 威士忌 › 波本威士忌",
+    "flavor": [
+      "烟熏"
+    ],
+    "uses": "在本顿古典中配枫糖浆和芳香苦精。预制酒按配方分杯量取，强度须另行核对。",
+    "storage": "使用合规预制品，按厂商要求存放。自制浸渍酒须注意脂肪和肉制品卫生。",
+    "vessel": "spirit",
+    "estimated_color": "#cd7a39",
+    "strength_unverified": true
+  },
+  "baileys-irish-cream": {
+    "name": "百利甜酒",
+    "aliases": [
+      "百利爱尔兰奶油利口酒",
+      "Baileys"
+    ],
+    "naming": "common",
+    "description": "百利甜将奶油、可可与爱尔兰威士忌调成绵滑的利口酒。原资料把研制工作归于汤姆·贾戈带领的团队，年份写作 1971 年。品牌资料称配方经过约两年试制，于 1974 年上市。",
+    "category": "利口酒",
+    "flavor": [
+      "可可",
+      "奶油质感",
+      "甜味",
+      "酒感"
+    ],
+    "uses": "可搭配咖啡利口酒、浓缩咖啡或冰块。酸性原料可能让奶油结块。",
+    "storage": "遵照酒瓶标注的温度和保质期存放，避光、远离热源。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "balsamic-vinegar": {
+    "name": "意大利黑醋",
+    "aliases": [
+      "巴萨米克醋",
+      "香脂醋"
+    ],
+    "naming": "common",
+    "description": "以葡萄汁为主要原料的调味醋，传统做法会经过木桶熟成。有的果香浓郁、甜味明显，有的酸味突出，常伴焦糖、干果和木香。少量入酒既能解甜腻，也能带来一丝鲜味。",
+    "category": "醋与调味品",
+    "flavor": [
+      "焦糖",
+      "果香",
+      "浓郁",
+      "酸味",
+      "甜味",
+      "木香"
+    ],
+    "uses": "与草莓、果酱或陈年烈酒相配，逐滴添酸以免盖过果香。",
+    "storage": "按标签密封避光保存，使用洁净滴管。",
+    "vessel": "other",
+    "estimated_color": "#43221d",
+    "strength_unverified": false
+  },
+  "banana": {
+    "name": "香蕉",
+    "aliases": [],
+    "naming": "common",
+    "description": "果肉柔软且富含淀粉。成熟度越高，甜香和绵滑感通常越明显。",
+    "category": "果蔬",
+    "flavor": [
+      "果香",
+      "甜味",
+      "热带水果"
+    ],
+    "uses": "去皮切块，与朗姆酒、椰奶或冰一起搅打。",
+    "storage": "整果按成熟度存放，切开后尽快使用或密封冷藏。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "barbados-rum": {
+    "name": "巴巴多斯朗姆酒",
+    "aliases": [
+      "巴巴多斯兰姆酒"
+    ],
+    "naming": "common",
+    "description": "巴巴多斯岛的传统朗姆酒，常调和壶式与柱式蒸馏酒液，风格均衡，酒体适中。",
+    "category": "烈酒 › 甘蔗蒸馏酒 › 朗姆酒",
+    "flavor": [
+      "浓郁",
+      "酒感"
+    ],
+    "uses": "用作朗姆潘趣的基酒，与青柠、蔗糖和苦精搭配。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": "#c98230",
+    "strength_unverified": false
+  },
+  "basil": {
+    "name": "罗勒",
+    "aliases": [
+      "罗勒叶"
+    ],
+    "naming": "common",
+    "description": "芳香草本，调酒主要使用鲜叶。轻拍或轻捣能释放叶片的清香。",
+    "category": "果蔬",
+    "flavor": [
+      "香料",
+      "花香",
+      "草本香",
+      "清爽"
+    ],
+    "uses": "配金酒、柠檬和糖浆制作罗勒斯玛什，过度碾碎会令口感粗糙。",
+    "storage": "使用鲜嫩完整的叶片，临用前洗净，去除萎蔫变色的部分。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "batter": {
+    "name": "香料黄油糊",
+    "aliases": [
+      "热黄油朗姆酒糊"
+    ],
+    "naming": "editorial",
+    "description": "热饮用的预制糊。原方用 1 磅软化黄油、1 磅红糖、各 1 汤匙的肉桂和肉豆蔻、半茶匙丁香粉搅匀。红糖中最多半磅可换成糖粉。",
+    "category": "调酒糊料",
+    "flavor": [
+      "焦糖",
+      "香料",
+      "甜味"
+    ],
+    "uses": "舀入耐热杯与朗姆酒和热水混匀。也可用可可粉、南姜和洛神花等另做风味变体。",
+    "storage": "及时加盖冷藏，标注开封或制作日期，尽快使用。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "becherovka": {
+    "name": "贝赫洛夫卡草本酒",
+    "aliases": [
+      "捷克草本苦酒",
+      "Becher Bitter"
+    ],
+    "naming": "common",
+    "description": "捷克卡罗维发利出产的草本苦酒，使用二十多种草本与香料，常让人联想到姜和肉桂。",
+    "category": "开胃酒",
+    "flavor": [
+      "苦味",
+      "草本香",
+      "香料",
+      "酒感"
+    ],
+    "uses": "本库的「贝通」用汤力水调成长饮。也可搭配苏打水和柠檬，让草本辛香更鲜明。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "beer": {
+    "name": "啤酒",
+    "aliases": [],
+    "naming": "common",
+    "description": "以麦芽等谷物、水、啤酒花和酵母酿成的含酒精饮料。不同类型的麦芽甜香、酒花苦味和气泡感差异明显。",
+    "category": "啤酒",
+    "flavor": [
+      "苦味",
+      "麦芽",
+      "气泡"
+    ],
+    "uses": "调米凯拉达时，先把青柠汁和咸辣调味料搅匀，最后缓缓倒入啤酒，给泡沫留出空间。",
+    "storage": "遵照标签保存。开瓶后冷藏并尽快用完，以免跑气。",
+    "vessel": "soda",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "beet-juice": {
+    "name": "甜菜根汁",
+    "aliases": [
+      "红菜头汁"
+    ],
+    "naming": "common",
+    "description": "甜菜根压榨的鲜汁，带泥土气息和自然甜味，染色能力强。",
+    "category": "果蔬汁",
+    "flavor": [
+      "甜味"
+    ],
+    "uses": "少量加入柠檬、苹果或姜风味配方，先观察颜色再调味。",
+    "storage": "现榨后尽快使用，暂存时用洁净容器加盖冷藏。市售产品遵照包装说明。",
+    "vessel": "juice",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "benedictine": {
+    "name": "廊酒",
+    "aliases": [
+      "本笃会利口酒",
+      "班尼迪克汀",
+      "Benedictine",
+      "D.O.M."
+    ],
+    "naming": "common",
+    "description": "19 世纪问世的草本利口酒，使用花、浆果、根茎和香料等 27 种植物原料，带蜂蜜、柑橘与辛香。",
+    "category": "利口酒",
+    "flavor": [
+      "柑橘",
+      "花香",
+      "草本香",
+      "香料",
+      "甜味"
+    ],
+    "uses": "与白兰地搭配可调制 B&B，也适合用少量点缀黑麦威士忌。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "beverages-sodas": {
+    "name": "饮料与汽水",
+    "aliases": [
+      "饮品",
+      "软饮料"
+    ],
+    "naming": "common",
+    "description": "原料库中的饮料大类，含汽水、咖啡和其他调配饮品。各项的糖分、含气量与酒精度需分开查看。",
+    "category": "饮料与汽水",
+    "flavor": [],
+    "uses": "调制长饮时，先看配方中哪些原料含气。通常在摇和或搅打结束后，再沿杯壁缓缓加入含气饮料。",
+    "storage": "遵照标签保存。开瓶后冷藏并尽快用完，以免跑气。",
+    "vessel": "soda",
+    "estimated_color": "#f7fbfc",
+    "strength_unverified": true
+  },
+  "bigallet-china-china": {
+    "name": "比加莱苦橙利口酒",
+    "aliases": [
+      "Bigallet China-China"
+    ],
+    "naming": "editorial",
+    "description": "以甜橙和苦橙果皮浸渍、蒸馏制成，带有八角、鸢尾和丁香的温暖辛香。厂家标注法国制造，与原库的西班牙记录有出入。",
+    "category": "开胃酒 › 阿玛罗苦酒",
+    "flavor": [
+      "苦味",
+      "柑橘",
+      "草本香",
+      "甜味",
+      "酒感"
+    ],
+    "uses": "试调古典的变体时，可少量加入这种苦橙利口酒。它也会带来甜味，先尝过再决定是否减少糖浆。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "bitters": {
+    "name": "苦精",
+    "aliases": [
+      "调酒苦精",
+      "Cocktail bitters"
+    ],
+    "naming": "common",
+    "description": "将草本、根茎、果实、树皮和香料等浸制成的浓缩调味液，通常含酒精。龙胆、金鸡纳可贡献苦味，另有橙皮、可可、芹菜等风格。",
+    "category": "苦精",
+    "flavor": [
+      "苦味",
+      "柑橘",
+      "草本香",
+      "香料"
+    ],
+    "uses": "配方中的 dash 是用苦精瓶甩出一振，drop 是一滴，两种用量有别。先少量加入，闻香后再决定是否追加。含酒精苦精即使用量很小，也会把酒精带入饮品。",
+    "storage": "用后拧紧瓶盖，避光放置，保持滴口清洁。",
+    "vessel": "bitters",
+    "estimated_color": "#83351d",
+    "strength_unverified": true
+  },
+  "blackberries": {
+    "name": "黑莓",
+    "aliases": [
+      "黑悬钩子"
+    ],
+    "naming": "common",
+    "description": "深色复合浆果，甜中带酸，果汁颜色浓郁。",
+    "category": "果蔬",
+    "flavor": [
+      "果香",
+      "酸味",
+      "甜味"
+    ],
+    "uses": "可配金酒和柠檬，轻压出汁后滤籽，也可用完整鲜果装饰。",
+    "storage": "拣去受损部分，妥善冷藏，使用前用流动清水洗净。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "blended-scotch-whisky": {
+    "name": "调和苏格兰威士忌",
+    "aliases": [
+      "调配苏格兰威士忌",
+      "Blended Scotch"
+    ],
+    "naming": "common",
+    "description": "以麦芽苏格兰威士忌和谷物苏格兰威士忌调和，讲求平衡、顺口及不同批次之间的风格一致。",
+    "category": "烈酒 › 威士忌 › 苏格兰威士忌",
+    "flavor": [
+      "麦芽",
+      "酒感"
+    ],
+    "uses": "适合与蜂蜜姜糖浆、柠檬搭配，另加少量重泥煤威士忌可强化烟熏香。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": "#ca8239",
+    "strength_unverified": false
+  },
+  "blood-orange-juice": {
+    "name": "血橙汁",
+    "aliases": [],
+    "naming": "common",
+    "description": "颜色深红，兼有橙子的酸甜、覆盆子或蔓越莓般的果香，部分还带花香和微苦。",
+    "category": "果蔬汁 › 柑橘汁 › 橙汁",
+    "flavor": [
+      "柑橘",
+      "果香",
+      "清爽",
+      "酸味",
+      "甜味"
+    ],
+    "uses": "本库用它调制苦血橙。也可在玛格丽特变体中试用，先比较它与普通橙汁的酸甜差异。",
+    "storage": "现榨后尽快使用，暂存时用洁净容器加盖冷藏。市售产品遵照包装说明。",
+    "vessel": "juice",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "blue-curacao": {
+    "name": "蓝橙利口酒",
+    "aliases": [
+      "蓝柑橘酒",
+      "蓝色库拉索",
+      "Blue Curacao"
+    ],
+    "naming": "common",
+    "description": "加蓝色食用色素的库拉索橙酒，带橙皮甜香、微苦和柑橘气息。",
+    "category": "利口酒 › 库拉索橙酒",
+    "flavor": [
+      "苦味",
+      "柑橘",
+      "果香",
+      "甜味"
+    ],
+    "uses": "用于蓝色夏威夷、蓝色玛格丽特等饮品时，同时改变色泽与甜度。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "bokers-bitters": {
+    "name": "博克芳香苦精",
+    "aliases": [
+      "Boker’s Bitters"
+    ],
+    "naming": "editorial",
+    "description": "始于 19 世纪的苦精品牌，后由亚当·埃尔梅吉拉布复兴。酒色深，香料、柑橘皮与草本苦味层次分明。原库记为 44.7%，市售复刻款可见 31.5%，具体按酒标核对。",
+    "category": "苦精",
+    "flavor": [
+      "苦味",
+      "柑橘",
+      "草本香",
+      "香料",
+      "酒感"
+    ],
+    "uses": "用于燃烧年代和游行季。给曼哈顿变体增加香气时，可先比较它和安格斯图拉芳香苦精的香料味。",
+    "storage": "用后拧紧瓶盖，避光放置，保持滴口清洁。",
+    "vessel": "bitters",
+    "estimated_color": null,
+    "strength_unverified": true
+  },
+  "bouquet-bitters": {
+    "name": "香草束苦精",
+    "aliases": [
+      "花束苦精"
+    ],
+    "naming": "editorial",
+    "description": "原方把葛缕子籽、小茴香籽和干龙蒿各 4 盎司与 1 杯伏特加放入可密封的容器，在室温下浸渍 30 小时，再用细滤网滤去香料。伏特加会把酒精带入成品。",
+    "category": "苦精",
+    "flavor": [
+      "草本香",
+      "清爽",
+      "香料"
+    ],
+    "uses": "本库的「公事公办」用到这种预制苦精。试调时每次加一振，留意小茴香和龙蒿在余味中各有多明显。",
+    "storage": "明确标注配料与制作日期，按浸渍原料特性保存。",
+    "vessel": "bitters",
+    "estimated_color": "#aa5036",
+    "strength_unverified": true
+  },
+  "bourbon-whiskey": {
+    "name": "波本威士忌",
+    "aliases": [
+      "波旁威士忌",
+      "Bourbon"
+    ],
+    "naming": "common",
+    "description": "美国威士忌的一种，谷物配比中玉米至少占 51%，其余可用黑麦、小麦或大麦等。蒸馏酒精度上限为 80%，入桶时不超过 62.5%，用内壁烘焦的全新橡木桶熟成，装瓶时至少为 40%。标明 Straight Bourbon 的波本熟成期至少两年。肯塔基州出产的波本尤其知名，其他州也可生产。通常甜香突出，酒体厚实。",
+    "category": "烈酒 › 威士忌",
+    "flavor": [
+      "焦糖",
+      "浓郁",
+      "甜味",
+      "酒感",
+      "木香"
+    ],
+    "uses": "搭配苦精、糖和橙皮制作古典，或用柠檬调制威士忌酸。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": "#bb691f",
+    "strength_unverified": false
+  },
+  "brandy": {
+    "name": "白兰地",
+    "aliases": [],
+    "naming": "common",
+    "description": "广义上是以发酵果汁蒸馏的烈酒，最常见的是葡萄白兰地，也可用苹果或梨等水果。水果品种、蒸馏方法和木桶熟成都会改变风味。酒标上的陈年等级要结合具体产区看。以干邑为例，按调配中最年轻的基酒计算，VS、VSOP、Napoléon、XO 的最低熟成年限分别为 2、4、6、10 年，其他产区的分级可能不同。",
+    "category": "烈酒",
+    "flavor": [
+      "果香",
+      "酒感",
+      "木香"
+    ],
+    "uses": "可与橙味利口酒、柠檬汁搭配。换用苹果或梨白兰地时比较果香变化。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": "#b36324",
+    "strength_unverified": false
+  },
+  "brandy-de-jerez": {
+    "name": "赫雷斯白兰地",
+    "aliases": [
+      "西班牙雪莉桶白兰地"
+    ],
+    "naming": "common",
+    "description": "西班牙赫雷斯一带的葡萄白兰地，采用索莱拉体系在用过的雪莉酒桶中熟成，带果干、香草、焦糖与橡木香。",
+    "category": "烈酒 › 白兰地",
+    "flavor": [
+      "焦糖",
+      "果香",
+      "浓郁",
+      "酒感",
+      "木香"
+    ],
+    "uses": "用在需要陈年白兰地厚度的配方中，可与雪莉酒或橙皮相衬。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "brown-rum": {
+    "name": "金朗姆酒",
+    "aliases": [
+      "棕色朗姆酒",
+      "琥珀朗姆酒",
+      "Gold rum"
+    ],
+    "naming": "common",
+    "description": "色泽介于浅色和深色之间的朗姆酒。常经桶陈，也可能使用焦糖调色，单凭颜色无法判断酒龄。",
+    "category": "烈酒 › 甘蔗蒸馏酒 › 朗姆酒",
+    "flavor": [
+      "焦糖",
+      "酒感"
+    ],
+    "uses": "适合做热带水果长饮，或与白朗姆酒拼配，比较木香和酒体的变化。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "cachaca": {
+    "name": "卡莎萨",
+    "aliases": [
+      "卡恰萨",
+      "巴西甘蔗酒",
+      "Cachaca"
+    ],
+    "naming": "common",
+    "description": "巴西特产的甘蔗汁蒸馏酒，以发酵的甘蔗鲜汁为原料。银色款通常年轻清透，金色款（Ouro）可带木桶赋予的色泽，陈年款还可借不同木材获得各自的香气。既可以单饮，也是巴西经典鸡尾酒凯匹林纳的基酒。",
+    "category": "烈酒 › 甘蔗蒸馏酒",
+    "flavor": [
+      "酒感",
+      "草本香"
+    ],
+    "uses": "青柠、糖和卡莎萨构成凯匹林纳的基本组合，换用朗姆酒时风格会改变。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "campari": {
+    "name": "金巴利",
+    "aliases": [
+      "康帕利",
+      "金巴利苦味利口酒"
+    ],
+    "naming": "common",
+    "description": "1860 年问世的意大利苦味开胃酒，色泽鲜红。草本、香料与果皮浸出的苦香很有辨识度，具体配方一直保密。它是意大利餐前饮酒文化的代表之一，少量就能给饮品增添明显苦味和颜色。",
+    "category": "开胃酒",
+    "flavor": [
+      "苦味",
+      "草本香"
+    ],
+    "uses": "在尼格罗尼中与金酒、甜味美思配合，也可加苏打水突出苦橙香。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "candied-ginger": {
+    "name": "糖渍姜",
+    "aliases": [
+      "糖姜",
+      "结晶姜",
+      "Crystallized ginger"
+    ],
+    "naming": "common",
+    "description": "鲜姜用糖浆煮制后裹糖，质地耐嚼，保留姜的暖辣和糖的甜味。",
+    "category": "香料与调味品",
+    "flavor": [
+      "香料",
+      "甜味"
+    ],
+    "uses": "用装饰签把姜片串起，架在威士忌或姜味饮品的杯口，让姜的辛香与杯中风味呼应。",
+    "storage": "按包装要求密封保存，取用时避免带入水分。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "cardamom-bitters": {
+    "name": "小豆蔻苦精",
+    "aliases": [
+      "豆蔻苦精"
+    ],
+    "naming": "common",
+    "description": "将压裂的小豆蔻荚与其他植物浸入烈酒，香气暖而辛辣，伴有清亮的柑橘气息与淡淡甜韵。",
+    "category": "苦精",
+    "flavor": [
+      "苦味",
+      "柑橘",
+      "香料",
+      "甜味",
+      "酒感"
+    ],
+    "uses": "可少量加入咖啡、柑橘或朗姆酒配方。每次只加一振，以免小豆蔻的辛香盖过主味。",
+    "storage": "用后拧紧瓶盖，避光放置，保持滴口清洁。",
+    "vessel": "bitters",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "carrot-juice": {
+    "name": "胡萝卜汁",
+    "aliases": [
+      "红萝卜汁"
+    ],
+    "naming": "common",
+    "description": "胡萝卜榨出的橙色果蔬汁，带微甜和泥土气息。",
+    "category": "果蔬汁",
+    "flavor": [
+      "甜味"
+    ],
+    "uses": "可与菠萝汁、柠檬汁和姜味汽水搭配，平衡蔬菜味。",
+    "storage": "现榨后尽快使用，暂存时用洁净容器加盖冷藏。市售产品遵照包装说明。",
+    "vessel": "juice",
+    "estimated_color": "#f17c29",
+    "strength_unverified": false
+  },
+  "cask-proof-whiskey": {
+    "name": "桶强威士忌",
+    "aliases": [
+      "原桶强度威士忌",
+      "Cask strength",
+      "Barrel proof",
+      "Barrel-strength bourbon",
+      "Barrel-proof bourbon"
+    ],
+    "naming": "common",
+    "description": "本条特指按接近出桶时的原始强度装瓶的波本，瓶标也常写 Barrel Strength 或 Barrel Proof。木桶、焦糖与香料感集中，酒精度通常高于常规版。原资料举例约为 55% 至 65%，也可能更高。不同批次强度有别，少量加水就能改变入口的刺激感与香气。",
+    "category": "烈酒 › 威士忌 › 波本威士忌",
+    "flavor": [
+      "浓郁",
+      "酒感",
+      "木香"
+    ],
+    "uses": "替换常规波本时核对瓶标酒精度，重新考虑用量和稀释。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": "#9e531c",
+    "strength_unverified": false
+  },
+  "celery": {
+    "name": "西芹",
+    "aliases": [
+      "芹菜"
+    ],
+    "naming": "common",
+    "description": "水分充足、质地爽脆的茎类蔬菜，有清晰的青蔬香和咸鲜感。",
+    "category": "果蔬",
+    "flavor": [
+      "清爽"
+    ],
+    "uses": "用洁净的短茎装饰血腥玛丽，或榨汁与青苹果搭配。",
+    "storage": "拣去受损部分，妥善冷藏，使用前用流动清水洗净。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "celery-bitters": {
+    "name": "芹菜苦精",
+    "aliases": [
+      "西芹苦精"
+    ],
+    "naming": "common",
+    "description": "以芹菜风味为主的浓缩苦精，可为饮料引入清新的咸鲜气息。",
+    "category": "苦精",
+    "flavor": [
+      "苦味",
+      "草本香"
+    ],
+    "uses": "本库的「第四团」和「海上平衡感」都用到它。试调血腥玛丽变体时，先加少量芹菜苦精，尝过咸味后再调整其他调味料。",
+    "storage": "用后拧紧瓶盖，避光放置，保持滴口清洁。",
+    "vessel": "bitters",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "chambord": {
+    "name": "香博黑覆盆子利口酒",
+    "aliases": [
+      "香波甜酒",
+      "Chambord Liqueur"
+    ],
+    "naming": "common",
+    "description": "来自法国卢瓦尔河谷的深紫色利口酒，黑覆盆子和黑莓香间可辨出香草、柑橘皮、蜂蜜与干邑。",
+    "category": "利口酒",
+    "flavor": [
+      "柑橘",
+      "果香",
+      "浓郁",
+      "甜味"
+    ],
+    "uses": "与香槟或其他起泡酒搭配，少量即可带入莓果甜味和色泽。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": "#5d1633",
+    "strength_unverified": false
+  },
+  "chamomile-liqueur": {
+    "name": "洋甘菊利口酒",
+    "aliases": [
+      "甘菊酒"
+    ],
+    "naming": "common",
+    "description": "带洋甘菊花香的调味原料。英文标题称其为利口酒，原文说明只提到甘菊汁，酒精度需向供应商核实。",
+    "category": "利口酒",
+    "flavor": [
+      "花香",
+      "草本香"
+    ],
+    "uses": "配蜂蜜或柠檬时先确认用的是酒还是无酒精甘菊浸液。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": true
+  },
+  "champagne": {
+    "name": "香槟",
+    "aliases": [
+      "香槟酒"
+    ],
+    "naming": "common",
+    "description": "法国香槟产区的起泡葡萄酒。常见款式有多个年份调配的非年份香槟和单一年份酿成的年份香槟。",
+    "category": "葡萄酒 › 起泡酒",
+    "flavor": [
+      "清爽",
+      "干爽",
+      "气泡",
+      "果香"
+    ],
+    "uses": "充分冷藏，调法式 75 等饮品时最后缓慢倒入，让气泡自然上升。",
+    "storage": "开瓶后用起泡酒专用瓶塞封好冷藏，尽快使用。",
+    "vessel": "wine",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "cherry-heering": {
+    "name": "樱桃希令利口酒",
+    "aliases": [
+      "希令樱桃酒"
+    ],
+    "naming": "common",
+    "description": "丹麦深红色樱桃利口酒，酸樱桃、烈酒与糖带来浓郁果香，另有淡淡的杏仁和香料气息。品牌资料列为 24%，与原库的 21% 有出入，使用前请核对瓶标。",
+    "category": "利口酒",
+    "flavor": [
+      "果香",
+      "坚果",
+      "甜味"
+    ],
+    "uses": "新加坡司令用它增添浓郁的樱桃果香和酒色。若改用无色的马拉斯奇诺樱桃利口酒，酒色、甜度和樱桃核的香气都会变化。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": true
+  },
+  "cherry-juice": {
+    "name": "樱桃汁",
+    "aliases": [
+      "车厘子汁"
+    ],
+    "naming": "common",
+    "description": "由樱桃压榨而成，有偏酸和偏甜的产品，颜色、糖分和酸度随品种而异。",
+    "category": "果蔬汁",
+    "flavor": [
+      "果香",
+      "酸味",
+      "甜味"
+    ],
+    "uses": "搭配杏仁糖浆、咖啡或柑橘汁时先检查是否已经加糖。",
+    "storage": "现榨后尽快使用，暂存时用洁净容器加盖冷藏。市售产品遵照包装说明。",
+    "vessel": "juice",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "chilli-pepper": {
+    "name": "辣椒",
+    "aliases": [
+      "鲜辣椒",
+      "Chili pepper"
+    ],
+    "naming": "common",
+    "description": "辣椒素赋予辣椒灼热感，品种、成熟度和取用部位都会影响辣度。",
+    "category": "果蔬",
+    "flavor": [
+      "香料"
+    ],
+    "uses": "先用小片搭配龙舌兰酒或青柠，接触时间越长，辛辣感可能越强。切配后洗净手和刀具。",
+    "storage": "清洗后再切配，切开的果蔬加盖冷藏，尽早使用。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "chinola-passionfruit": {
+    "name": "奇诺拉百香果利口酒",
+    "aliases": [
+      "Chinola"
+    ],
+    "naming": "editorial",
+    "description": "使用多米尼加的鲜百香果、蔗糖和甘蔗中性酒精制作，热带水果香浓郁。",
+    "category": "利口酒",
+    "flavor": [
+      "柑橘",
+      "果香",
+      "酸味",
+      "甜味",
+      "热带水果"
+    ],
+    "uses": "配朗姆酒或起泡酒，和百香果糖浆相比会额外带入酒精。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "cilantro": {
+    "name": "香菜",
+    "aliases": [
+      "芫荽",
+      "香菜叶",
+      "Coriander leaf"
+    ],
+    "naming": "common",
+    "description": "伞形科一年生香草，鲜叶和干种子都是常见调味料。叶片有明亮的草本与柠檬、青柠般的香气，有些人则能尝出明显的肥皂味。",
+    "category": "果蔬",
+    "flavor": [
+      "柑橘",
+      "草本香"
+    ],
+    "uses": "与青柠、辣椒和龙舌兰风味相配，轻拍叶片后少量取用。",
+    "storage": "拣去受损部分，妥善冷藏，使用前用流动清水洗净。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "cinnamon": {
+    "name": "肉桂",
+    "aliases": [
+      "桂皮",
+      "Cinnamon stick"
+    ],
+    "naming": "common",
+    "description": "取自樟科肉桂属植物内皮的香料，常见有锡兰肉桂和中国肉桂，甜暖香气的强度各有不同。",
+    "category": "香料",
+    "flavor": [
+      "香料",
+      "甜味",
+      "木香"
+    ],
+    "uses": "用整段浸制糖浆或装饰热饮，粉末适合少量撒在泡沫表面。",
+    "storage": "密封、防潮、避光，远离热源和有强烈气味的原料。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "cinnamon-syrup": {
+    "name": "肉桂糖浆",
+    "aliases": [],
+    "naming": "common",
+    "description": "以肉桂浸制的基础糖浆。原方用 1 杯糖、1 杯水与 4 根掰成大段的肉桂棒，中火煮沸后转中小火，常搅并煮 8 至 10 分钟。冷却后滤掉肉桂，装入洁净容器。",
+    "category": "甜味剂 › 糖浆 › 基础糖浆",
+    "flavor": [
+      "香料",
+      "甜味",
+      "木香"
+    ],
+    "uses": "常与朗姆酒、葡萄柚或菠萝搭配，一次带入甜味与暖香。",
+    "storage": "自制品装入洁净容器，标注日期并冷藏。商品糖浆按标签存放。",
+    "vessel": "syrup",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "citrus-basil-syrup": {
+    "name": "柑橘罗勒糖浆",
+    "aliases": [],
+    "naming": "editorial",
+    "description": "先把水和白糖各 1 杯放入小锅，小火搅匀。从佛手果伸出的“手指”上切下 1½ 英寸长的一段，去皮后将果肉切丁。果丁、1½～2 片干卡菲尔青柠叶和 1 液体盎司柠檬汁一同入锅，中火煮沸。转小火，放入 2～3 片罗勒叶，加盖煮 10～15 分钟。喜欢罗勒香更浓的，可离火后多浸一会儿。从 1 个青柠上削下外皮，去掉白瓤后放入糖浆。放凉后过滤。",
+    "category": "甜味剂 › 糖浆 › 基础糖浆",
+    "flavor": [
+      "柑橘",
+      "草本香",
+      "清爽",
+      "酸味",
+      "甜味"
+    ],
+    "uses": "在「金瑞奇」和无酒精饮品中，柑橘提供酸香，罗勒添一丝清新的草本香。没有佛手果时，原方建议用 5 液体盎司柠檬汁、3 液体盎司水和 1 个切成圆片的柠檬替代。",
+    "storage": "自制品装入洁净容器，标注日期并冷藏。商品糖浆按标签存放。",
+    "vessel": "syrup",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "citrus-juice": {
+    "name": "柑橘汁",
+    "aliases": [
+      "柑橘类果汁"
+    ],
+    "naming": "common",
+    "description": "橙、柠檬、青柠、葡萄柚等果实压榨的汁液。不同品种的酸度、糖分及苦味差异显著。",
+    "category": "果蔬汁",
+    "flavor": [
+      "柑橘",
+      "果香",
+      "清爽",
+      "酸味"
+    ],
+    "uses": "替换时先少量对比，按酸甜和苦味调整其余原料。",
+    "storage": "现榨后尽快使用，暂存时用洁净容器加盖冷藏。市售产品遵照包装说明。",
+    "vessel": "juice",
+    "estimated_color": "#f5dc83",
+    "strength_unverified": false
+  },
+  "clamato-juice": {
+    "name": "蛤蜊番茄汁",
+    "aliases": [
+      "Clamato"
+    ],
+    "naming": "common",
+    "description": "番茄与蛤蜊风味调和的咸鲜饮品，微甜带酸。品牌资料将它在加利福尼亚的历史追溯至 1969 年，比原库所说的 20 世纪 70 年代更早。原文对蛤蜊与蟹类的描述混淆，实际配料和过敏原以产品标签为准。",
+    "category": "饮料与汽水",
+    "flavor": [
+      "柑橘",
+      "清爽",
+      "酸味",
+      "甜味",
+      "鲜味"
+    ],
+    "uses": "常与啤酒、青柠和辣酱搭配，注意核对过敏原和盐分。",
+    "storage": "按包装要求冷藏，开封后及时用完。",
+    "vessel": "juice",
+    "estimated_color": "#bf4929",
+    "strength_unverified": false
+  },
+  "clove": {
+    "name": "丁香",
+    "aliases": [
+      "丁香花蕾"
+    ],
+    "naming": "common",
+    "description": "香气强烈的香料，带温暖的甜香和微辛口感。",
+    "category": "香料与调味品",
+    "flavor": [
+      "香料",
+      "甜味"
+    ],
+    "uses": "整粒可用于热潘趣或糖浆浸渍，使用前滤掉硬质花蕾。",
+    "storage": "密封、防潮、避光，远离热源和有强烈气味的原料。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "club-soda": {
+    "name": "苏打水",
+    "aliases": [
+      "苏打汽水",
+      "梳打水",
+      "Soda water",
+      "Soda",
+      "Siphon soda",
+      "Siphon soda water",
+      "Siphon water"
+    ],
+    "naming": "common",
+    "description": "调酒常用的含气水，通常添加少量碳酸氢钠或食盐等矿物盐，能调节碳酸带来的微酸口感。未加矿物盐的气泡水常称 seltzer。原文提到英国化学家约瑟夫·普里斯特利在 1767 年注意到啤酒发酵产生的二氧化碳可以溶入水中。1772 年，他公开介绍了人工制作气泡水的方法。雅各布·施韦普后来推动了人工气泡水的商业生产。",
+    "category": "饮料与汽水",
+    "flavor": [
+      "气泡"
+    ],
+    "uses": "用于高球、柯林斯或莫吉托。先冷藏、后补满，避免放进密闭摇酒壶摇和。",
+    "storage": "遵照标签保存。开瓶后冷藏并尽快用完，以免跑气。",
+    "vessel": "soda",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "cocchi-aperitivo-americano": {
+    "name": "科奇美式开胃酒",
+    "aliases": [
+      "Cocchi Americano"
+    ],
+    "naming": "editorial",
+    "description": "朱利奥·科奇于 1891 年创制的芳香葡萄酒。厂商以两层含义解释 Americano 这个名字，一是草本与香料使酒液带苦味，二是美国人饮用味美思时常加冰与苏打水。20 世纪 30 年代设计的公鸡酒标寓意唤醒食欲，公鸡也是阿斯蒂的城市象征之一。",
+    "category": "加强葡萄酒 › 干味美思",
+    "flavor": [
+      "苦味",
+      "草本香"
+    ],
+    "uses": "可加冰和苏打水，也常与金酒、柠檬皮搭配，补充葡萄酒与苦香。",
+    "storage": "开瓶后重新封好并冷藏，尽早用完以保留香气。",
+    "vessel": "wine",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "cocktail-cherry": {
+    "name": "鸡尾酒樱桃",
+    "aliases": [
+      "糖渍樱桃",
+      "Maraschino cherry"
+    ],
+    "naming": "common",
+    "description": "调酒用的糖渍樱桃，常浸在糖浆中。原资料以路萨朵的马拉斯卡酸樱桃为例，罐中果实与糖浆各约占一半，果色深红，口感有脆度。其他品牌的甜度、果肉质地与色泽可能不同。",
+    "category": "果蔬",
+    "flavor": [
+      "果香",
+      "甜味"
+    ],
+    "uses": "用来装饰曼哈顿时，先沥去多余糖浆，再用装饰签串起樱桃。若想给酒液添一丝果香和甜味，可另取少量糖浆调味。",
+    "storage": "用洁净签夹取，依罐身标注的温度保存，避免带入水和酒液。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "coconut-milk": {
+    "name": "椰奶",
+    "aliases": [
+      "椰浆"
+    ],
+    "naming": "common",
+    "description": "成熟椰肉磨碎压榨而成的不透明液体，常加水调节浓度，带轻柔坚果香与奶油般的质地。",
+    "category": "饮料与汽水",
+    "flavor": [
+      "奶油质感",
+      "浓郁",
+      "坚果",
+      "热带水果"
+    ],
+    "uses": "无糖款可为热带鸡尾酒增加厚度。若原方要求甜椰浆，应另行比较甜度。",
+    "storage": "开封后密封冷藏，依包装说明尽快用完。",
+    "vessel": "juice",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "coconut-rum": {
+    "name": "椰子朗姆酒",
+    "aliases": [
+      "椰香朗姆酒"
+    ],
+    "naming": "common",
+    "description": "以朗姆酒调入椰子风味的酒，甜度和酒精度随品牌而异，常带柔和的热带甜香。",
+    "category": "烈酒 › 甘蔗蒸馏酒 › 朗姆酒",
+    "flavor": [
+      "果香",
+      "甜味",
+      "热带水果"
+    ],
+    "uses": "配菠萝、青柠或薄荷制作椰香长饮，先核实瓶标再计算酒精度。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": true
+  },
+  "coconut-syrup": {
+    "name": "椰子糖浆",
+    "aliases": [
+      "椰香糖浆"
+    ],
+    "naming": "common",
+    "description": "带椰子香气的糖浆，主要提供甜度与香气，不一定有椰奶那样浓稠的质地。",
+    "category": "甜味剂 › 糖浆",
+    "flavor": [
+      "甜味",
+      "热带水果"
+    ],
+    "uses": "搭配朗姆酒、菠萝汁或咖啡。若配方已有甜椰浆要注意总糖量。",
+    "storage": "自制品装入洁净容器，标注日期并冷藏。商品糖浆按标签存放。",
+    "vessel": "syrup",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "coconut-water": {
+    "name": "椰子水",
+    "aliases": [
+      "鲜椰水"
+    ],
+    "naming": "common",
+    "description": "嫩椰子内部的清澈液体，味道轻甜，与压榨椰肉得到的白色椰奶质地不同。",
+    "category": "饮料与汽水",
+    "flavor": [
+      "果香",
+      "清爽",
+      "甜味",
+      "热带水果"
+    ],
+    "uses": "用作长饮的液体基底，与青柠、菠萝或浅色朗姆酒搭配。",
+    "storage": "鲜取后尽快饮用，暂存需冷藏。包装产品依标签保存。",
+    "vessel": "juice",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "coffee": {
+    "name": "咖啡",
+    "aliases": [
+      "黑咖啡"
+    ],
+    "naming": "common",
+    "description": "烘焙咖啡豆研磨后萃取的饮品。冲煮方式和烘焙程度会影响酸、苦、香气和浓度。",
+    "category": "饮料与汽水",
+    "flavor": [
+      "苦味",
+      "咖啡",
+      "浓郁"
+    ],
+    "uses": "可与威士忌、奶油或咖啡利口酒搭配。热咖啡适合热饮，需摇和时先冷却。",
+    "storage": "现冲现用，需留存时及时冷却并加盖冷藏。",
+    "vessel": "other",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "coffee-liqueur": {
+    "name": "咖啡利口酒",
+    "aliases": [
+      "咖啡甜酒",
+      "咖啡力娇酒"
+    ],
+    "naming": "common",
+    "description": "用伏特加、朗姆酒等基酒结合咖啡萃取物和甜味剂制成。色深，烘焙香浓，常有回甘与轻苦。常见品牌有甘露和蒂亚玛丽亚。",
+    "category": "利口酒",
+    "flavor": [
+      "苦味",
+      "咖啡",
+      "浓郁",
+      "甜味"
+    ],
+    "uses": "白俄罗斯与浓缩咖啡马天尼的常用原料。搭配新鲜咖啡时要分别考虑苦味和甜度。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "cognac": {
+    "name": "干邑",
+    "aliases": [
+      "干邑白兰地",
+      "科涅克"
+    ],
+    "naming": "common",
+    "description": "法国干邑产区的葡萄白兰地。主要以白玉霓等白葡萄酿成基酒，另有 Folle Blanche 和 Colombard 等品种。基酒经传统铜制壶式蒸馏器蒸馏，再入橡木桶熟成。海洋与内陆气候共同影响熟成，酒液在花果香外还会发展出香草、焦糖、木质与辛香料气息。",
+    "category": "烈酒 › 白兰地",
+    "flavor": [
+      "花香",
+      "果香",
+      "木香"
+    ],
+    "uses": "可与橙味利口酒和柠檬汁调制边车，或与奶油和可可利口酒调制亚历山大。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": "#a34b1e",
+    "strength_unverified": false
+  },
+  "cointreau": {
+    "name": "君度",
+    "aliases": [
+      "君度橙酒",
+      "君度力娇酒",
+      "Curaçao Blanco Triple Sec",
+      "Curacao Blanco Triple Sec"
+    ],
+    "naming": "common",
+    "description": "透明的橙味利口酒，属于 Triple Sec，橙皮香突出，口感常比普通库拉索橙酒干爽。",
+    "category": "利口酒 › 库拉索橙酒",
+    "flavor": [
+      "柑橘",
+      "干爽",
+      "果香",
+      "甜味"
+    ],
+    "uses": "本库的大都会使用君度。调玛格丽特和边车时可用它作为配方中的 Triple Sec，衔接基酒与柑橘的酸味。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "cola": {
+    "name": "可乐",
+    "aliases": [
+      "可乐汽水"
+    ],
+    "naming": "common",
+    "description": "带香草、肉桂和柑橘精油等香气的碳酸软饮料，甜味明显。",
+    "category": "饮料与汽水",
+    "flavor": [
+      "柑橘",
+      "气泡",
+      "清爽",
+      "甜味"
+    ],
+    "uses": "调自由古巴时，先将可乐冷藏，再和白朗姆酒、青柠汁一起倒入冰杯，轻轻搅匀。",
+    "storage": "遵照标签保存。开瓶后冷藏并尽快用完，以免跑气。",
+    "vessel": "soda",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "cold-brew-coffee": {
+    "name": "冷萃咖啡",
+    "aliases": [
+      "冷泡咖啡",
+      "Cold brew"
+    ],
+    "naming": "common",
+    "description": "粗磨咖啡粉用冷水或常温水长时间浸泡后过滤，原文所列时间为 12 至 24 小时。口感常较柔和，酸感较低。",
+    "category": "饮料与汽水 › 咖啡",
+    "flavor": [
+      "苦味",
+      "咖啡"
+    ],
+    "uses": "冲调前先判断是否为浓缩液，用水或牛奶调整至合适浓度。",
+    "storage": "使用洁净容器冷藏浸泡，滤出后密封冷藏并尽快使用。",
+    "vessel": "other",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "cordials": {
+    "name": "调味甜液",
+    "aliases": [
+      "果味浓缩液",
+      "Cordial"
+    ],
+    "naming": "editorial",
+    "description": "通常以糖、植物或水果制成浓缩液，并用酸调节平衡。不同市场的 cordial 也可能指含酒精的甜酒，需按产品区分。",
+    "category": "甜味剂",
+    "flavor": [
+      "果香",
+      "甜味"
+    ],
+    "uses": "一次引入甜味、香气和酸度。替换果汁或糖浆时先确认糖分和酒精度。",
+    "storage": "自制品装入洁净容器，标注日期并冷藏。商品糖浆按标签存放。",
+    "vessel": "syrup",
+    "estimated_color": null,
+    "strength_unverified": true
+  },
+  "cranberries": {
+    "name": "蔓越莓",
+    "aliases": [
+      "小红莓",
+      "Cranberry"
+    ],
+    "naming": "common",
+    "description": "北美原产的红色浆果，天然糖分低，酸涩明显，尾味清新。",
+    "category": "果蔬",
+    "flavor": [
+      "干爽",
+      "果香",
+      "清爽",
+      "酸味"
+    ],
+    "uses": "可与橙皮、肉桂或苹果搭配制作潘趣，也适合整颗装饰。",
+    "storage": "拣去受损部分，妥善冷藏，使用前用流动清水洗净。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "cranberry-juice": {
+    "name": "蔓越莓汁",
+    "aliases": [
+      "小红莓汁"
+    ],
+    "naming": "common",
+    "description": "由蔓越莓榨出的红色果汁。纯汁通常酸涩，市售复合果汁的甜度可能高得多。",
+    "category": "果蔬汁",
+    "flavor": [
+      "果香",
+      "酸味"
+    ],
+    "uses": "用于大都会等配方，先确认是纯汁还是已加糖的蔓越莓饮料。",
+    "storage": "现榨后尽快使用，暂存时用洁净容器加盖冷藏。市售产品遵照包装说明。",
+    "vessel": "juice",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "cream": {
+    "name": "淡奶油",
+    "aliases": [
+      "鲜奶油",
+      "稀奶油"
+    ],
+    "naming": "common",
+    "description": "从牛奶中分离的高脂乳制品，可增厚口感，轻度打发后能形成柔软的浮层。",
+    "category": "乳制品",
+    "flavor": [
+      "奶油质感",
+      "浓郁"
+    ],
+    "uses": "与威士忌、咖啡或深色可可利口酒搭配。做分层时控制打发程度，保留流动性。",
+    "storage": "按产品标签冷藏，开封后及时密封并尽快用完。",
+    "vessel": "other",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "cream-of-coconut": {
+    "name": "甜椰浆",
+    "aliases": [
+      "甜椰奶油",
+      "椰子奶油"
+    ],
+    "naming": "common",
+    "description": "由成熟椰肉制成的浓稠椰制品，口感顺滑。调酒配方中的 cream of coconut 常指加糖款，购买时核对配料表。",
+    "category": "椰制品",
+    "flavor": [
+      "奶油质感",
+      "浓郁",
+      "热带水果"
+    ],
+    "uses": "用于椰林飘香等热带饮品，既提供椰香又增加厚度。换成无糖椰浆需重新平衡甜度。",
+    "storage": "开封后按标签密封冷藏，取用前搅匀。",
+    "vessel": "syrup",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "creme-de": {
+    "name": "浓甜利口酒",
+    "aliases": [
+      "Crème liqueur",
+      "Creme de"
+    ],
+    "naming": "common",
+    "description": "这一类利口酒加糖量较高，质地接近糖浆。法语 crème 在这里形容浓稠感，名称本身不代表含有奶油。",
+    "category": "浓甜利口酒",
+    "flavor": [
+      "甜味"
+    ],
+    "uses": "用于甜点酒、分层酒或水果风味配方，先核对具体口味和含糖量。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": "#c6a777",
+    "strength_unverified": true
+  },
+  "creme-de-banane": {
+    "name": "香蕉利口酒",
+    "aliases": [
+      "香蕉甜酒",
+      "Creme de banane"
+    ],
+    "naming": "common",
+    "description": "以成熟香蕉为香气来源的甜利口酒，常呈浅琥珀色，带熟透果肉的香甜。",
+    "category": "浓甜利口酒",
+    "flavor": [
+      "果香",
+      "甜味",
+      "热带水果"
+    ],
+    "uses": "配朗姆酒、菠萝或可可，宜从少量开始，避免压过其他香气。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": true
+  },
+  "creme-de-cacao-dark": {
+    "name": "深色可可利口酒",
+    "aliases": [
+      "黑可可酒",
+      "Dark crème de cacao",
+      "Dark creme de cacao",
+      "Creme de Cacao (Dark)"
+    ],
+    "naming": "common",
+    "description": "以可可豆提味，常加入香草与糖。酒色深棕，巧克力风味较浓。",
+    "category": "浓甜利口酒",
+    "flavor": [
+      "可可",
+      "甜味"
+    ],
+    "uses": "适合白兰地、奶油或咖啡饮品，会明显加深成品颜色。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "creme-de-cacao-white": {
+    "name": "白可可利口酒",
+    "aliases": [
+      "白可可酒",
+      "White crème de cacao",
+      "White creme de cacao",
+      "Creme de Cacao (White)"
+    ],
+    "naming": "common",
+    "description": "清澈或浅色的甜型可可利口酒，入口柔和，可可香明显，部分配方另加香草。",
+    "category": "浓甜利口酒",
+    "flavor": [
+      "可可",
+      "甜味"
+    ],
+    "uses": "调制浅色甜饮时可带入巧克力香，又避免酒色变深。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "creme-de-cassis": {
+    "name": "黑加仑利口酒",
+    "aliases": [
+      "黑醋栗甜酒",
+      "Cassis",
+      "Creme de cassis"
+    ],
+    "naming": "common",
+    "description": "黑加仑制成的深紫红色甜酒，浓郁果香中有黑加仑天然的酸味。",
+    "category": "浓甜利口酒",
+    "flavor": [
+      "果香",
+      "酸味",
+      "甜味"
+    ],
+    "uses": "与白葡萄酒调制基尔，或配香槟制作皇家基尔。少量即可明显着色。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "creme-de-menthe": {
+    "name": "薄荷利口酒",
+    "aliases": [
+      "薄荷甜酒",
+      "Creme de menthe"
+    ],
+    "naming": "common",
+    "description": "薄荷浸渍后过滤加糖的甜酒，有无色和绿色版本，风味接近，色泽差别明显。",
+    "category": "浓甜利口酒",
+    "flavor": [
+      "清爽",
+      "草本香",
+      "甜味",
+      "薄荷"
+    ],
+    "uses": "和可可利口酒、奶油搭配时，先根据目标颜色选择透明款或绿色款。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "creme-de-mure": {
+    "name": "黑莓利口酒",
+    "aliases": [
+      "黑莓甜酒",
+      "Creme de mure"
+    ],
+    "naming": "common",
+    "description": "以黑莓为主的深紫色利口酒，甜味中带果实的天然酸感，果香浓厚。原库记为 42.3%，未指定品牌。不同产品差异较大，例如 Giffard 的黑莓利口酒为 16%。",
+    "category": "浓甜利口酒",
+    "flavor": [
+      "果香",
+      "酸味",
+      "甜味"
+    ],
+    "uses": "调制荆棘时淋在碎冰上形成紫色渐层，实际酒精度按瓶标核对。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": true
+  },
+  "creme-de-peche": {
+    "name": "桃子浓甜利口酒",
+    "aliases": [
+      "桃甜酒",
+      "Creme de peche"
+    ],
+    "naming": "common",
+    "description": "用桃子调味再加糖的甜利口酒，有成熟桃子的香甜。这里的 crème 指质地浓甜。",
+    "category": "浓甜利口酒",
+    "flavor": [
+      "果香",
+      "甜味"
+    ],
+    "uses": "适合与起泡酒、柠檬或淡味基酒调配，留意它比普通桃汁更甜。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "creme-de-violette": {
+    "name": "紫罗兰利口酒",
+    "aliases": [
+      "紫罗兰甜酒",
+      "Creme de violette"
+    ],
+    "naming": "common",
+    "description": "由紫罗兰花浸渍或蒸馏制成的花香甜酒，常呈明亮紫色，香气细致。",
+    "category": "浓甜利口酒",
+    "flavor": [
+      "花香",
+      "甜味"
+    ],
+    "uses": "飞行鸡尾酒用它增色添香。宜精确少量加入，以免花香遮住金酒与柠檬。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": "#8666b2",
+    "strength_unverified": false
+  },
+  "crushed-ice": {
+    "name": "碎冰",
+    "aliases": [
+      "刨碎冰"
+    ],
+    "naming": "common",
+    "description": "细小冰粒与液体接触面大，能迅速降温，冰温、表面附水和搅动程度都会影响稀释。",
+    "category": "冰",
+    "flavor": [
+      "清爽"
+    ],
+    "uses": "用于罗勒朱利普与提基饮品等。沥去表面融水后装杯，给液体留出空间。本库的薄荷朱利普原文指定敲裂冰块。",
+    "storage": "在清洁密封的容器内冷冻保存，避免异味或交叉污染。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "cucumber": {
+    "name": "黄瓜",
+    "aliases": [
+      "青瓜"
+    ],
+    "naming": "common",
+    "description": "含水量高的果蔬，果肉清淡，外皮带更明显的青鲜香气。",
+    "category": "果蔬",
+    "flavor": [
+      "清爽"
+    ],
+    "uses": "薄切装饰金汤力，或轻捣出汁后搭配薄荷、青柠。",
+    "storage": "清洗后再切配，切开的果蔬加盖冷藏，尽早使用。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "curry-turmeric-cordial": {
+    "name": "咖喱姜黄甜液",
+    "aliases": [],
+    "naming": "editorial",
+    "description": "以姜黄和咖喱粉调味的无酒精甜液，带土壤气息和温暖香料味。原方将糖 3 夸脱、水 2 夸脱、咖喱粉 4 汤匙、姜黄粉 2 汤匙中火搅至融合。",
+    "category": "甜味剂 › 调味甜液",
+    "flavor": [
+      "香料",
+      "甜味"
+    ],
+    "uses": "少量加入酸酒、高球或无酒精饮品，同时调整甜味和辛香。",
+    "storage": "自制品装入洁净容器，标注日期并冷藏。商品糖浆按标签存放。",
+    "vessel": "syrup",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "cynar": {
+    "name": "朝鲜蓟苦酒",
+    "aliases": [
+      "西娜尔",
+      "洋蓟苦酒"
+    ],
+    "naming": "common",
+    "description": "阿玛罗类的苦味开胃酒，以包括朝鲜蓟在内的 13 种植物制成，名字取自朝鲜蓟的学名。",
+    "category": "开胃酒 › 阿玛罗苦酒",
+    "flavor": [
+      "苦味",
+      "草本香"
+    ],
+    "uses": "可与葡萄柚、苏打水或甜味美思同用，突出蔬菜气息与草本微苦。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "dairy": {
+    "name": "乳制品",
+    "aliases": [
+      "奶制品"
+    ],
+    "naming": "common",
+    "description": "牛奶、奶油、黄油、酸奶等原料所属的大类，脂肪含量和酸度随产品而异。",
+    "category": "乳制品",
+    "flavor": [
+      "奶油质感"
+    ],
+    "uses": "牛奶让蛋奶酒口感更顺滑，打发的奶油则能在咖啡表面形成浮层。选用时留意乳制品和其他过敏原。",
+    "storage": "按产品标签冷藏，开封后及时密封并尽快用完。",
+    "vessel": "other",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "dark-rum": {
+    "name": "深色朗姆酒",
+    "aliases": [
+      "黑朗姆酒",
+      "黑朗姆"
+    ],
+    "naming": "common",
+    "description": "色深、风味常较浓厚的朗姆酒，常见焦糖、糖蜜和香料气息。桶陈可增加复杂度，酒色无法单独证明酒龄。",
+    "category": "烈酒 › 甘蔗蒸馏酒 › 朗姆酒",
+    "flavor": [
+      "焦糖",
+      "浓郁",
+      "甜味",
+      "酒感"
+    ],
+    "uses": "搭配姜汁啤酒、菠萝或青柠，也可轻淋杯面增香。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": "#663118",
+    "strength_unverified": false
+  },
+  "demerara-rum": {
+    "name": "德梅拉拉朗姆酒",
+    "aliases": [
+      "圭亚那朗姆酒",
+      "Demerara"
+    ],
+    "naming": "common",
+    "description": "圭亚那德梅拉拉一带出产的朗姆酒。名字来自产地，不能据此判断使用了德梅拉拉糖。",
+    "category": "烈酒 › 甘蔗蒸馏酒 › 朗姆酒 › 深色朗姆酒",
+    "flavor": [
+      "果香",
+      "草本香",
+      "热带水果"
+    ],
+    "uses": "常与其他产区的朗姆酒拼配，为提基鸡尾酒增加厚度。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": "#8c451f",
+    "strength_unverified": false
+  },
+  "demerara-syrup": {
+    "name": "德梅拉拉糖浆",
+    "aliases": [
+      "德麦拉拉糖浆",
+      "粗蔗糖浆"
+    ],
+    "naming": "common",
+    "description": "用德梅拉拉粗蔗糖制成的糖浆，除了甜味，还常带焦糖和糖蜜气息。",
+    "category": "甜味剂 › 糖浆 › 基础糖浆",
+    "flavor": [
+      "焦糖",
+      "甜味"
+    ],
+    "uses": "配深色朗姆酒或威士忌时可呼应桶香，先确认糖水比例。",
+    "storage": "自制品装入洁净容器，标注日期并冷藏。商品糖浆按标签存放。",
+    "vessel": "syrup",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "domaine-la-boheme-gentiane-extra-bitter-aperitif": {
+    "name": "波希米亚酒庄特苦龙胆开胃酒",
+    "aliases": [
+      "La Bohème Gentiane",
+      "Domaine La Boheme Gentiane Extra Bitter Aperitif"
+    ],
+    "naming": "editorial",
+    "description": "帕特里克·布茹在法国奥弗涅制作的葡萄酒基底开胃酒，以龙胆和其他苦味根茎、植物增香，风格接近芳香葡萄酒。",
+    "category": "利口酒 › 龙胆利口酒",
+    "flavor": [
+      "苦味",
+      "草本香"
+    ],
+    "uses": "略微冷藏后品味，或替代部分味美思做少量对照，观察龙胆苦味的强度。",
+    "storage": "开瓶后重新封好并冷藏，尽早用完以保留香气。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "donns-mix": {
+    "name": "唐恩混合汁",
+    "aliases": [
+      "Donn’s Mix"
+    ],
+    "naming": "editorial",
+    "description": "将 2 份新鲜黄葡萄柚汁与 1 份肉桂糖浆调匀，果酸和柚皮苦香中带温暖甜味。",
+    "category": "甜味剂 › 糖浆",
+    "flavor": [
+      "苦味",
+      "柑橘",
+      "果香",
+      "酸味",
+      "香料",
+      "甜味"
+    ],
+    "uses": "用于僵尸等提基酒，配多种朗姆酒。先调好混合汁再按主配方取用。",
+    "storage": "现榨后尽快使用，暂存时用洁净容器加盖冷藏。市售产品遵照包装说明。",
+    "vessel": "syrup",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "drambuie": {
+    "name": "杜林标",
+    "aliases": [
+      "德兰布伊",
+      "苏格兰蜂蜜威士忌利口酒"
+    ],
+    "naming": "common",
+    "description": "苏格兰威士忌与蜂蜜、草本和香料调合的甜型利口酒，带浓厚蜜香和辛香。",
+    "category": "利口酒",
+    "flavor": [
+      "草本香",
+      "香料",
+      "甜味",
+      "酒感"
+    ],
+    "uses": "与苏格兰威士忌组成锈钉，调整两者比例即可改变甜度和酒体。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "dry-curacao": {
+    "name": "干型库拉索橙酒",
+    "aliases": [
+      "干橙酒",
+      "Dry Curacao"
+    ],
+    "naming": "common",
+    "description": "库拉索橙酒得名于加勒比海的库拉索岛。干型以苦橙皮赋香，与一般库拉索橙酒相比，通常甜度较低、口感更干爽，保留鲜明的柑橘皮气息。",
+    "category": "利口酒 › 库拉索橙酒",
+    "flavor": [
+      "苦味",
+      "柑橘",
+      "干爽",
+      "果香",
+      "清爽"
+    ],
+    "uses": "与干邑或朗姆酒搭配，替换其他橙酒时注意各自含糖量。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "dry-vermouth": {
+    "name": "干味美思",
+    "aliases": [
+      "干型味美思",
+      "干威末酒",
+      "干型威末酒"
+    ],
+    "naming": "common",
+    "description": "以葡萄酒为基底，加入烈酒并用草本、香料和柑橘皮等增香，色泽多为透明或浅黄，甜度低于甜味美思。",
+    "category": "加强葡萄酒",
+    "flavor": [
+      "苦味",
+      "干爽",
+      "草本香"
+    ],
+    "uses": "干马天尼中用它衔接金酒植物香与柠檬皮。也适合调制偏干的曼哈顿变体。",
+    "storage": "开瓶后重新封好并冷藏，尽早用完以保留香气。",
+    "vessel": "wine",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "egg": {
+    "name": "鸡蛋",
+    "aliases": [
+      "全蛋",
+      "Whole egg"
+    ],
+    "naming": "common",
+    "description": "整枚鸡蛋同时带入蛋清和蛋黄。菲利普类饮品常以烈酒、甜味剂和全蛋调制。摇和时气泡进入酒液，蛋黄参与乳化，口感变得绵密顺滑。原文介绍的常见做法是无冰干摇后再加冰摇和，过滤入杯并现刨少许肉豆蔻。",
+    "category": "蛋类",
+    "flavor": [
+      "奶油质感"
+    ],
+    "uses": "配合威士忌、白兰地或加强葡萄酒时，留意全蛋和蛋清对酒体的不同影响。配方需要生蛋时选用巴氏杀菌蛋品。",
+    "storage": "使用经巴氏杀菌的蛋品，按包装说明冷藏，生熟分开操作。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "egg-white": {
+    "name": "蛋清",
+    "aliases": [
+      "蛋白",
+      "鸡蛋清",
+      "Egg whites"
+    ],
+    "naming": "common",
+    "description": "鸡蛋中包围蛋黄的透明部分，含有能在摇和时形成并稳定泡沫的蛋白质。",
+    "category": "蛋类",
+    "flavor": [],
+    "uses": "酸酒中常先干摇、再加冰摇和。选用经巴氏杀菌的蛋清，也可试验鹰嘴豆水。",
+    "storage": "使用经巴氏杀菌的蛋品，按包装说明冷藏，生熟分开操作。",
+    "vessel": "other",
+    "estimated_color": "#fbf3dc",
+    "strength_unverified": false
+  },
+  "elixir-vegetal-de-la-grande-chartreuse": {
+    "name": "大查特草本精露",
+    "aliases": [
+      "Élixir Végétal",
+      "Chartreuse Elixir",
+      "Elixir vegetal",
+      "Elixir Vegetal de la Grande-Chartreuse"
+    ],
+    "naming": "editorial",
+    "description": "加尔都西会修士以多种植物、花、根和香料制成的高浓度草本酒。原资料记载使用 130 种植物，味道强烈、辛香、苦甜并存。",
+    "category": "利口酒",
+    "flavor": [
+      "苦味",
+      "草本香",
+      "香料"
+    ],
+    "uses": "点滴调香即可，与一般绿查特酒的强度和用量差别很大。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "espresso": {
+    "name": "浓缩咖啡",
+    "aliases": [
+      "意式浓缩",
+      "意式咖啡"
+    ],
+    "naming": "common",
+    "description": "以压力萃取的浓咖啡，质地比多数滤泡咖啡更厚，表面常有细密油脂泡沫。",
+    "category": "饮料与汽水 › 咖啡",
+    "flavor": [
+      "苦味",
+      "咖啡",
+      "浓郁"
+    ],
+    "uses": "与伏特加和咖啡利口酒调制浓缩咖啡马天尼。使用新鲜萃取液，避免密闭摇和滚烫液体。",
+    "storage": "现萃现用，需留存时及时冷却并冷藏。",
+    "vessel": "other",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "falernum": {
+    "name": "法勒纳姆香料甜酒",
+    "aliases": [
+      "法勒南",
+      "法兰纳姆",
+      "Velvet Falernum"
+    ],
+    "naming": "common",
+    "description": "常带姜、青柠和杏仁风味，另有丁香或多香果的气息。市面兼有含酒精的利口酒和无酒精糖浆，本条为酒款。",
+    "category": "利口酒",
+    "flavor": [
+      "柑橘",
+      "香料",
+      "坚果",
+      "甜味",
+      "酒感"
+    ],
+    "uses": "与朗姆酒和青柠同用，比杏仁糖浆多一层辛香。留意坚果成分。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "fernet-branca": {
+    "name": "菲奈特布兰卡",
+    "aliases": [
+      "菲奈特布兰卡苦酒",
+      "Fernet-Branca"
+    ],
+    "naming": "common",
+    "description": "带强烈草本苦味的利口酒，使用没药、大黄、洋甘菊、小豆蔻、芦荟和龙胆根等植物。",
+    "category": "开胃酒 › 阿玛罗苦酒",
+    "flavor": [
+      "苦味",
+      "草本香"
+    ],
+    "uses": "可与可乐搭配，在汉基潘基中只需少量即可改变尾韵。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "fig-infused-mezcal": {
+    "name": "无花果浸渍梅斯卡尔",
+    "aliases": [
+      "无花果梅斯卡尔"
+    ],
+    "naming": "common",
+    "description": "原方把 2 个切块的无花果加入 750 毫升梅斯卡尔，密封浸渍 12 至 24 小时后过滤。含酒精，强度取决于基酒等因素。",
+    "category": "烈酒 › 梅斯卡尔",
+    "flavor": [
+      "果香",
+      "烟熏",
+      "甜味"
+    ],
+    "uses": "先制好浸渍酒，滤去无花果，再按主配方量取。无花果的甜香能衬托龙舌兰和烟熏气息。",
+    "storage": "使用洁净容器并冷藏，标注原料与日期，勿将普通烈酒保质期套用于鲜果浸渍酒。",
+    "vessel": "spirit",
+    "estimated_color": "#e3c8ab",
+    "strength_unverified": true
+  },
+  "fig-jam": {
+    "name": "无花果酱",
+    "aliases": [],
+    "naming": "common",
+    "description": "无花果和糖熬成的浓稠果酱，有时另加柑橘皮或肉桂。熟果的焦糖气息和果酸能柔化酒中的苦味。",
+    "category": "果酱",
+    "flavor": [
+      "焦糖",
+      "果香",
+      "浓郁",
+      "甜味"
+    ],
+    "uses": "先用少量金酒、威士忌或白兰地调散，再与冰摇和，过滤果肉和籽。",
+    "storage": "按包装要求开封后冷藏，使用洁净干燥的匙取用。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "fino": {
+    "name": "菲诺雪莉酒",
+    "aliases": [
+      "菲奴雪莉",
+      "Fino Sherry"
+    ],
+    "naming": "common",
+    "description": "西班牙赫雷斯地区的淡色干型加强葡萄酒。熟成时，酒面形成一层称为 flor 的酵母膜，减少酒液与氧气接触。酒体轻盈，带有杏仁、青苹果和新鲜面包的香气，收尾略带咸鲜。",
+    "category": "加强葡萄酒 › 雪莉酒",
+    "flavor": [
+      "清爽",
+      "干爽",
+      "坚果"
+    ],
+    "uses": "在「竹子」中与干味美思和苦精搭配，也可冷藏后配柠檬皮或橄榄。它是含酒精的雪莉酒，原料表中的酒精度需对照酒标核实。",
+    "storage": "开瓶后重新封好并冷藏，尽早用完以保留香气。",
+    "vessel": "wine",
+    "estimated_color": "#edd699",
+    "strength_unverified": true
+  },
+  "fish-sauce": {
+    "name": "鱼露",
+    "aliases": [],
+    "naming": "common",
+    "description": "以鱼和盐制成的发酵调味液，咸味和鲜味突出。含鱼类成分。",
+    "category": "调味品",
+    "flavor": [
+      "浓郁",
+      "鲜味",
+      "咸味"
+    ],
+    "uses": "用于血腥玛丽风格饮品时按滴添加，先尝味再决定是否加盐。",
+    "storage": "按包装要求密封存放，取用后擦净瓶口。",
+    "vessel": "other",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "fish-sauce-syrup": {
+    "name": "鱼露糖浆",
+    "aliases": [],
+    "naming": "editorial",
+    "description": "原方把 50 毫升水、45 毫升鱼露、100 克糖、2 片姜与 1 个青柠的外皮屑混合煮沸，冷却后过滤。甜咸并存，带姜和青柠皮香。",
+    "category": "甜味剂 › 糖浆",
+    "flavor": [
+      "柑橘",
+      "甜味",
+      "鲜味",
+      "咸味"
+    ],
+    "uses": "适合与青柠、辣椒等搭配，用小剂量试调。注意鱼类过敏原。",
+    "storage": "自制品装入洁净容器，标注日期并冷藏。商品糖浆按标签存放。",
+    "vessel": "syrup",
+    "estimated_color": "#b67638",
+    "strength_unverified": false
+  },
+  "fortified-wine": {
+    "name": "加强葡萄酒",
+    "aliases": [
+      "加烈葡萄酒",
+      "强化葡萄酒"
+    ],
+    "naming": "common",
+    "description": "向葡萄酒中加入白兰地等蒸馏酒，提高酒精浓度并改变风格。常见有波特、雪莉和马德拉，甜度从极干到很甜。",
+    "category": "加强葡萄酒",
+    "flavor": [],
+    "uses": "可用雪莉带入坚果味，或用波特增加果香与厚度。按具体瓶标核对酒精度。",
+    "storage": "开瓶后重新封好并冷藏，尽早用完以保留香气。",
+    "vessel": "wine",
+    "estimated_color": "#a8482e",
+    "strength_unverified": true
+  },
+  "fruit-brandy": {
+    "name": "水果白兰地",
+    "aliases": [
+      "果类蒸馏酒",
+      "果白兰地"
+    ],
+    "naming": "common",
+    "description": "此分类收录葡萄以外的水果发酵蒸馏酒，例如苹果、梨和樱桃白兰地。果香明显并不一定意味着甜。",
+    "category": "烈酒 › 白兰地",
+    "flavor": [
+      "果香",
+      "酒感"
+    ],
+    "uses": "作基酒或与白兰地拼配，使用前区分无糖蒸馏酒与加糖果味利口酒。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": "#f0e6d4",
+    "strength_unverified": false
+  },
+  "fruits-and-vegetables": {
+    "name": "果蔬",
+    "aliases": [
+      "水果与蔬菜"
+    ],
+    "naming": "common",
+    "description": "柑橘供酸和果皮香，浆果与热带水果供色泽、甜味和质地。黄瓜、西芹、甜菜等则可引入清鲜、咸鲜和泥土气息。",
+    "category": "果蔬",
+    "flavor": [
+      "柑橘",
+      "清爽",
+      "果香",
+      "甜味"
+    ],
+    "uses": "按需要选择榨汁、捣压、搅打或装饰。用来挤压取香的果皮也要认真清洗。",
+    "storage": "清洗后再切配，切开的果蔬加盖冷藏，尽早使用。",
+    "vessel": "solid",
+    "estimated_color": "#b5c785",
+    "strength_unverified": false
+  },
+  "galliano": {
+    "name": "加利安奴利口酒",
+    "aliases": [
+      "加力安奴",
+      "Galliano L’Autentico"
+    ],
+    "naming": "common",
+    "description": "意大利金黄色草本利口酒，品牌将其历史追溯至 1896 年。香草和茴香味突出，另有柑橘和木质草本气息。20 世纪 70 年代，配有加利安奴浮层的哈维撞墙成为迪斯科时代的流行鸡尾酒。",
+    "category": "利口酒",
+    "flavor": [
+      "柑橘",
+      "草本香",
+      "甜味",
+      "木香"
+    ],
+    "uses": "常见于哈维撞墙和金色凯迪拉克，适合配橙汁或奶油。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "gardenia-mix": {
+    "name": "栀子花黄油混合料",
+    "aliases": [],
+    "naming": "editorial",
+    "description": "原方用无盐黄油块与橙花蜜各 1 杯、肉桂糖浆 1 液体盎司、多香果利口酒和香草糖浆各半液体盎司，中火搅至融化顺滑。名字中的栀子花并非配料。",
+    "category": "调酒糊料",
+    "flavor": [
+      "柑橘",
+      "花香",
+      "甜味"
+    ],
+    "uses": "在采珠人中与其他原料搅打。临用前调配，黄油过冷会使混合料发黏，难以打匀。含乳制品和酒精。",
+    "storage": "临用现做，不宜长时间在室温放置。",
+    "vessel": "solid",
+    "estimated_color": "#f3d69a",
+    "strength_unverified": true
+  },
+  "garlic-falernum": {
+    "name": "蒜香法勒纳姆",
+    "aliases": [
+      "蒜味香料甜酒"
+    ],
+    "naming": "editorial",
+    "description": "巴巴多斯法勒纳姆的咸鲜变体。原方用 1/3 杯蒜、40 粒丁香、姜与杏仁条各 1 盎司，以 6 液体盎司高度朗姆酒浸渍 24 小时。滤除固体，拌入 6 液体盎司基础糖浆后装瓶。",
+    "category": "利口酒 › 法勒纳姆香料甜酒",
+    "flavor": [
+      "坚果",
+      "香料",
+      "甜味",
+      "酒感"
+    ],
+    "uses": "少量调入朗姆酒饮品，留意坚果过敏。原库强度为同类甜酒的参考值。",
+    "storage": "按易腐预制原料处理，清洁密封并冷藏，尽快使用。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": true
+  },
+  "genepy": {
+    "name": "热内皮草本利口酒",
+    "aliases": [
+      "杰内皮",
+      "Génépi",
+      "Genepy"
+    ],
+    "naming": "common",
+    "description": "法国和意大利阿尔卑斯山区的传统利口酒，以蒿属植物等高山草本浸制，呈金绿色，带洋甘菊、薄荷、松针与轻柔花香。与查特酒相比，典型风格较细致，花香更易辨认。",
+    "category": "利口酒",
+    "flavor": [
+      "花香",
+      "草本香",
+      "甜味"
+    ],
+    "uses": "按原文建议，可比较多林的 Génépy des Alpes、黄查特酒，或绿查特酒配圣日耳曼接骨木花利口酒。替换时根据香气与甜度重新调整用量。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": "#c9d270",
+    "strength_unverified": false
+  },
+  "gentian-liqueur": {
+    "name": "龙胆利口酒",
+    "aliases": [
+      "龙胆酒"
+    ],
+    "naming": "common",
+    "description": "以龙胆根独特的干苦和泥土香气为主调，常作开胃酒。苏兹等各品牌的甜度和酒精度差异明显。",
+    "category": "利口酒",
+    "flavor": [
+      "苦味",
+      "草本香"
+    ],
+    "uses": "配柑橘、干味美思或苏打水。按瓶标确认酒精度，浓缩苦精需另行计量。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": "#f0c548",
+    "strength_unverified": true
+  },
+  "gin": {
+    "name": "金酒",
+    "aliases": [
+      "琴酒",
+      "杜松子酒",
+      "毡酒"
+    ],
+    "naming": "common",
+    "description": "以杜松子为主香的蒸馏酒，常将基底酒与植物原料一同蒸馏。除杜松香外，还可有草本、花香、柑橘和辛香。英文 Gin 的词源与荷兰语 jenever、法语 genièvre 等指杜松的词有关。常见风格有伦敦干金酒、普利茅斯金酒与现代风格金酒。阅读 19 世纪美国酒谱时要留意，1890 年代以前的“金酒”还可能指荷兰杜松子酒，当时的老汤姆金酒则多另标为 Old Tom Gin 或 Tom Gin。",
+    "category": "烈酒",
+    "flavor": [
+      "柑橘",
+      "花香",
+      "草本香",
+      "香料"
+    ],
+    "uses": "与汤力水搭配能突出杜松香，与干味美思搭配可比较酒体和植物气息。选择风格时留意原方年代与备注。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "ginger": {
+    "name": "生姜",
+    "aliases": [
+      "姜",
+      "姜根"
+    ],
+    "naming": "common",
+    "description": "芳香辛辣的根茎类调味料，鲜切、捣压和浸制糖浆带来的辛辣强度各不相同。",
+    "category": "果蔬",
+    "flavor": [
+      "香料"
+    ],
+    "uses": "搭配蜂蜜、柠檬与威士忌，切片轻压后滤掉纤维。",
+    "storage": "保持干爽，切开后妥善包裹冷藏。",
+    "vessel": "solid",
+    "estimated_color": "#f5cc8c",
+    "strength_unverified": false
+  },
+  "ginger-beer": {
+    "name": "姜汁啤酒",
+    "aliases": [
+      "姜啤",
+      "姜汁汽水"
+    ],
+    "naming": "common",
+    "description": "以生姜调味的含气饮料。原库标题为 ginger beer（姜汁啤酒），说明却介绍了 ginger ale（姜味汽水）。两种产品的辛辣度和甜度可能不同，购买时还要看标签确认是否含酒精。",
+    "category": "饮料与汽水",
+    "flavor": [
+      "气泡",
+      "香料",
+      "清爽",
+      "甜味"
+    ],
+    "uses": "调莫斯科骡子时，先把伏特加与姜汁啤酒混合，再加青柠汁轻搅。黑暗风暴则先在冰杯里倒姜汁啤酒，再把深色朗姆酒轻轻浮在表面。",
+    "storage": "遵照标签保存。开瓶后冷藏并尽快用完，以免跑气。",
+    "vessel": "soda",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "ginger-syrup": {
+    "name": "姜糖浆",
+    "aliases": [
+      "生姜糖浆"
+    ],
+    "naming": "common",
+    "description": "鲜姜浸制的糖浆，兼有甜度、清新的姜香与刺激感。",
+    "category": "甜味剂 › 糖浆",
+    "flavor": [
+      "香料",
+      "清爽",
+      "甜味"
+    ],
+    "uses": "装满冰的杯中先加入约三分之一杯糖浆，用苏打水补足，挤入青柠并搅匀，便是原资料的简易姜汁汽水做法。",
+    "storage": "自制品装入洁净容器，标注日期并冷藏。商品糖浆按标签存放。",
+    "vessel": "syrup",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "gran-classico-bitter": {
+    "name": "格兰经典苦味开胃酒",
+    "aliases": [
+      "Gran Classico"
+    ],
+    "naming": "editorial",
+    "description": "瑞士制作的苦甜开胃酒，配方源自意大利，龙胆、苦艾和苦橙皮带来强烈草本苦味及柑橘甜韵。",
+    "category": "开胃酒",
+    "flavor": [
+      "苦味",
+      "柑橘",
+      "草本香",
+      "甜味"
+    ],
+    "uses": "可加苏打水调成长饮。试调尼格罗尼变体时，可用它替换部分金巴利，比较苦橙香和余味。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "grand-marnier": {
+    "name": "柑曼怡",
+    "aliases": [
+      "金万利",
+      "柑曼怡橙酒"
+    ],
+    "naming": "common",
+    "description": "法国橙味利口酒，将干邑的葡萄与木桶气息和苦橙香结合在一起。",
+    "category": "利口酒",
+    "flavor": [
+      "苦味",
+      "柑橘",
+      "果香",
+      "甜味",
+      "酒感"
+    ],
+    "uses": "与龙舌兰酒、干邑或柠檬搭配。换用透明橙酒时酒色和酒体会变化。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": "#b96725",
+    "strength_unverified": false
+  },
+  "grapefruit": {
+    "name": "葡萄柚",
+    "aliases": [
+      "西柚"
+    ],
+    "naming": "common",
+    "description": "多汁的柑橘类水果，果肉有白色、粉色和红色等，味道酸爽，常带轻微苦感。",
+    "category": "果蔬",
+    "flavor": [
+      "苦味",
+      "柑橘",
+      "果香",
+      "清爽",
+      "酸味"
+    ],
+    "uses": "果肉可榨汁，洗净的外皮可挤压取香。削皮时尽量少带白瓤。",
+    "storage": "清洗后再切配，切开的果蔬加盖冷藏，尽早使用。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "grapefruit-bitters": {
+    "name": "葡萄柚苦精",
+    "aliases": [
+      "西柚苦精"
+    ],
+    "naming": "common",
+    "description": "将葡萄柚的柑橘皮香和苦味浓缩到少量调味液里，可减轻甜腻感。",
+    "category": "苦精",
+    "flavor": [
+      "苦味",
+      "柑橘",
+      "果香"
+    ],
+    "uses": "适合金酒、伏特加、银龙舌兰酒或白朗姆酒。试调金汤力、代基里或玛格丽特的变体时，可以先加一振，比较果皮香和余味。",
+    "storage": "用后拧紧瓶盖，避光放置，保持滴口清洁。",
+    "vessel": "bitters",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "grapefruit-juice": {
+    "name": "葡萄柚汁",
+    "aliases": [
+      "西柚汁"
+    ],
+    "naming": "common",
+    "description": "葡萄柚压榨的果汁，兼有明亮酸度、果香和轻苦，品种不同，颜色及甜度会有变化。",
+    "category": "果蔬汁 › 柑橘汁",
+    "flavor": [
+      "苦味",
+      "柑橘",
+      "果香",
+      "清爽",
+      "酸味"
+    ],
+    "uses": "搭配龙舌兰酒、朗姆酒或金酒。使用加糖成品时相应调整甜味剂。",
+    "storage": "现榨后尽快使用，暂存时用洁净容器加盖冷藏。市售产品遵照包装说明。",
+    "vessel": "juice",
+    "estimated_color": "#f2ac89",
+    "strength_unverified": false
+  },
+  "grapefruit-soda": {
+    "name": "葡萄柚汽水",
+    "aliases": [
+      "西柚苏打水",
+      "西柚汽水"
+    ],
+    "naming": "common",
+    "description": "带葡萄柚风味的含气饮料，集果香、甜酸和气泡于一身。",
+    "category": "饮料与汽水",
+    "flavor": [
+      "柑橘",
+      "清爽",
+      "气泡",
+      "果香",
+      "酸味",
+      "甜味"
+    ],
+    "uses": "本库的帕洛玛分两次加葡萄柚汽水。先往冰杯里倒一部分，加入龙舌兰酒等原料后再补足，最后轻轻搅匀。",
+    "storage": "遵照标签保存。开瓶后冷藏并尽快用完，以免跑气。",
+    "vessel": "soda",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "grapes": {
+    "name": "葡萄",
+    "aliases": [
+      "青葡萄",
+      "白葡萄"
+    ],
+    "naming": "common",
+    "description": "本条以成熟时呈绿色或黄绿色的白葡萄为例。果汁酸甜多变，果皮可带来轻微涩感。",
+    "category": "果蔬",
+    "flavor": [
+      "果香",
+      "清爽",
+      "甜味"
+    ],
+    "uses": "捣压后过滤作为基底，也可串在签上装饰起泡酒饮品。",
+    "storage": "拣去受损部分，妥善冷藏，使用前用流动清水洗净。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "grappa": {
+    "name": "格拉帕",
+    "aliases": [
+      "意大利果渣白兰地",
+      "葡萄渣白兰地"
+    ],
+    "naming": "common",
+    "description": "意大利传统葡萄渣白兰地。葡萄酿酒压榨后剩下的果皮、果籽和部分果肉仍能保留葡萄风味，蒸馏后形成个性鲜明的烈酒。葡萄品种、产地和制作方法都会影响香气。常在餐后小口品饮。",
+    "category": "烈酒 › 白兰地",
+    "flavor": [
+      "果香",
+      "浓郁",
+      "酒感"
+    ],
+    "uses": "少量配咖啡或柑橘，感受葡萄皮香和浓烈酒感。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "green-chartreuse": {
+    "name": "绿查特酒",
+    "aliases": [
+      "绿查特",
+      "绿夏特勒兹",
+      "绿色查特勒斯",
+      "Chartreuse verte"
+    ],
+    "naming": "common",
+    "description": "法国加尔都西会修士制作的鲜绿色草本利口酒，原资料记载使用 130 种植物。草本、花香与辛香强烈，酒精度较高。",
+    "category": "利口酒",
+    "flavor": [
+      "花香",
+      "草本香",
+      "香料",
+      "酒感"
+    ],
+    "uses": "在最后一语中与金酒、青柠汁和马拉斯奇诺利口酒平衡。与黄查特酒的甜度和强度不同。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": "#9fc344",
+    "strength_unverified": false
+  },
+  "grenadine-syrup": {
+    "name": "红石榴糖浆",
+    "aliases": [
+      "石榴糖浆",
+      "红糖浆",
+      "Grenadine"
+    ],
+    "naming": "common",
+    "description": "传统上以石榴制成的红色果味糖浆，色泽鲜明，兼有甜味与果酸。",
+    "category": "甜味剂 › 糖浆",
+    "flavor": [
+      "果香",
+      "甜味"
+    ],
+    "uses": "缓慢沿杯壁加入可营造龙舌兰日出的渐变色，也可调制秀兰·邓波儿。",
+    "storage": "自制品装入洁净容器，标注日期并冷藏。商品糖浆按标签存放。",
+    "vessel": "syrup",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "guava-juice": {
+    "name": "番石榴汁",
+    "aliases": [
+      "芭乐汁"
+    ],
+    "naming": "common",
+    "description": "番石榴压榨或搅打后滤出的汁液，甜酸中有类似梨、草莓与柑橘的气息。",
+    "category": "果蔬汁",
+    "flavor": [
+      "柑橘",
+      "果香",
+      "酸味",
+      "甜味",
+      "热带水果"
+    ],
+    "uses": "适合朗姆酒、龙舌兰酒或伏特加潘趣，先确认果汁浓度和甜度。",
+    "storage": "现榨后尽快使用，暂存时用洁净容器加盖冷藏。市售产品遵照包装说明。",
+    "vessel": "juice",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "honey": {
+    "name": "蜂蜜",
+    "aliases": [
+      "纯蜂蜜"
+    ],
+    "naming": "common",
+    "description": "蜜蜂采集花蜜酿成的黏稠甜味剂，主要成分是果糖、葡萄糖与水。蜜源不同，香气可从清淡花香到浓厚焦糖香。温度和储存条件也会影响黏度与结晶。与同样甜的糖浆相比，花香是选用蜂蜜的重要理由。",
+    "category": "甜味剂",
+    "flavor": [
+      "花香",
+      "甜味"
+    ],
+    "uses": "用少量温水先溶开，更容易与冷饮混合。配柠檬、生姜或金酒时，可借蜜源改变花香。选购时区分纯蜂蜜与蜂蜜风味糖浆。",
+    "storage": "原蜜密封防潮，使用干燥洁净的匙。兑水后的蜂蜜糖浆另行冷藏。",
+    "vessel": "syrup",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "honey-ginger-syrup": {
+    "name": "蜂蜜姜糖浆",
+    "aliases": [
+      "姜蜜糖浆",
+      "姜汁蜂蜜糖浆"
+    ],
+    "naming": "common",
+    "description": "把鲜姜薄片或姜蓉浸入蜂蜜，让温暖的辛辣气息融入柔润的甜味。浅色蜂蜜更能突出鲜姜的个性，风味较浓的野花蜜则会留下自己的花香。市售和自制版本的姜味、甜度可能不同。",
+    "category": "甜味剂 › 糖浆",
+    "flavor": [
+      "香料",
+      "甜味"
+    ],
+    "uses": "「梅斯卡尔机头」直接使用蜂蜜姜糖浆。「盘尼西林」则先捣压鲜姜，再加蜂蜜糖浆。若改用调好的蜂蜜姜糖浆，需要同时调整甜度和辛辣感。",
+    "storage": "自制品装入洁净容器，标注日期并冷藏。商品糖浆按标签存放。",
+    "vessel": "syrup",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "honey-liqueur": {
+    "name": "蜂蜜利口酒",
+    "aliases": [
+      "蜂蜜甜酒"
+    ],
+    "naming": "common",
+    "description": "以中性谷物酒或白兰地等混合蜂蜜的甜酒，带花香与焦糖香，质地柔顺。实际强度随品牌而异。",
+    "category": "利口酒",
+    "flavor": [
+      "焦糖",
+      "花香",
+      "甜味",
+      "酒感"
+    ],
+    "uses": "小剂量加入咖啡、柠檬或威士忌配方，注意会额外引入酒精。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": true
+  },
+  "honey-syrup": {
+    "name": "蜂蜜糖浆",
+    "aliases": [
+      "蜂蜜水",
+      "蜜糖浆"
+    ],
+    "naming": "common",
+    "description": "把蜂蜜溶解在水中得到的甜味剂。蜂蜜与水的比例会直接影响甜度和流动性。",
+    "category": "甜味剂 › 糖浆 › 基础糖浆",
+    "flavor": [
+      "花香",
+      "甜味"
+    ],
+    "uses": "用于蜂膝等酸酒，按备注确认蜂蜜与水的配比，量取前充分混匀。",
+    "storage": "自制品装入洁净容器，标注日期并冷藏。商品糖浆按标签存放。",
+    "vessel": "syrup",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "horseradish": {
+    "name": "辣根",
+    "aliases": [
+      "西洋山葵",
+      "马萝卜"
+    ],
+    "naming": "common",
+    "description": "十字花科根菜，磨碎后释放尖锐冲鼻的辛辣香。加入醋等调味的成品常比现磨款温和。",
+    "category": "果蔬",
+    "flavor": [
+      "香料"
+    ],
+    "uses": "少量拌入番茄汁或血腥玛丽，尝味后再决定是否加辣酱。",
+    "storage": "鲜根切开后密封冷藏，瓶装品按标签保存。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "hot-chocolate": {
+    "name": "热巧克力",
+    "aliases": [
+      "热可可",
+      "Hot cocoa"
+    ],
+    "naming": "common",
+    "description": "用融化的巧克力或可可粉与牛奶、水调制的热饮，常加糖，配打发奶油或棉花糖。可可饮品早在中美洲就有悠久传统，后来传播到欧洲，发展出多种甜度和质地不同的喝法。",
+    "category": "饮料与汽水",
+    "flavor": [
+      "可可",
+      "甜味"
+    ],
+    "uses": "配奶油利口酒或橙味利口酒时使用耐热杯，避免密闭摇和热液。",
+    "storage": "现调现用，含奶产品依包装要求冷藏。",
+    "vessel": "other",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "hot-honey-clove-syrup": {
+    "name": "辣味蜂蜜丁香糖浆",
+    "aliases": [],
+    "naming": "editorial",
+    "description": "中火短暂焙香 2 粒丁香，加水与蜂蜜各 2 杯、切片的墨西哥辣椒 1/4 个。轻搅煮沸，转小火煮 5 分钟，冷却滤净。",
+    "category": "甜味剂 › 糖浆 › 基础糖浆",
+    "flavor": [
+      "香料",
+      "花香",
+      "甜味"
+    ],
+    "uses": "适合与青柠或烟熏风格烈酒相配，先尝辣度再酌量加入。",
+    "storage": "自制品装入洁净容器，标注日期并冷藏。商品糖浆按标签存放。",
+    "vessel": "syrup",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "ice-cream": {
+    "name": "冰淇淋",
+    "aliases": [
+      "冰激凌"
+    ],
+    "naming": "common",
+    "description": "奶油、糖和调味料等经搅动冷冻而成的甜品，也可能含果肉或坚果。能同时带入甜度、低温和厚度。",
+    "category": "乳制品",
+    "flavor": [
+      "奶油质感",
+      "甜味"
+    ],
+    "uses": "与咖啡或可可利口酒搅打，使用前核对乳制品、蛋和坚果等过敏原。",
+    "storage": "保持冷冻，按包装要求保存，取用后立即放回冷冻柜。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "irish-whiskey": {
+    "name": "爱尔兰威士忌",
+    "aliases": [
+      "Irish whisky"
+    ],
+    "naming": "common",
+    "description": "产自爱尔兰，常以发芽和未发芽大麦等谷物制作并用木桶熟成。包括单一麦芽、单一壶式和调和等多种风格。",
+    "category": "烈酒 › 威士忌",
+    "flavor": [
+      "麦芽",
+      "酒感",
+      "木香"
+    ],
+    "uses": "爱尔兰咖啡中用它连接热咖啡、糖和冷奶油，也可以与姜味汽水搭配。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": "#da933d",
+    "strength_unverified": false
+  },
+  "islay-scotch-whiskey": {
+    "name": "艾雷岛苏格兰威士忌",
+    "aliases": [
+      "艾雷岛威士忌",
+      "Islay Scotch whisky"
+    ],
+    "naming": "common",
+    "description": "苏格兰艾雷岛的威士忌，许多酒款以浓烈泥煤和烟熏香著称。代表酒厂有阿贝、拉弗格、拉加维林和波摩。",
+    "category": "烈酒 › 威士忌 › 苏格兰威士忌",
+    "flavor": [
+      "浓郁",
+      "草本香",
+      "烟熏",
+      "酒感"
+    ],
+    "uses": "调「盘尼西林」时，先把其他原料摇和、双重过滤，再将少量艾雷岛威士忌轻轻浮在酒面。举杯时会先闻到烟熏香。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": "#cf903e",
+    "strength_unverified": false
+  },
+  "italicus-rosolio-di-bergamotto": {
+    "name": "意大利卡斯香柠檬利口酒",
+    "aliases": [
+      "Italicus",
+      "佛手柑利口酒"
+    ],
+    "naming": "editorial",
+    "description": "意大利香柠檬利口酒，香柠檬皮之外，还能闻到洋甘菊、薰衣草与柠檬香蜂草等植物的气息。",
+    "category": "利口酒",
+    "flavor": [
+      "柑橘",
+      "花香",
+      "果香",
+      "草本香",
+      "甜味"
+    ],
+    "uses": "配冰或普罗塞克起泡酒，少量即可突出花香与柑橘香。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "jagermeister": {
+    "name": "野格",
+    "aliases": [
+      "野格利口酒",
+      "圣鹿",
+      "Jagermeister"
+    ],
+    "naming": "common",
+    "description": "德国草本利口酒，原资料列有 56 种草本、水果、根茎和香料，味道兼具草本、辛香与柑橘。以绿瓶与鹿头标识闻名。",
+    "category": "开胃酒 › 阿玛罗苦酒",
+    "flavor": [
+      "苦味",
+      "柑橘",
+      "草本香",
+      "香料",
+      "酒感"
+    ],
+    "uses": "可搭配姜、柑橘或咖啡，试调时注意深色草本苦甜味的强度。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "jamaican-rum": {
+    "name": "牙买加朗姆酒",
+    "aliases": [
+      "牙买加兰姆酒"
+    ],
+    "naming": "common",
+    "description": "牙买加出产的朗姆酒，常见浓郁而复杂的发酵果香。阿普尔顿庄园和 Wray & Nephew 等各有风格。",
+    "category": "烈酒 › 甘蔗蒸馏酒 › 朗姆酒",
+    "flavor": [
+      "浓郁",
+      "酒感"
+    ],
+    "uses": "适合与菠萝汁、青柠汁和杏仁糖浆搭配。拼配时可用少量增加香气。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": "#b67329",
+    "strength_unverified": false
+  },
+  "japanese-whiskey": {
+    "name": "日本威士忌",
+    "aliases": [
+      "日威",
+      "Japanese whisky"
+    ],
+    "naming": "common",
+    "description": "在日本制作的威士忌。许多酒厂借鉴苏格兰工艺，也会尝试不同谷物、酵母菌株及换桶熟成方式，逐渐形成自己的风格。原资料提到，随着海外需求增加，一些装瓶版本在部分市场较难买到。",
+    "category": "烈酒 › 威士忌",
+    "flavor": [
+      "酒感",
+      "木香"
+    ],
+    "uses": "适合用苏打水调制高球，充分预冷后比较稀释前后的果香和木香。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "juices": {
+    "name": "果蔬汁",
+    "aliases": [
+      "果汁",
+      "蔬菜汁"
+    ],
+    "naming": "common",
+    "description": "通过压榨、挤压或其他方式获得的水果或蔬菜汁液。天然酸甜度、带浆量与色泽会影响成品。",
+    "category": "果蔬汁",
+    "flavor": [
+      "果香",
+      "酸味",
+      "甜味"
+    ],
+    "uses": "根据配方选择现榨或市售品，先确认是否加糖、稀释或混有其他果汁。",
+    "storage": "现榨后尽快使用，暂存时用洁净容器加盖冷藏。市售产品遵照包装说明。",
+    "vessel": "juice",
+    "estimated_color": "#f3cd61",
+    "strength_unverified": false
+  },
+  "kiwi": {
+    "name": "猕猴桃",
+    "aliases": [
+      "奇异果",
+      "Kiwifruit"
+    ],
+    "naming": "common",
+    "description": "常见品种果肉鲜绿、多汁，酸甜交织，含细小黑籽，质地略有颗粒感。",
+    "category": "果蔬",
+    "flavor": [
+      "果香",
+      "清爽",
+      "酸味",
+      "甜味"
+    ],
+    "uses": "去皮捣压后与青柠、薄荷或白朗姆酒混合，想要细滑口感时滤籽。",
+    "storage": "清洗后再切配，切开的果蔬加盖冷藏，尽早使用。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "lavender-syrup": {
+    "name": "薰衣草糖浆",
+    "aliases": [],
+    "naming": "common",
+    "description": "以可食用的新鲜或干燥薰衣草花浸制的糖浆，花香突出，也带少许草本气息。",
+    "category": "甜味剂 › 糖浆",
+    "flavor": [
+      "花香",
+      "草本香",
+      "甜味"
+    ],
+    "uses": "用于柠檬水、金酒或咖啡，先少量试味，以免香气过于浓烈。",
+    "storage": "自制品装入洁净容器，标注日期并冷藏。商品糖浆按标签存放。",
+    "vessel": "syrup",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "lemon": {
+    "name": "柠檬",
+    "aliases": [
+      "黄柠檬"
+    ],
+    "naming": "common",
+    "description": "果皮鲜黄、果肉酸味明亮的柑橘类水果。果皮含芳香油，果肉主要用于取汁。",
+    "category": "果蔬",
+    "flavor": [
+      "柑橘",
+      "果香",
+      "清爽",
+      "酸味"
+    ],
+    "uses": "洗净后切片装饰，或削下薄薄的外皮在杯面挤压取香，避免过多苦涩白瓤。",
+    "storage": "清洗后再切配，切开的果蔬加盖冷藏，尽早使用。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "lemon-juice": {
+    "name": "柠檬汁",
+    "aliases": [
+      "鲜柠檬汁",
+      "黄柠檬汁",
+      "Fresh lemon juice"
+    ],
+    "naming": "common",
+    "description": "黄柠檬鲜榨的汁，提供明快的酸度和柑橘香。",
+    "category": "果蔬汁 › 柑橘汁",
+    "flavor": [
+      "柑橘",
+      "果香",
+      "清爽",
+      "酸味"
+    ],
+    "uses": "常与糖浆和威士忌、金酒或干邑搭配。滤去果籽，按当批果汁酸度微调平衡。",
+    "storage": "现榨后尽快使用，暂存时用洁净容器加盖冷藏。市售产品遵照包装说明。",
+    "vessel": "juice",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "lemon-soda": {
+    "name": "柠檬汽水",
+    "aliases": [
+      "柠檬苏打水"
+    ],
+    "naming": "common",
+    "description": "以柠檬风味为主的气泡饮料，既有无糖气泡水也有加糖版本，口感轻快。",
+    "category": "饮料与汽水",
+    "flavor": [
+      "柑橘",
+      "清爽",
+      "气泡",
+      "酸味"
+    ],
+    "uses": "搭配金酒、伏特加或白朗姆酒，最后补入以保留气泡。换用甜汽水时减少其他糖分。",
+    "storage": "遵照标签保存。开瓶后冷藏并尽快用完，以免跑气。",
+    "vessel": "soda",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "licor-43": {
+    "name": "43 号利口酒",
+    "aliases": [
+      "四十三号甜酒",
+      "Licor Cuarenta y Tres"
+    ],
+    "naming": "common",
+    "description": "产于西班牙卡塔赫纳的甜型利口酒，品牌以 43 种原料调合为特色。口感柔滑，可辨香草、柑橘及香料气息。",
+    "category": "利口酒",
+    "flavor": [
+      "焦糖",
+      "柑橘",
+      "奶油质感",
+      "甜味"
+    ],
+    "uses": "与浓缩咖啡和冰搭配，甜味和焙炒苦香会彼此衬托。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "light-rum": {
+    "name": "白朗姆酒",
+    "aliases": [
+      "浅色朗姆酒",
+      "白兰姆酒",
+      "White rum",
+      "Silver rum"
+    ],
+    "naming": "common",
+    "description": "清澈无色的朗姆酒，常见年轻、轻盈款，也有熟成后过滤去色的产品。各品牌保留的甘蔗或发酵果香不同。",
+    "category": "烈酒 › 甘蔗蒸馏酒 › 朗姆酒",
+    "flavor": [
+      "酒感"
+    ],
+    "uses": "代基里、莫吉托和自由古巴常以它搭配青柠。选用香味更浓的酒款时先比较酒体。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "lillet-blanc": {
+    "name": "丽叶白开胃酒",
+    "aliases": [
+      "莉蕾白",
+      "白利莱",
+      "Lillet 白"
+    ],
+    "naming": "common",
+    "description": "法国芳香葡萄酒，以白葡萄酒搭配甜橙、苦橙等柑橘利口酒，有轻盈的花香、蜂蜜和微苦气息。",
+    "category": "加强葡萄酒",
+    "flavor": [
+      "苦味",
+      "柑橘",
+      "花香",
+      "果香",
+      "甜味"
+    ],
+    "uses": "冰镇后配汤力水或金酒，替换干味美思时注意甜度与苦味的差异。",
+    "storage": "开瓶后重新封好并冷藏，尽早用完以保留香气。",
+    "vessel": "wine",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "lillet-rose": {
+    "name": "丽叶桃红开胃酒",
+    "aliases": [
+      "莉蕾桃红",
+      "Lillet Rosé"
+    ],
+    "naming": "common",
+    "description": "法国桃红芳香葡萄酒，葡萄酒、果味利口酒与草本调合，带轻快果香、花香和微苦余韵。品牌资料列为 17%，与原库的 17.5% 略有出入，请以瓶标为准。",
+    "category": "加强葡萄酒",
+    "flavor": [
+      "苦味",
+      "花香",
+      "果香",
+      "清爽",
+      "甜味"
+    ],
+    "uses": "适合搭配气泡水、莓果或柑橘片，作清爽的长饮。",
+    "storage": "开瓶后重新封好并冷藏，尽早用完以保留香气。",
+    "vessel": "wine",
+    "estimated_color": null,
+    "strength_unverified": true
+  },
+  "lillet-rouge": {
+    "name": "丽叶红开胃酒",
+    "aliases": [
+      "莉蕾红",
+      "红利莱"
+    ],
+    "naming": "common",
+    "description": "法国丽叶系列的红色芳香葡萄酒，红色和深色水果香浓厚，底味有辛香与微苦感。品牌资料列为 17%，与原库的 17.5% 略有出入，请以瓶标为准。",
+    "category": "加强葡萄酒",
+    "flavor": [
+      "苦味",
+      "果香",
+      "浓郁",
+      "香料"
+    ],
+    "uses": "配橙皮、苏打水或陈年烈酒，注意与甜味美思的风格差异。",
+    "storage": "开瓶后重新封好并冷藏，尽早用完以保留香气。",
+    "vessel": "wine",
+    "estimated_color": "#952239",
+    "strength_unverified": true
+  },
+  "lime": {
+    "name": "青柠",
+    "aliases": [
+      "青柠檬",
+      "莱姆",
+      "酸橙"
+    ],
+    "naming": "common",
+    "description": "个头通常较小，果皮多呈绿色，富含清香的精油。果汁酸味鲜明，能平衡糖浆的甜味。",
+    "category": "果蔬",
+    "flavor": [
+      "柑橘",
+      "果香",
+      "清爽",
+      "酸味"
+    ],
+    "uses": "切角挤汁，或与糖轻捣调制凯匹林纳。过度压碎白瓤容易带入苦味。",
+    "storage": "清洗后再切配，切开的果蔬加盖冷藏，尽早使用。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "lime-cordial": {
+    "name": "青柠甜汁",
+    "aliases": [
+      "青柠浓缩糖浆",
+      "莱姆甜汁"
+    ],
+    "naming": "common",
+    "description": "以青柠汁、糖和水为主的无酒精浓缩调味液，市售品常另加柠檬酸等以稳定酸度。",
+    "category": "甜味剂 › 调味甜液",
+    "flavor": [
+      "柑橘",
+      "果香",
+      "清爽",
+      "酸味",
+      "甜味"
+    ],
+    "uses": "本库的克里奥尔金蕾用青柠甜汁，金蕾则用鲜青柠汁和基础糖浆。单独用水或气泡水稀释也可饮用。",
+    "storage": "自制品装入洁净容器，标注日期并冷藏。商品糖浆按标签存放。",
+    "vessel": "syrup",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "lime-juice": {
+    "name": "青柠汁",
+    "aliases": [
+      "青柠檬汁",
+      "莱姆汁",
+      "鲜青柠汁",
+      "Fresh lime juice"
+    ],
+    "naming": "common",
+    "description": "鲜榨青柠汁酸味鲜明，带清新的柑橘香。同样来自青柠的青柠甜汁已经加糖，替换时要重新调整甜度。",
+    "category": "果蔬汁 › 柑橘汁",
+    "flavor": [
+      "柑橘",
+      "果香",
+      "清爽",
+      "酸味"
+    ],
+    "uses": "代基里、玛格丽特、莫吉托等酒款中的主要酸味来源。量取前滤掉果籽。",
+    "storage": "现榨后尽快使用，暂存时用洁净容器加盖冷藏。市售产品遵照包装说明。",
+    "vessel": "juice",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "limoncello": {
+    "name": "柠檬利口酒",
+    "aliases": [
+      "意大利柠檬酒",
+      "柠檬甜酒"
+    ],
+    "naming": "common",
+    "description": "意大利南部常见的柠檬皮利口酒，尤以那不勒斯湾、阿马尔菲海岸与西西里闻名。它常在餐后冰镇饮用。果皮中的精油形成细小油滴，悬浮在酒液中，可能呈现轻微浑浊。",
+    "category": "利口酒",
+    "flavor": [
+      "柑橘",
+      "果香",
+      "清爽",
+      "甜味"
+    ],
+    "uses": "可冰镇饮用或加入起泡酒，带来柠檬香与甜味，不能直接提供鲜汁的酸度。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "liqueurs": {
+    "name": "利口酒",
+    "aliases": [
+      "力娇酒",
+      "甜酒",
+      "Liqueur"
+    ],
+    "naming": "common",
+    "description": "以烈酒为基底，加入糖、水果、草本、香料等调味的酒类。含糖量和酒精度随风格及品牌而变。",
+    "category": "利口酒",
+    "flavor": [
+      "果香",
+      "甜味"
+    ],
+    "uses": "选用时同时考虑甜度、香气和酒精度。果味酒、草本酒与奶油酒在配方中的作用各异。",
+    "storage": "按标签要求保存，含奶油、蛋或鲜果的产品须特别注意开封条件和期限。",
+    "vessel": "liqueur",
+    "estimated_color": "#d3a94d",
+    "strength_unverified": true
+  },
+  "lychee-liqueur": {
+    "name": "荔枝利口酒",
+    "aliases": [
+      "荔枝甜酒"
+    ],
+    "naming": "common",
+    "description": "将荔枝浸入中性烈酒后加糖调味的果味酒，带细致花香与类似葡萄的甜味，苦感较低。",
+    "category": "利口酒",
+    "flavor": [
+      "花香",
+      "果香",
+      "甜味",
+      "热带水果"
+    ],
+    "uses": "搭配伏特加、金酒或清酒，常用于荔枝马天尼及起泡酒饮品。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "malort": {
+    "name": "马洛特苦酒",
+    "aliases": [
+      "Jeppson’s Malört",
+      "Malort"
+    ],
+    "naming": "editorial",
+    "description": "芝加哥颇具地方特色的苦艾草烈酒，源自瑞典斯科讷地区的苦味烧酒传统。原文提到，这类酒随 20 世纪初的移民潮传播到美国。品牌年表称，瑞典移民卡尔·耶普森于 20 世纪 20 年代已在当地生产苦酒，1933 年底开始使用 Jeppson’s Malört 这个名字。持久的苦味使它成为当地颇具仪式感的挑战。所谓解酒功效只见于传闻。",
+    "category": "烈酒",
+    "flavor": [
+      "苦味",
+      "草本香"
+    ],
+    "uses": "试调时从少量开始，用柑橘和甜味剂比较苦味的变化。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "mango-puree": {
+    "name": "芒果泥",
+    "aliases": [
+      "芒果果蓉"
+    ],
+    "naming": "common",
+    "description": "成熟芒果打成的细腻果泥。随成熟度不同，果香、酸甜度和厚度会有变化，有些产品另加糖。",
+    "category": "果蔬",
+    "flavor": [
+      "果香",
+      "甜味",
+      "热带水果"
+    ],
+    "uses": "与青柠、姜味汽水或朗姆酒搭配，预先搅匀便于量取。",
+    "storage": "新鲜果泥加盖冷藏并尽快使用，冷冻产品依包装说明保存。",
+    "vessel": "juice",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "manzanilla-sherry": {
+    "name": "曼萨尼亚雪莉酒",
+    "aliases": [
+      "曼萨尼亚",
+      "Manzanilla"
+    ],
+    "naming": "common",
+    "description": "西班牙桑卢卡尔德巴拉梅达出产的淡色干型雪莉。原库把酒款风格和葡萄品种混在一起，产区资料说明曼萨尼亚使用帕洛米诺葡萄，在一层称为 flor 的酵母膜下熟成。风格纤细清爽，常带杏仁、白花和海盐气息。",
+    "category": "加强葡萄酒 › 雪莉酒",
+    "flavor": [
+      "清爽",
+      "干爽",
+      "花香",
+      "坚果"
+    ],
+    "uses": "冰镇后作开胃酒，或搭配干味美思、橄榄和柑橘皮，突出咸鲜感。",
+    "storage": "开瓶后重新封好并冷藏，尽早用完以保留香气。",
+    "vessel": "wine",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "maple-syrup": {
+    "name": "枫糖浆",
+    "aliases": [
+      "枫树糖浆"
+    ],
+    "naming": "common",
+    "description": "由枫树汁浓缩而成的糖浆，甜味以外还有鲜明的焦糖和木香。",
+    "category": "甜味剂 › 糖浆",
+    "flavor": [
+      "焦糖",
+      "甜味"
+    ],
+    "uses": "与波本、苹果白兰地或培根脂洗酒相配，替换基础糖浆时需比较糖度。",
+    "storage": "依包装要求保存，纯枫糖浆开瓶后宜冷藏。",
+    "vessel": "syrup",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "maraschino": {
+    "name": "马拉斯奇诺樱桃利口酒",
+    "aliases": [
+      "黑樱桃酒",
+      "玛拉斯基诺",
+      "Maraschino liqueur"
+    ],
+    "naming": "common",
+    "description": "以马拉斯卡酸樱桃蒸馏制成，香气独特，常让人联想到樱桃核和杏仁。意大利路萨朵家族的产品尤为知名。",
+    "category": "利口酒",
+    "flavor": [
+      "果香",
+      "酸味",
+      "甜味"
+    ],
+    "uses": "常见于飞行和最后一语。与深红的樱桃希令利口酒或糖渍装饰樱桃有别。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "marmalade": {
+    "name": "柑橘果酱",
+    "aliases": [
+      "橙皮果酱",
+      "橘子酱"
+    ],
+    "naming": "common",
+    "description": "柑橘的果皮、果汁与水、糖同煮成酱，常用橙子。果皮增添口感，也带来一丝苦味。",
+    "category": "果酱",
+    "flavor": [
+      "苦味",
+      "柑橘",
+      "果香",
+      "酸味",
+      "甜味"
+    ],
+    "uses": "调早餐马天尼时，先在摇酒壶底部用柠檬汁把果酱搅散，再加金酒和君度。加冰摇和后双重过滤，滤去果皮碎屑。",
+    "storage": "开封后按包装要求冷藏，使用洁净匙取用。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "mezcal": {
+    "name": "梅斯卡尔",
+    "aliases": [
+      "梅兹卡尔",
+      "麦斯卡尔",
+      "梅斯卡尔龙舌兰酒"
+    ],
+    "naming": "common",
+    "description": "墨西哥龙舌兰蒸馏酒，瓦哈卡尤为知名。除了常见的埃斯帕丁，还可使用其他种类的龙舌兰。传统做法在铺有石块的地坑里用木柴、木炭焙烤龙舌兰心，随后压碎、发酵、蒸馏。焙烤可带来标志性的烟熏气息，各种酒款还可能呈现泥土、果香和草本味。",
+    "category": "烈酒",
+    "flavor": [
+      "果香",
+      "草本香",
+      "烟熏"
+    ],
+    "uses": "可与青柠、葡萄柚或龙舌兰糖浆同用。替换部分龙舌兰酒时观察烟熏感的增减。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "midori": {
+    "name": "蜜多丽蜜瓜利口酒",
+    "aliases": [
+      "美乐蒂蜜瓜酒",
+      "绿瓜酒",
+      "Midori Melon"
+    ],
+    "naming": "common",
+    "description": "绿色蜜瓜风味利口酒。三得利在 1964 年推出 Hermes 蜜瓜酒，1971 年东京调酒赛事引起美国调酒师的兴趣，后来发展成 1978 年在纽约上市的蜜多丽。三得利也曾在墨西哥和法国生产，原库所称的 20 世纪 80 年代初扩产时间仍待核实。鲜绿色来自着色处理。品牌美国官网列为 20%，原库记为 24%，请核对手边酒款。",
+    "category": "利口酒",
+    "flavor": [
+      "果香",
+      "甜味",
+      "热带水果"
+    ],
+    "uses": "与柠檬、青柠或菠萝搭配，兼顾颜色与较高甜度。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": true
+  },
+  "milk": {
+    "name": "牛奶",
+    "aliases": [
+      "鲜奶"
+    ],
+    "naming": "common",
+    "description": "牛奶能增加醇厚度和丝滑感。制作澄清牛奶潘趣时，酸性原料会让乳蛋白凝结，再滤掉凝块，留下较清亮柔和的液体。",
+    "category": "乳制品",
+    "flavor": [
+      "奶油质感",
+      "浓郁"
+    ],
+    "uses": "牛奶能让白兰地牛奶潘趣和咖啡更顺滑。制作澄清纽约酸酒时，则要将预混好的酸性酒液倒在牛奶上，静置凝结后再用咖啡滤纸过滤。",
+    "storage": "按产品标签冷藏，开封后及时密封并尽快用完。",
+    "vessel": "other",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "mint": {
+    "name": "薄荷",
+    "aliases": [
+      "薄荷叶",
+      "鲜薄荷",
+      "留兰香",
+      "Spearmint"
+    ],
+    "naming": "common",
+    "description": "一类带清凉香气的草本，调酒常用留兰香，也有胡椒薄荷等品种，清凉程度各异。",
+    "category": "果蔬",
+    "flavor": [
+      "清爽",
+      "草本香",
+      "薄荷"
+    ],
+    "uses": "莫吉托、薄荷朱利普中轻按叶片释香，保留完整嫩梢作装饰。",
+    "storage": "拣去受损部分，妥善冷藏，使用前用流动清水洗净。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "mole-bitters": {
+    "name": "墨西哥摩勒苦精",
+    "aliases": [
+      "巧克力香料苦精"
+    ],
+    "naming": "editorial",
+    "description": "灵感来自墨西哥摩勒酱，将可可苦香与辛香料的味道结合。",
+    "category": "苦精",
+    "flavor": [
+      "苦味",
+      "可可",
+      "香料",
+      "酒感"
+    ],
+    "uses": "适合搭配梅斯卡尔、陈年龙舌兰酒或波本，用一两振观察香料感变化。",
+    "storage": "用后拧紧瓶盖，避光放置，保持滴口清洁。",
+    "vessel": "bitters",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "navy-strength-gin": {
+    "name": "海军强度金酒",
+    "aliases": [
+      "海军金酒",
+      "Navy gin"
+    ],
+    "naming": "common",
+    "description": "高酒精度的金酒，历史上与英国皇家海军相关。常见强度约为 57% 或更高，杜松与植物香气集中。",
+    "category": "烈酒 › 金酒",
+    "flavor": [
+      "浓郁",
+      "草本香",
+      "酒感"
+    ],
+    "uses": "适合想突出杜松子和草本香的配方。若用它替换普通金酒，先对比两瓶的酒精度，再决定用量及所需的稀释程度。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "old-tom-gin": {
+    "name": "老汤姆金酒",
+    "aliases": [
+      "老汤姆琴酒",
+      "Old Tom"
+    ],
+    "naming": "common",
+    "description": "传统金酒风格，通常比伦敦干金酒略甜，酒体圆润。",
+    "category": "烈酒 › 金酒",
+    "flavor": [
+      "干爽",
+      "甜味"
+    ],
+    "uses": "本库的赌场与三叶草叶使用老汤姆金酒。也可用它试做马丁内斯变体，再根据金酒的甜度调整甜味美思的比例。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "olive-brine": {
+    "name": "橄榄盐水",
+    "aliases": [
+      "橄榄卤水",
+      "橄榄汁"
+    ],
+    "naming": "common",
+    "description": "盐渍橄榄罐中的咸鲜液体。少量就能显著改变金酒或伏特加的味道，盐度随品牌而变。",
+    "category": "腌渍液",
+    "flavor": [
+      "咸味"
+    ],
+    "uses": "调脏马天尼时分次添加，尝出咸味与植物香的平衡点。",
+    "storage": "按罐身标注保存，用洁净匙取用，避免交叉污染。",
+    "vessel": "other",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "oloroso": {
+    "name": "欧罗索雪莉酒",
+    "aliases": [
+      "奥罗索",
+      "欧罗露索",
+      "Oloroso Sherry"
+    ],
+    "naming": "common",
+    "description": "经氧化熟成的加强葡萄酒，典型干型欧罗索酒体饱满，带核桃、烘烤木香及果干气息。",
+    "category": "加强葡萄酒 › 雪莉酒",
+    "flavor": [
+      "干爽",
+      "果香",
+      "浓郁",
+      "坚果",
+      "木香"
+    ],
+    "uses": "可为搅拌酒增加坚果香，也能作雪莉考布勒的基底。",
+    "storage": "开瓶后重新封好并冷藏，尽早用完以保留香气。",
+    "vessel": "wine",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "onion-brine": {
+    "name": "腌洋葱汁",
+    "aliases": [
+      "珍珠洋葱卤汁"
+    ],
+    "naming": "common",
+    "description": "多取自腌渍珍珠洋葱的液体，咸鲜中带醋酸、微甜及腌料的辛香。",
+    "category": "腌渍液",
+    "flavor": [
+      "酸味",
+      "甜味",
+      "咸味"
+    ],
+    "uses": "在吉布森马天尼的变体中少量添加，用来对比橄榄盐水与洋葱汁的鲜味。",
+    "storage": "按罐身标注保存，开封后用洁净匙取用。",
+    "vessel": "other",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "orange": {
+    "name": "橙子",
+    "aliases": [
+      "甜橙",
+      "鲜橙"
+    ],
+    "naming": "common",
+    "description": "柑橘类水果，果肉酸甜多汁，外皮富含芳香油。",
+    "category": "果蔬",
+    "flavor": [
+      "柑橘",
+      "果香",
+      "清爽",
+      "甜味"
+    ],
+    "uses": "切片或切角作装饰，也可削取外皮，在古典或尼格罗尼杯面挤压释香。",
+    "storage": "清洗后再切配，切开的果蔬加盖冷藏，尽早使用。",
+    "vessel": "solid",
+    "estimated_color": "#ff881e",
+    "strength_unverified": false
+  },
+  "orange-bitters": {
+    "name": "橙味苦精",
+    "aliases": [
+      "橙苦精",
+      "橙皮苦精"
+    ],
+    "naming": "common",
+    "description": "以苦橙皮为主要香气来源的浓缩调味液，也可能含小豆蔻、葛缕子、芫荽籽、茴香或焦糖。",
+    "category": "苦精",
+    "flavor": [
+      "苦味",
+      "柑橘",
+      "果香",
+      "草本香",
+      "香料"
+    ],
+    "uses": "试调马天尼或以威士忌为基酒的配方时，少量点入即可增添橙皮香，也能避免用橙味利口酒时带入过多甜味。",
+    "storage": "用后拧紧瓶盖，避光放置，保持滴口清洁。",
+    "vessel": "bitters",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "orange-curacao": {
+    "name": "库拉索橙酒",
+    "aliases": [
+      "橙味库拉索",
+      "Orange Curacao"
+    ],
+    "naming": "common",
+    "description": "源自库拉索岛拉拉哈苦橙干皮风味的橙味利口酒，现有不同产地、甜度和颜色的产品。",
+    "category": "利口酒",
+    "flavor": [
+      "苦味",
+      "柑橘",
+      "果香",
+      "甜味"
+    ],
+    "uses": "为迈泰、白兰地或朗姆酒配方添加橙皮香，换酒前比较干甜程度。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "orange-flower-water": {
+    "name": "橙花水",
+    "aliases": [
+      "橙花露",
+      "Orange blossom water"
+    ],
+    "naming": "common",
+    "description": "蒸馏鲜苦橙花获取精油时产生的芳香水，透明，花香细致而集中。",
+    "category": "花水",
+    "flavor": [
+      "柑橘",
+      "花香"
+    ],
+    "uses": "本库的拉莫斯金菲士用 6 振橙花水，计量时请区分“一振”和“一滴”。选食品级橙花水，不能用等量浓缩精油替换。",
+    "storage": "按瓶标密封避光保存，保持滴口清洁。",
+    "vessel": "other",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "orange-juice": {
+    "name": "橙汁",
+    "aliases": [
+      "鲜橙汁",
+      "柳橙汁"
+    ],
+    "naming": "common",
+    "description": "新鲜甜橙压榨的果汁，果香浓、甜中带酸，含浆量影响口感。",
+    "category": "果蔬汁 › 柑橘汁",
+    "flavor": [
+      "柑橘",
+      "果香",
+      "清爽",
+      "酸味",
+      "甜味"
+    ],
+    "uses": "与伏特加调制螺丝起子，也可与起泡酒搭配。先滤籽，按喜好保留果肉。",
+    "storage": "现榨后尽快使用，暂存时用洁净容器加盖冷藏。市售产品遵照包装说明。",
+    "vessel": "juice",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "orange-soda": {
+    "name": "橙味汽水",
+    "aliases": [
+      "橙子汽水",
+      "橘子汽水"
+    ],
+    "naming": "common",
+    "description": "橙味碳酸软饮料，通常含有气泡水、甜味剂和橙味香料，色泽明快。",
+    "category": "饮料与汽水",
+    "flavor": [
+      "柑橘",
+      "气泡",
+      "果香",
+      "清爽",
+      "甜味"
+    ],
+    "uses": "与苦味开胃酒或朗姆酒配成气泡长饮，最后补入并减少额外糖浆。",
+    "storage": "遵照标签保存。开瓶后冷藏并尽快用完，以免跑气。",
+    "vessel": "soda",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "orgeat-syrup": {
+    "name": "杏仁糖浆",
+    "aliases": [
+      "杏仁露糖浆",
+      "Orgeat"
+    ],
+    "naming": "common",
+    "description": "以扁桃仁、糖和玫瑰水或橙花水制成的甜糖浆，坚果香和淡花香并存。",
+    "category": "甜味剂 › 糖浆 › 基础糖浆",
+    "flavor": [
+      "花香",
+      "坚果",
+      "甜味"
+    ],
+    "uses": "迈泰和日本鸡尾酒常用，取用前混匀，并核对坚果过敏原。",
+    "storage": "自制品装入洁净容器，标注日期并冷藏。商品糖浆按标签存放。",
+    "vessel": "syrup",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "ouzo": {
+    "name": "乌佐酒",
+    "aliases": [
+      "茴香乌佐",
+      "希腊茴香酒"
+    ],
+    "naming": "common",
+    "description": "希腊常见的干型茴香味开胃酒，香气强烈。原库记为 35%，低于希腊乌佐酒 37.5% 的最低酒精度，实际调制时请核对瓶标。",
+    "category": "利口酒",
+    "flavor": [
+      "干爽",
+      "草本香"
+    ],
+    "uses": "少量用于柑橘风味饮品，兑冷水或加冰时可能出现乳白雾感。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": true
+  },
+  "overproof-rum": {
+    "name": "高度朗姆酒",
+    "aliases": [
+      "超高酒精度朗姆酒",
+      "Overproof"
+    ],
+    "naming": "common",
+    "description": "酒精浓度明显高于常规瓶装朗姆酒的类型，不同产品的强度差距较大。",
+    "category": "烈酒 › 甘蔗蒸馏酒 › 朗姆酒",
+    "flavor": [
+      "酒感"
+    ],
+    "uses": "依具体瓶标量取。常与其他朗姆酒拼配或少量浮在表面，远离明火。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "pamplemousse-liqueur": {
+    "name": "葡萄柚利口酒",
+    "aliases": [
+      "西柚利口酒",
+      "粉红葡萄柚甜酒"
+    ],
+    "naming": "common",
+    "description": "以葡萄柚风味为主的甜酒。原资料举例的产品通过蒸汽蒸馏鲜粉红葡萄柚皮提取芳香油。",
+    "category": "利口酒",
+    "flavor": [
+      "柑橘",
+      "果香",
+      "清爽",
+      "酸味",
+      "甜味"
+    ],
+    "uses": "少量搭配起泡酒、金酒或龙舌兰酒，比果汁多了酒精与甜度。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "passionfruit-puree": {
+    "name": "百香果泥",
+    "aliases": [
+      "西番莲果泥",
+      "热情果蓉"
+    ],
+    "naming": "common",
+    "description": "以百香果果肉制成的细滑果泥，香味鲜明，酸甜集中，部分产品含籽或加糖。",
+    "category": "果蔬",
+    "flavor": [
+      "柑橘",
+      "果香",
+      "清爽",
+      "酸味",
+      "甜味",
+      "热带水果"
+    ],
+    "uses": "适合朗姆酒或伏特加的热带果味配方，先确认糖分和是否需要滤籽。",
+    "storage": "鲜制品密封冷藏并尽快使用，冷冻果泥按包装要求保存。",
+    "vessel": "juice",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "passionfruit-syrup": {
+    "name": "百香果糖浆",
+    "aliases": [
+      "热情果糖浆",
+      "西番莲糖浆"
+    ],
+    "naming": "common",
+    "description": "百香果风味的甜味剂，酸度及果汁含量随产品和制作配比而异。",
+    "category": "甜味剂 › 糖浆",
+    "flavor": [
+      "果香",
+      "酸味",
+      "甜味",
+      "热带水果"
+    ],
+    "uses": "常见于飓风等热带鸡尾酒。换用果泥时，应独立调整酸度、糖度和黏稠度。",
+    "storage": "自制品装入洁净容器，标注日期并冷藏。商品糖浆按标签存放。",
+    "vessel": "syrup",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "passoa": {
+    "name": "帕索亚百香果利口酒",
+    "aliases": [
+      "百香果甜酒",
+      "Passoa"
+    ],
+    "naming": "common",
+    "description": "以百香果为主要风味的利口酒，果香鲜明，同时提供甜味和酒精。",
+    "category": "利口酒",
+    "flavor": [
+      "果香",
+      "酸味",
+      "甜味",
+      "热带水果"
+    ],
+    "uses": "配香草伏特加、青柠或起泡酒，可与无酒精百香果糖浆做风味比较。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "pasubio": {
+    "name": "帕苏比奥苦酒",
+    "aliases": [
+      "Vino Amaro Pasubio"
+    ],
+    "naming": "editorial",
+    "description": "来自意大利特伦蒂诺多洛米蒂山区，朱塞佩·卡佩莱蒂在 20 世纪初创制。以陈年葡萄酒为基底，带蓝莓、松针、烟熏和高山苦草香。少见的山间浆果风味让它在意式苦酒中颇有辨识度，传统上略微冷藏后直接饮用。",
+    "category": "加强葡萄酒",
+    "flavor": [
+      "苦味",
+      "果香",
+      "草本香",
+      "烟熏"
+    ],
+    "uses": "可配汤力水、苏打水或苦柠汽水，也适合与波本、黑麦威士忌及白兰地搭配。",
+    "storage": "开瓶后重新封好并冷藏，尽早用完以保留香气。",
+    "vessel": "wine",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "peach": {
+    "name": "桃子",
+    "aliases": [
+      "鲜桃",
+      "水蜜桃"
+    ],
+    "naming": "common",
+    "description": "成熟桃子的果肉柔软多汁，有清甜果香。不同品种的酸度和含水量差异明显。",
+    "category": "果蔬",
+    "flavor": [
+      "果香",
+      "甜味"
+    ],
+    "uses": "去核切片作装饰，或打泥后与起泡酒、茶或柠檬搭配。",
+    "storage": "清洗后再切配，切开的果蔬加盖冷藏，尽早使用。",
+    "vessel": "solid",
+    "estimated_color": "#f9b885",
+    "strength_unverified": false
+  },
+  "peach-bitters": {
+    "name": "桃味苦精",
+    "aliases": [
+      "桃子苦精"
+    ],
+    "naming": "common",
+    "description": "用桃和草本调味的浓缩苦精，以少量果香和植物苦味调整饮品。",
+    "category": "苦精",
+    "flavor": [
+      "苦味",
+      "果香",
+      "草本香"
+    ],
+    "uses": "按振加入波本、金酒或冰茶类配方，与桃子利口酒的甜度和用量不同。",
+    "storage": "用后拧紧瓶盖，避光放置，保持滴口清洁。",
+    "vessel": "bitters",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "peach-liqueur": {
+    "name": "桃子利口酒",
+    "aliases": [
+      "桃味甜酒",
+      "水蜜桃利口酒"
+    ],
+    "naming": "common",
+    "description": "加糖的桃子风味酒，20 世纪中叶逐渐流行。具体起源时间未有定论。",
+    "category": "利口酒",
+    "flavor": [
+      "果香",
+      "甜味"
+    ],
+    "uses": "搭配伏特加、橙汁或蔓越莓汁，为长饮加上桃香与甜度。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "peach-syrup": {
+    "name": "桃子糖浆",
+    "aliases": [
+      "蜜桃糖浆"
+    ],
+    "naming": "common",
+    "description": "桃子风味的糖浆，为饮品带入熟桃甜香。不同糖水比例会影响成品浓度。",
+    "category": "甜味剂 › 糖浆",
+    "flavor": [
+      "果香",
+      "甜味"
+    ],
+    "uses": "可用于柠檬水、冰茶和果味鸡尾酒，搭配鲜柠檬汁平衡甜味。",
+    "storage": "自制品装入洁净容器，标注日期并冷藏。商品糖浆按标签存放。",
+    "vessel": "syrup",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "pear-brandy": {
+    "name": "梨白兰地",
+    "aliases": [
+      "梨蒸馏酒",
+      "Poire Williams"
+    ],
+    "naming": "common",
+    "description": "发酵梨汁蒸馏的水果白兰地，使用威廉梨时常标 Poire Williams。通常透明，梨香清晰，收尾干而有酒感。",
+    "category": "烈酒 › 白兰地 › 水果白兰地",
+    "flavor": [
+      "干爽",
+      "果香",
+      "酒感"
+    ],
+    "uses": "与柠檬、气泡酒或白兰地搭配。需要浓缩梨香时少量加入，不等同于加糖梨酒。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "pear-liqueur": {
+    "name": "梨利口酒",
+    "aliases": [
+      "梨甜酒"
+    ],
+    "naming": "common",
+    "description": "用伏特加或白兰地等浸渍熟梨后调甜的酒款，口感柔顺，果香明显。",
+    "category": "利口酒",
+    "flavor": [
+      "果香",
+      "甜味"
+    ],
+    "uses": "可与金酒、干白葡萄酒或柠檬汁搭配。与梨白兰地互换时要另调糖量。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "pedro-ximenez": {
+    "name": "佩德罗·希梅内斯甜雪莉",
+    "aliases": [
+      "PX 雪莉",
+      "PX",
+      "Pedro Ximenez"
+    ],
+    "naming": "common",
+    "description": "西班牙安达卢西亚的浓甜雪莉，常简称 PX。传统工艺会把采收的同名白葡萄铺在席上日晒，让水分蒸发、糖分浓缩。成酒颜色深、质地黏稠，常有葡萄干、无花果、椰枣、糖蜜和焦糖香，还可能让人联想到咖啡、巧克力和甘草。",
+    "category": "加强葡萄酒 › 雪莉酒",
+    "flavor": [
+      "焦糖",
+      "可可",
+      "咖啡",
+      "果香",
+      "浓郁",
+      "甜味"
+    ],
+    "uses": "在搅拌酒或甜点酒中代替部分甜味剂，与威士忌、朗姆酒或可可相衬。",
+    "storage": "开瓶后重新封好并冷藏，尽早用完以保留香气。",
+    "vessel": "wine",
+    "estimated_color": "#4d2419",
+    "strength_unverified": false
+  },
+  "pelinkovac": {
+    "name": "佩林科瓦茨苦酒",
+    "aliases": [],
+    "naming": "editorial",
+    "description": "以苦艾草赋味的苦味利口酒，苦感鲜明，草本轮廓让人联想到野格。",
+    "category": "开胃酒 › 阿玛罗苦酒",
+    "flavor": [
+      "苦味",
+      "草本香"
+    ],
+    "uses": "可搭配柑橘或苏打水。替换其他草本酒时先尝余苦，再决定用量。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "pepper": {
+    "name": "黑胡椒",
+    "aliases": [
+      "胡椒粉",
+      "Black pepper"
+    ],
+    "naming": "common",
+    "description": "调酒中常用的辛香料。现磨颗粒会在鼻端带来鲜明香气和轻微刺激感。",
+    "category": "香料与调味品",
+    "flavor": [
+      "香料"
+    ],
+    "uses": "少量加入番茄汁和血腥玛丽，也可与盐混合用作杯口装饰。",
+    "storage": "密封、防潮、避光，远离热源和有强烈气味的原料。",
+    "vessel": "solid",
+    "estimated_color": "#473a2e",
+    "strength_unverified": false
+  },
+  "pernod": {
+    "name": "潘诺茴香酒",
+    "aliases": [
+      "保乐茴香酒",
+      "Pernod Anise"
+    ],
+    "naming": "common",
+    "description": "法国茴香味开胃酒，草本香气强烈，带类似甘草的甜香。",
+    "category": "利口酒",
+    "flavor": [
+      "草本香",
+      "清爽"
+    ],
+    "uses": "可加冷水或在配方中少量点香。注意区分同品牌的茴香开胃酒和苦艾酒。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "peychauds-bitters": {
+    "name": "佩乔苦精",
+    "aliases": [
+      "裴乔苦精",
+      "佩肖苦精",
+      "Peychaud’s Bitters",
+      "Peychaud's bitters"
+    ],
+    "naming": "common",
+    "description": "以龙胆为苦味来源的芳香苦精，茴香气息突出，背景中带薄荷。与安格斯图拉芳香苦精风格不同。",
+    "category": "苦精",
+    "flavor": [
+      "苦味",
+      "草本香",
+      "清爽"
+    ],
+    "uses": "萨泽拉克常用它呼应苦艾酒的茴香味，按振加入。",
+    "storage": "用后拧紧瓶盖，避光放置，保持滴口清洁。",
+    "vessel": "bitters",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "pimms-1": {
+    "name": "皮姆一号",
+    "aliases": [
+      "飘仙一号",
+      "Pimm's No. 1",
+      "Pimm’s No. 1"
+    ],
+    "naming": "common",
+    "description": "英国金酒基底的瓶装香料调味酒，常加冰并与汽水调成长饮。美国版一号酒标示 25%，与原库的 40% 有别，请核对实物。",
+    "category": "调味酒",
+    "flavor": [
+      "草本香",
+      "香料",
+      "甜味",
+      "果香"
+    ],
+    "uses": "用高杯装冰，加入姜味汽水或柠檬汽水，配黄瓜、薄荷与水果。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": "#8f3621",
+    "strength_unverified": true
+  },
+  "pineapple": {
+    "name": "菠萝",
+    "aliases": [
+      "凤梨"
+    ],
+    "naming": "common",
+    "description": "多汁的热带水果，成熟果肉兼具酸甜和鲜明果香。",
+    "category": "果蔬",
+    "flavor": [
+      "果香",
+      "清爽",
+      "酸味",
+      "甜味",
+      "热带水果"
+    ],
+    "uses": "去皮取果肉捣压、榨汁或搅打，也可切角装饰热带鸡尾酒。",
+    "storage": "清洗后再切配，切开的果蔬加盖冷藏，尽早使用。",
+    "vessel": "solid",
+    "estimated_color": "#f9cc53",
+    "strength_unverified": false
+  },
+  "pineapple-juice": {
+    "name": "菠萝汁",
+    "aliases": [
+      "凤梨汁"
+    ],
+    "naming": "common",
+    "description": "成熟菠萝榨汁，或将鲜果块捣压后滤去固体得到。果汁甜酸，摇和时易出现细泡。",
+    "category": "果蔬汁",
+    "flavor": [
+      "果香",
+      "清爽",
+      "酸味",
+      "甜味",
+      "热带水果"
+    ],
+    "uses": "搭配朗姆酒、甜椰浆或百香果。留意鲜汁与罐装果汁的甜度和含浆量。",
+    "storage": "现榨后尽快使用，暂存时用洁净容器加盖冷藏。市售产品遵照包装说明。",
+    "vessel": "juice",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "pineapple-rum": {
+    "name": "菠萝朗姆酒",
+    "aliases": [
+      "凤梨朗姆酒"
+    ],
+    "naming": "common",
+    "description": "以菠萝汁或菠萝风味成分给朗姆酒增香，兼有热带水果酸甜和朗姆酒的糖蜜气息。",
+    "category": "烈酒 › 甘蔗蒸馏酒 › 朗姆酒",
+    "flavor": [
+      "果香",
+      "甜味",
+      "热带水果",
+      "酒感"
+    ],
+    "uses": "与青柠汁、香料糖浆或其他朗姆酒搭配。含酒精，不能按果汁等量替换。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "pineapple-syrup": {
+    "name": "菠萝糖浆",
+    "aliases": [
+      "凤梨糖浆"
+    ],
+    "naming": "common",
+    "description": "带酸甜菠萝香的甜味剂。原方以菠萝汁 10 液体盎司、砂糖 10 盎司、阿拉伯胶粉半盎司和柠檬酸 1/4 茶匙搅打均匀。装入可加热的食品密封袋，置于 145°F（约 63°C）水浴中 2 小时。",
+    "category": "甜味剂 › 糖浆",
+    "flavor": [
+      "柑橘",
+      "果香",
+      "清爽",
+      "酸味",
+      "甜味",
+      "热带水果"
+    ],
+    "uses": "「阿冈昆」等配方用它增添菠萝香，阿拉伯胶让口感更稠滑。制作糖浆时，砂糖和胶粉用秤称重。糖浆冷却后装瓶，调酒时再按每杯的配方量取。",
+    "storage": "自制品装入洁净容器，标注日期并冷藏。商品糖浆按标签存放。",
+    "vessel": "syrup",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "pisco": {
+    "name": "皮斯科",
+    "aliases": [
+      "皮斯可",
+      "Pisco brandy"
+    ],
+    "naming": "common",
+    "description": "秘鲁和智利的葡萄蒸馏酒，由发酵葡萄汁蒸馏而成，两地产区和制作传统各有特点。",
+    "category": "烈酒 › 白兰地",
+    "flavor": [
+      "果香",
+      "酒感"
+    ],
+    "uses": "常与柑橘汁、糖浆和蛋清调制皮斯科酸，选酒时比较花香和葡萄果香。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "pistachio-cream-liqueur": {
+    "name": "开心果奶油利口酒",
+    "aliases": [
+      "开心果奶酒"
+    ],
+    "naming": "common",
+    "description": "由开心果、奶油或牛奶、糖和酒精制成的甜酒，坚果香浓，质地绵密。",
+    "category": "利口酒",
+    "flavor": [
+      "奶油质感",
+      "浓郁",
+      "坚果",
+      "甜味"
+    ],
+    "uses": "冷藏后配冰淇淋、咖啡或甜点鸡尾酒。留意坚果和乳制品过敏原。",
+    "storage": "按产品标签注明的温度与开封期限存放。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "plum-brandy": {
+    "name": "李子白兰地",
+    "aliases": [
+      "李子蒸馏酒",
+      "Slivovitz",
+      "Šljivovica"
+    ],
+    "naming": "common",
+    "description": "成熟李子发酵蒸馏而成，在东欧和巴尔干地区颇常见。部分产品经木桶陈年，颜色和香气因品种与熟成而异。",
+    "category": "烈酒 › 白兰地 › 水果白兰地",
+    "flavor": [
+      "果香",
+      "酒感"
+    ],
+    "uses": "可搭配柠檬、蜂蜜或香料。与浸渍加糖的梅酒风格有别。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "prosecco": {
+    "name": "普罗塞克起泡酒",
+    "aliases": [
+      "普罗赛克",
+      "普罗塞克"
+    ],
+    "naming": "common",
+    "description": "意大利东北部出产的葡萄酒，常见起泡款以歌蕾拉葡萄为主，亦可搭配少量其他许可品种。典型白色款呈明亮的稻草黄色，清新果香与轻盈气泡是它的特色。",
+    "category": "葡萄酒 › 起泡酒",
+    "flavor": [
+      "清爽",
+      "气泡",
+      "果香"
+    ],
+    "uses": "先充分冷藏。调贝利尼时，把普罗塞克加到白桃泥中轻轻搅匀。调阿佩罗斯普利兹时，把阿佩罗和普罗塞克直接倒进冰杯，再加苏打水。",
+    "storage": "开瓶后用起泡酒专用瓶塞封严冷藏，尽早使用。",
+    "vessel": "wine",
+    "estimated_color": "#f5e5a4",
+    "strength_unverified": false
+  },
+  "punt-e-mes": {
+    "name": "朋特梅斯味美思",
+    "aliases": [
+      "Punt e Mes vermouth"
+    ],
+    "naming": "editorial",
+    "description": "源于意大利都灵的苦甜型开胃酒，尝起来先有甜味与橙皮香，再转为金鸡纳的苦味，收尾回甜。按卡帕诺品牌讲述的故事，1870 年一位股票经纪人在店里谈起股价涨了一个半点，顺口点了份味美思加半份金鸡纳苦酒，以当地方言称作 Punt e Mes。原库记为 36%，市售款可见 16%，请核对酒标。",
+    "category": "加强葡萄酒 › 甜味美思",
+    "flavor": [
+      "苦味",
+      "浓郁",
+      "草本香"
+    ],
+    "uses": "加冰和苏打水饮用，或在曼哈顿、尼格罗尼变体中替换部分甜味美思，核对瓶标强度。",
+    "storage": "开瓶后重新封好并冷藏，尽早用完以保留香气。",
+    "vessel": "wine",
+    "estimated_color": null,
+    "strength_unverified": true
+  },
+  "raspberry-syrup": {
+    "name": "覆盆子糖浆",
+    "aliases": [
+      "树莓糖浆",
+      "红莓糖浆"
+    ],
+    "naming": "common",
+    "description": "带覆盆子酸甜风味的果味糖浆，能同时提供甜度、莓果香和鲜红色泽。",
+    "category": "甜味剂 › 糖浆",
+    "flavor": [
+      "果香",
+      "甜味"
+    ],
+    "uses": "搭配金酒、柠檬或起泡酒，先确认糖度，再决定是否补基础糖浆。",
+    "storage": "自制品装入洁净容器，标注日期并冷藏。商品糖浆按标签存放。",
+    "vessel": "syrup",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "red-wine": {
+    "name": "红葡萄酒",
+    "aliases": [
+      "红酒"
+    ],
+    "naming": "common",
+    "description": "深色葡萄带皮酿造，果皮提供色素、单宁和部分风味。既有果味轻盈的款式，也有酒体饱满的款式。",
+    "category": "葡萄酒",
+    "flavor": [
+      "干爽",
+      "果香",
+      "浓郁"
+    ],
+    "uses": "用于纽约酸酒的浮层，或为桑格利亚提供果香与单宁。选酒时兼顾涩感和甜度。",
+    "storage": "开瓶后重新封好并冷藏，尽早用完以保留香气。",
+    "vessel": "wine",
+    "estimated_color": "#771b2d",
+    "strength_unverified": false
+  },
+  "rhum-agricole": {
+    "name": "农业朗姆酒",
+    "aliases": [
+      "鲜榨甘蔗汁朗姆酒"
+    ],
+    "naming": "common",
+    "description": "以新鲜甘蔗汁发酵蒸馏的朗姆酒，马提尼克、瓜德罗普等地具有悠久的生产传统。常有鲜明的甘蔗与青草气息。",
+    "category": "烈酒 › 甘蔗蒸馏酒 › 朗姆酒",
+    "flavor": [
+      "草本香",
+      "酒感"
+    ],
+    "uses": "适合与青柠和蔗糖浆配成小潘趣，也可与其他朗姆酒拼配。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "root-beer": {
+    "name": "根汁汽水",
+    "aliases": [
+      "根啤",
+      "沙士"
+    ],
+    "naming": "common",
+    "description": "北美常见的甜味含气饮料，传统上以植物根或树皮风味为主，泡沫较厚。常见为无酒精款，仍需核对产品标签。",
+    "category": "饮料与汽水",
+    "flavor": [
+      "草本香",
+      "清爽",
+      "甜味",
+      "木香",
+      "气泡"
+    ],
+    "uses": "加入香草冰淇淋可做漂浮根啤，沿杯壁缓倒并留出泡沫空间。",
+    "storage": "遵照标签保存。开瓶后冷藏并尽快用完，以免跑气。",
+    "vessel": "soda",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "rose-syrup": {
+    "name": "玫瑰糖浆",
+    "aliases": [
+      "玫瑰花糖浆"
+    ],
+    "naming": "common",
+    "description": "带玫瑰花香的糖浆，同时提供甜度和芳香。",
+    "category": "甜味剂 › 糖浆",
+    "flavor": [
+      "花香",
+      "甜味"
+    ],
+    "uses": "少量加入柠檬水、金酒或荔枝风味饮品。与无糖玫瑰水互换时需调整糖分。",
+    "storage": "自制品装入洁净容器，标注日期并冷藏。商品糖浆按标签存放。",
+    "vessel": "syrup",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "rose-water": {
+    "name": "食用玫瑰水",
+    "aliases": [
+      "玫瑰露水",
+      "Rosewater"
+    ],
+    "naming": "common",
+    "description": "玫瑰花瓣与水蒸馏所得的芳香液体，香气鲜明，味道细致。应选标签注明可食用的产品。",
+    "category": "花水",
+    "flavor": [
+      "花香"
+    ],
+    "uses": "按滴加入杏仁糖浆、果汁或泡沫表面，避免花香过重。",
+    "storage": "按瓶标密封避光保存，食用产品与化妆品分开存放。",
+    "vessel": "other",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "rose-wine": {
+    "name": "桃红葡萄酒",
+    "aliases": [
+      "桃红酒",
+      "玫瑰红葡萄酒",
+      "Rose wine"
+    ],
+    "naming": "common",
+    "description": "通常以红葡萄短时间浸皮酿成，色泽从淡鲑红到深玫瑰色不等。可轻盈清脆，也可偏饱满果味。",
+    "category": "葡萄酒",
+    "flavor": [
+      "清爽",
+      "果香"
+    ],
+    "uses": "冷藏后配莓果、柑橘或苏打水，适合做果酒潘趣和长饮。",
+    "storage": "开瓶后重新封好并冷藏，尽早用完以保留香气。",
+    "vessel": "wine",
+    "estimated_color": "#e68a86",
+    "strength_unverified": false
+  },
+  "rosemary": {
+    "name": "迷迭香",
+    "aliases": [
+      "迷迭香枝"
+    ],
+    "naming": "common",
+    "description": "常绿芳香植物，针状叶含挥发油，有强烈松针、树脂与轻微樟脑气息。",
+    "category": "香料与调味品",
+    "flavor": [
+      "草本香",
+      "木香"
+    ],
+    "uses": "轻拍小枝作装饰，或短时浸渍糖浆，配金酒和葡萄柚。",
+    "storage": "拣去受损部分，妥善冷藏，使用前用流动清水洗净。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "rum": {
+    "name": "朗姆酒",
+    "aliases": [
+      "兰姆酒",
+      "冧酒",
+      "Rhum",
+      "Ron"
+    ],
+    "naming": "common",
+    "description": "以甘蔗汁、糖蜜等为原料的蒸馏酒总称。气候、土壤、降雨、甘蔗处理、发酵、蒸馏与木桶熟成都会改变风格。原资料提到，酒谱里只写“朗姆酒”时，有时指轻盈的古巴风格，仍需结合其他配料的浓淡与原文备注判断。",
+    "category": "烈酒 › 甘蔗蒸馏酒",
+    "flavor": [
+      "热带水果"
+    ],
+    "uses": "清淡果汁可搭配轻盈款，浓厚香料可搭配陈年或风味鲜明款。实际强度按具体产品确认。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": "#efc897",
+    "strength_unverified": true
+  },
+  "rye-whiskey": {
+    "name": "黑麦威士忌",
+    "aliases": [
+      "裸麦威士忌",
+      "Rye",
+      "Rye whisky"
+    ],
+    "naming": "common",
+    "description": "美式黑麦威士忌的谷物配比中黑麦至少占 51%，其余可用玉米、大麦等。蒸馏酒精度上限为 80%，入桶时不超过 62.5%，用内壁烘焦的新橡木桶熟成。相较于波本，常有更鲜明的胡椒辛香，也可带果香。加拿大产品标示 rye 时，黑麦在谷物中所占的比例可能不同。",
+    "category": "烈酒 › 威士忌",
+    "flavor": [
+      "果香",
+      "香料",
+      "酒感"
+    ],
+    "uses": "曼哈顿和萨泽拉克都用黑麦威士忌作基酒。本库的古典用波本，若改用黑麦威士忌，可留意胡椒般的辛香有何变化。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": "#bc752b",
+    "strength_unverified": false
+  },
+  "sage": {
+    "name": "鼠尾草",
+    "aliases": [
+      "洋苏叶",
+      "Sage leaf"
+    ],
+    "naming": "common",
+    "description": "灰绿色的芳香叶片，气息温暖，带草本、咸鲜和微辛感。",
+    "category": "果蔬",
+    "flavor": [
+      "草本香"
+    ],
+    "uses": "可短时浸渍伏特加或轻拍作装饰，搭配柠檬和蜂蜜时从少量开始。",
+    "storage": "拣去受损部分，妥善冷藏，使用前用流动清水洗净。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "sage-infused-vodka": {
+    "name": "鼠尾草浸渍伏特加",
+    "aliases": [
+      "鼠尾草伏特加"
+    ],
+    "naming": "common",
+    "description": "原方每 8 液体盎司伏特加用约 1 枝带叶鲜鼠尾草浸渍 3 天，再滤净。中性的基酒因此带上草本、泥土与轻微的胡椒香。",
+    "category": "烈酒 › 伏特加",
+    "flavor": [
+      "草本香",
+      "香料"
+    ],
+    "uses": "适合咸鲜类或柑橘类配方。作为预制酒使用，先确认香气强度。",
+    "storage": "用洁净密封容器冷藏，标记日期，及时过滤并尽快使用。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "sake": {
+    "name": "日本清酒",
+    "aliases": [
+      "清酒",
+      "Saké",
+      "Nihonshu"
+    ],
+    "naming": "common",
+    "description": "以精米等酿制的日本酒，有从清淡细致到醇厚饱满的多种风格。",
+    "category": "葡萄酒",
+    "flavor": [
+      "酒感"
+    ],
+    "uses": "可搭配荔枝、黄瓜或柑橘皮，调配时避免过量甜味和苦精盖住米香。",
+    "storage": "开瓶后重新封好并冷藏，尽早用完以保留香气。",
+    "vessel": "wine",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "salers": {
+    "name": "萨勒尔龙胆利口酒",
+    "aliases": [
+      "Salers Gentiane"
+    ],
+    "naming": "editorial",
+    "description": "法国中央高原的龙胆开胃酒，呈自然稻草色，甜度较低，根茎苦味和泥土香显著。",
+    "category": "利口酒 › 龙胆利口酒",
+    "flavor": [
+      "苦味",
+      "干爽",
+      "草本香"
+    ],
+    "uses": "加冰挤柠檬汁，或与金酒和白味美思同调。少许盐能改变草本味的感受。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "saline-solution": {
+    "name": "调酒盐水",
+    "aliases": [
+      "盐溶液",
+      "20% 盐水"
+    ],
+    "naming": "common",
+    "description": "原资料采用 20% 的食盐水。把盐溶在水中便于逐滴控制，少量可影响对酸度、甜度和苦味的感受。",
+    "category": "调味品",
+    "flavor": [
+      "咸味"
+    ],
+    "uses": "常见配比为 4 份水对 1 份盐，按配方浓度逐滴添加。与橄榄盐水的香气不同。",
+    "storage": "用洁净滴瓶密封冷藏，注明浓度和制作日期。",
+    "vessel": "other",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "salt": {
+    "name": "食盐",
+    "aliases": [
+      "盐",
+      "细盐"
+    ],
+    "naming": "common",
+    "description": "用于补充咸味和微调风味平衡的调味料，颗粒大小影响杯口附着和每撮实际用量。",
+    "category": "香料与调味品",
+    "flavor": [
+      "咸味"
+    ],
+    "uses": "玛格丽特可只蘸半圈盐边，杯内调味可用按比例配好的盐水。",
+    "storage": "密封、防潮、避光，远离热源和有强烈气味的原料。",
+    "vessel": "solid",
+    "estimated_color": "#fffdf7",
+    "strength_unverified": false
+  },
+  "sanbitter": {
+    "name": "圣培露苦橙汽水",
+    "aliases": [
+      "Sanbittèr",
+      "Sanbitter Rosso"
+    ],
+    "naming": "editorial",
+    "description": "带明显苦橙和葡萄柚气息的无酒精开胃饮料，微微含气。虽有干爽苦韵，也含一定糖分。",
+    "category": "饮料与汽水",
+    "flavor": [
+      "苦味",
+      "柑橘",
+      "干爽",
+      "气泡",
+      "果香",
+      "清爽",
+      "甜味"
+    ],
+    "uses": "与苏打水、橙片或葡萄柚汁搭配。替换金巴利时成品的甜度、气泡与酒精度都会变化。",
+    "storage": "遵照标签保存。开瓶后冷藏并尽快用完，以免跑气。",
+    "vessel": "soda",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "scotch-whiskey": {
+    "name": "苏格兰威士忌",
+    "aliases": [
+      "苏格兰威士忌酒",
+      "Scotch",
+      "Scotch whisky"
+    ],
+    "naming": "common",
+    "description": "在苏格兰生产并在橡木桶中熟成的威士忌，大麦麦芽是常用原料。按原料与调配方式可分为单一麦芽、单一谷物、调和麦芽、调和谷物及调和苏格兰威士忌。",
+    "category": "烈酒 › 威士忌",
+    "flavor": [
+      "麦芽",
+      "酒感",
+      "木香"
+    ],
+    "uses": "调锈钉或罗布·罗伊时可选不同麦香与烟熏程度的酒，比较余韵。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": "#d08d3b",
+    "strength_unverified": false
+  },
+  "sesame-oil": {
+    "name": "芝麻油",
+    "aliases": [
+      "香油",
+      "麻油"
+    ],
+    "naming": "common",
+    "description": "芝麻压榨所得的调味油，分生榨和焙炒等风格。焙炒款带强烈的烤坚果香。",
+    "category": "调味品",
+    "flavor": [
+      "坚果"
+    ],
+    "uses": "用洁净滴管少量点在杯面，油脂会影响泡沫。留意芝麻过敏。",
+    "storage": "按包装要求密闭避光，远离热源，防止氧化变味。",
+    "vessel": "other",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "sherry": {
+    "name": "雪莉酒",
+    "aliases": [
+      "雪利酒",
+      "Jerez",
+      "Sherry wine"
+    ],
+    "naming": "common",
+    "description": "西班牙赫雷斯一带的加强葡萄酒，以白葡萄酿制，帕洛米诺是主要品种之一。熟成方式不同，风格从清爽咸鲜到浓甜果干不等。",
+    "category": "加强葡萄酒",
+    "flavor": [
+      "干爽",
+      "果香",
+      "坚果"
+    ],
+    "uses": "调酒时按原方分清菲诺、阿蒙蒂亚多、欧罗索和 PX，甜度差异可能很大。",
+    "storage": "开瓶后重新封好并冷藏，尽早用完以保留香气。",
+    "vessel": "wine",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "simple-syrup": {
+    "name": "基础糖浆",
+    "aliases": [
+      "单糖浆",
+      "简单糖浆",
+      "糖水",
+      "蔗糖糖浆",
+      "Sugar syrup"
+    ],
+    "naming": "common",
+    "description": "将糖溶于水制成，常用糖水比为 1∶1 或 2∶1。记录配比时还应说明按重量还是体积。",
+    "category": "甜味剂 › 糖浆",
+    "flavor": [
+      "甜味"
+    ],
+    "uses": "易溶入冷饮，用于多种酸酒和柯林斯类长饮。本库的莫吉托用糖，改用糖浆时须同时考虑糖量和额外加水量。",
+    "storage": "自制品装入洁净容器，标注日期并冷藏。商品糖浆按标签存放。",
+    "vessel": "syrup",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "sloe-gin": {
+    "name": "黑刺李金酒",
+    "aliases": [
+      "斯洛金酒",
+      "黑刺李利口酒"
+    ],
+    "naming": "common",
+    "description": "以金酒和黑刺李果制成的红色利口酒，带酸甜浆果气息，强度和甜度因产品而异。",
+    "category": "烈酒 › 金酒",
+    "flavor": [
+      "果香",
+      "酸味",
+      "甜味"
+    ],
+    "uses": "配柠檬汁和苏打水调制黑刺李金菲士。与普通金酒的用量需分别考虑。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": "#861837",
+    "strength_unverified": true
+  },
+  "soju": {
+    "name": "韩国烧酒",
+    "aliases": [
+      "韩式烧酒",
+      "韩烧"
+    ],
+    "naming": "common",
+    "description": "透明的韩国酒，传统以米为原料，现代产品也可使用甘薯或木薯等。原味款通常清淡、略甜。",
+    "category": "烈酒",
+    "flavor": [
+      "甜味"
+    ],
+    "uses": "可与果汁或啤酒调配，也适合衬托黄瓜和柑橘等清淡原料。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "southern-comfort": {
+    "name": "南方安逸",
+    "aliases": [
+      "南方舒适酒",
+      "SoCo"
+    ],
+    "naming": "common",
+    "description": "源于新奥尔良的美式调味利口酒，兼有威士忌、水果、柑橘、香草和温暖香料的气息。",
+    "category": "利口酒",
+    "flavor": [
+      "柑橘",
+      "果香",
+      "香料",
+      "甜味",
+      "酒感"
+    ],
+    "uses": "常见于阿拉巴马猛击等果味长饮，加入果汁后再判断是否需要额外糖浆。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "soy-sauce": {
+    "name": "酱油",
+    "aliases": [
+      "豉油"
+    ],
+    "naming": "common",
+    "description": "能提供浓缩咸味和鲜味的发酵调味品。用量过多会压住其他香气，颜色也会迅速加深。",
+    "category": "调味品",
+    "flavor": [
+      "鲜味",
+      "咸味"
+    ],
+    "uses": "在咸鲜类饮品中逐滴添加，核对大豆及可能含有的小麦等过敏原。",
+    "storage": "按瓶标要求保存，保持瓶口清洁。",
+    "vessel": "other",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "sparkling-wine": {
+    "name": "起泡酒",
+    "aliases": [
+      "气泡酒",
+      "起泡葡萄酒"
+    ],
+    "naming": "common",
+    "description": "含二氧化碳的葡萄酒，常见有香槟、普罗塞克、卡瓦及法国各地的 Crémant。果香、酵母香、酸度和甜度因产品而异。",
+    "category": "葡萄酒",
+    "flavor": [
+      "清爽",
+      "气泡",
+      "果香"
+    ],
+    "uses": "本库的法式 75 用香槟，含羞草用普罗塞克。先预冷，临出杯再倒入以保留气泡。具体酒精度以瓶标为准。",
+    "storage": "使用专用起泡酒瓶塞封口冷藏，尽快用完。",
+    "vessel": "wine",
+    "estimated_color": "#f3de9c",
+    "strength_unverified": true
+  },
+  "spiced-brown-nectar": {
+    "name": "香料黑糖蜜露",
+    "aliases": [],
+    "naming": "editorial",
+    "description": "轻焙 1 根墨西哥肉桂、4 粒多香果和 3 粒丁香，加水 16 液体盎司浸泡约 10 分钟。捞出香料，加入墨西哥原蔗糖与深褐糖各 1 杯，大火加热溶糖至沸腾，再过滤放凉。",
+    "category": "甜味剂 › 糖浆 › 基础糖浆",
+    "flavor": [
+      "焦糖",
+      "香料",
+      "甜味",
+      "木香"
+    ],
+    "uses": "用于朗姆酒或威士忌饮品，先用少量试出糖蜜香与辛香的强度。",
+    "storage": "自制品装入洁净容器，标注日期并冷藏。商品糖浆按标签存放。",
+    "vessel": "syrup",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "spiced-wine-syrup": {
+    "name": "香料红酒糖浆",
+    "aliases": [],
+    "naming": "common",
+    "description": "红葡萄酒 1 杯半、褐糖 3/4 杯、肉桂 2 根与整粒丁香 1.5 茶匙入锅，小火微沸 5 至 10 分钟，冷却后密封冷藏。酒味减弱不代表酒精已完全去除。",
+    "category": "甜味剂 › 糖浆",
+    "flavor": [
+      "香料",
+      "果香",
+      "甜味"
+    ],
+    "uses": "适合需果干与暖香料气息的饮品，避免把它列作已确认零酒精的原料。",
+    "storage": "自制品装入洁净容器，标注日期并冷藏。商品糖浆按标签存放。",
+    "vessel": "syrup",
+    "estimated_color": "#812536",
+    "strength_unverified": true
+  },
+  "spices-seasonings": {
+    "name": "香料与调味品",
+    "aliases": [
+      "香辛料"
+    ],
+    "naming": "common",
+    "description": "肉桂、肉豆蔻、丁香带温暖甜香，小豆蔻、八角和辣椒可增加辛香或刺激感。",
+    "category": "香料与调味品",
+    "flavor": [
+      "香料"
+    ],
+    "uses": "可浸入基酒或糖浆，也能制成苦精或直接用作芳香装饰，注意控制接触时间。",
+    "storage": "干燥香料密封防潮，鲜料与调味酱按品种和包装要求保存。",
+    "vessel": "solid",
+    "estimated_color": "#a56936",
+    "strength_unverified": false
+  },
+  "spirits": {
+    "name": "烈酒",
+    "aliases": [
+      "蒸馏酒",
+      "基酒",
+      "Distilled spirits"
+    ],
+    "naming": "common",
+    "description": "以谷物、水果、甘蔗等富含糖或淀粉的原料发酵后蒸馏而成。不同烈酒的酒精度和主要香气差别很大。",
+    "category": "烈酒",
+    "flavor": [],
+    "uses": "先选基酒确定主体风格，再用酸、甜、苦和稀释调整平衡。按具体瓶标计算酒精度。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": "#f5f1df",
+    "strength_unverified": true
+  },
+  "st-germain": {
+    "name": "圣日耳曼接骨木花利口酒",
+    "aliases": [
+      "圣杰曼",
+      "接骨木花甜酒",
+      "St Germain",
+      "Elderflower liqueur"
+    ],
+    "naming": "common",
+    "description": "以春季采摘的黑接骨木花瓣制成的花香利口酒。原资料提到花期短，需轻柔运输以保留香气。",
+    "category": "利口酒",
+    "flavor": [
+      "花香",
+      "甜味"
+    ],
+    "uses": "可与金酒、起泡酒、白葡萄酒或苏打水搭配，少量即可带入甜味和花香。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "star-anise": {
+    "name": "八角",
+    "aliases": [
+      "大料",
+      "八角茴香"
+    ],
+    "naming": "common",
+    "description": "八角树的星形果实，气息接近甘草和茴香，香味浓烈。",
+    "category": "香料与调味品",
+    "flavor": [
+      "甜味",
+      "香料"
+    ],
+    "uses": "选用食用八角给热饮、糖浆增香或作装饰，浸渍后滤去整粒。",
+    "storage": "密封、防潮、避光，远离热源和有强烈气味的原料。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "strawberry": {
+    "name": "草莓",
+    "aliases": [
+      "鲜草莓"
+    ],
+    "naming": "common",
+    "description": "红色多汁浆果，果香清晰，成熟度影响甜度和酸度。",
+    "category": "果蔬",
+    "flavor": [
+      "果香",
+      "清爽",
+      "甜味"
+    ],
+    "uses": "去蒂后轻捣或搅打，配朗姆酒、青柠或气泡饮料，完整小果也可装饰。",
+    "storage": "拣去受损部分，妥善冷藏，使用前用流动清水洗净。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "strawberry-jam": {
+    "name": "草莓酱",
+    "aliases": [
+      "草莓果酱"
+    ],
+    "naming": "common",
+    "description": "将草莓和糖煮成的浓稠果酱，有些产品另含果胶与柠檬汁，能同时增加甜度和莓果香。",
+    "category": "果酱",
+    "flavor": [
+      "果香",
+      "甜味"
+    ],
+    "uses": "先用少量液体调散，再摇和或搅打。用于草莓代基里变体时注意减糖。",
+    "storage": "开瓶后按包装要求冷藏，用洁净匙取用。",
+    "vessel": "solid",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "strawberry-shrub-syrup": {
+    "name": "草莓果醋糖浆",
+    "aliases": [
+      "Strawberry shrub"
+    ],
+    "naming": "common",
+    "description": "将 1 磅成熟草莓洗净去蒂、切成四瓣，拌入 2 杯糖，轻压后加盖，室温放置 1 小时，再冷藏至少 1 天，原方建议 2 天，其间偶尔摇匀。加入 1 杯半苹果醋，压榨过滤后装瓶。",
+    "category": "甜味剂 › 糖浆",
+    "flavor": [
+      "果香",
+      "清爽",
+      "酸味",
+      "甜味"
+    ],
+    "uses": "加入苏打水、金酒或朗姆酒，兼顾草莓甜味和醋酸感。",
+    "storage": "装入洁净密封瓶冷藏，标注日期，出现异常发酵或霉变即弃用。",
+    "vessel": "syrup",
+    "estimated_color": "#bd2b47",
+    "strength_unverified": false
+  },
+  "strawberry-soda": {
+    "name": "草莓汽水",
+    "aliases": [
+      "草莓苏打"
+    ],
+    "naming": "common",
+    "description": "草莓风味的无酒精含气软饮料，甜味和果香突出，收尾略酸。",
+    "category": "饮料与汽水",
+    "flavor": [
+      "气泡",
+      "果香",
+      "清爽",
+      "甜味"
+    ],
+    "uses": "配伏特加或金酒制成长饮，也可作无酒精潘趣基底，冷藏后最后加入。",
+    "storage": "遵照标签保存。开瓶后冷藏并尽快用完，以免跑气。",
+    "vessel": "soda",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "strega": {
+    "name": "斯特雷加草本利口酒",
+    "aliases": [
+      "女巫酒",
+      "Liquore Strega",
+      "Witches liqueur"
+    ],
+    "naming": "editorial",
+    "description": "意大利贝内文托的亮黄色草本酒，又称“女巫酒”。原资料列出约 70 种植物，其中藏红花、薄荷与杜松子尤为突出。",
+    "category": "利口酒",
+    "flavor": [
+      "草本香",
+      "清爽",
+      "甜味"
+    ],
+    "uses": "可与柑橘汁、白兰地或金酒搭配，试调时比较辛香和草本香。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "sugar": {
+    "name": "白砂糖",
+    "aliases": [
+      "糖",
+      "白糖",
+      "方糖"
+    ],
+    "naming": "common",
+    "description": "普通白糖，用于增加甜度和调整酸苦平衡。方糖、细砂糖和糖粉的溶解速度不同。",
+    "category": "甜味剂",
+    "flavor": [
+      "甜味"
+    ],
+    "uses": "调莫吉托时，先将白糖与薄荷和青柠汁混合。古典有先用苦精润湿方糖再碾散的做法，本库这一版直接用基础糖浆。",
+    "storage": "密封、防潮、避光，远离热源和有强烈气味的原料。",
+    "vessel": "solid",
+    "estimated_color": "#fffbe9",
+    "strength_unverified": false
+  },
+  "sugarcane-based-spirits": {
+    "name": "甘蔗蒸馏酒",
+    "aliases": [
+      "甘蔗烈酒"
+    ],
+    "naming": "common",
+    "description": "以甘蔗汁、甘蔗糖浆或糖蜜发酵蒸馏的酒类，包括朗姆酒、卡莎萨和农业朗姆酒等，风味可从鲜草延伸至焦糖、香草和辛香。",
+    "category": "烈酒",
+    "flavor": [
+      "焦糖"
+    ],
+    "uses": "代基里、凯匹林纳与提基酒代表了不同风格，配对时按实际基酒比较。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": "#faf5d8",
+    "strength_unverified": false
+  },
+  "suze": {
+    "name": "苏兹龙胆酒",
+    "aliases": [
+      "苏兹",
+      "Suze Gentiane"
+    ],
+    "naming": "common",
+    "description": "主要靠龙胆根赋予苦味的开胃酒，根茎与草本气息突出。原库来源栏记作瑞士。品牌资料说明现今产地为法国南部蒂尔。",
+    "category": "利口酒 › 龙胆利口酒",
+    "flavor": [
+      "苦味",
+      "草本香"
+    ],
+    "uses": "本库的白尼格罗尼用苏兹搭配金酒和丽叶白开胃酒。也可以加冰、柠檬或苏打水，比较稀释后的龙胆苦味。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "swedish-punsch": {
+    "name": "瑞典潘趣利口酒",
+    "aliases": [
+      "瑞典朋趣酒",
+      "Arrack Punsch",
+      "Caloric Punch",
+      "Punssi",
+      "Punsch"
+    ],
+    "naming": "common",
+    "description": "以巴达维亚亚力酒为基础的北欧甜型利口酒，在瑞典尤其常见。此处指瓶装 Punsch，与多人份水果潘趣 Punch 不同。",
+    "category": "利口酒",
+    "flavor": [
+      "甜味"
+    ],
+    "uses": "与朗姆酒、柠檬或青柠结合时，可同时提供甜味和发酵香。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "sweet-vermouth": {
+    "name": "甜味美思",
+    "aliases": [
+      "红味美思",
+      "甜威末酒",
+      "甜型味美思",
+      "红威末酒",
+      "Rosso vermouth"
+    ],
+    "naming": "common",
+    "description": "以葡萄酒为基底的芳香加强酒，加入草本与香料调味。常见款色泽偏红，草本微苦与甜味交织。",
+    "category": "加强葡萄酒",
+    "flavor": [
+      "苦味",
+      "草本香",
+      "甜味"
+    ],
+    "uses": "用于尼格罗尼或曼哈顿，与金酒、威士忌和苦味开胃酒衔接。",
+    "storage": "开瓶后重新封好并冷藏，尽早用完以保留香气。",
+    "vessel": "wine",
+    "estimated_color": "#80351d",
+    "strength_unverified": false
+  },
+  "sweeteners": {
+    "name": "甜味剂",
+    "aliases": [
+      "糖类"
+    ],
+    "naming": "common",
+    "description": "从砂糖、基础糖浆到蜂蜜、龙舌兰糖浆和枫糖浆，除平衡酸苦之外，各自还会改变香气和口感。",
+    "category": "甜味剂",
+    "flavor": [
+      "甜味"
+    ],
+    "uses": "先区分浓度与黏度，再决定能否替换。含糖利口酒还会改变酒精度。",
+    "storage": "干糖注意防潮。自制稀释糖浆密封冷藏，包装产品按标签存放。",
+    "vessel": "syrup",
+    "estimated_color": "#dbb274",
+    "strength_unverified": false
+  },
+  "syrups": {
+    "name": "糖浆",
+    "aliases": [
+      "调味糖浆"
+    ],
+    "naming": "common",
+    "description": "将糖溶于水等液体得到的浓甜溶液。糖的比例、其他溶质和调味材料决定稠度、甜度与香气。",
+    "category": "甜味剂",
+    "flavor": [
+      "甜味"
+    ],
+    "uses": "可用于酸酒、长饮和无酒精饮料，记录配比时同时注明糖水比例和计量方式。",
+    "storage": "自制品装入洁净容器，标注日期并冷藏。商品糖浆按标签存放。",
+    "vessel": "syrup",
+    "estimated_color": "#edd391",
+    "strength_unverified": false
+  },
+  "tabasco": {
+    "name": "塔巴斯科辣椒酱",
+    "aliases": [
+      "辣椒仔",
+      "Tabasco sauce"
+    ],
+    "naming": "common",
+    "description": "以醋、塔巴斯科辣椒和盐制作的辣酱，酸、辣、咸三种味道集中。",
+    "category": "调味品",
+    "flavor": [
+      "香料",
+      "酸味"
+    ],
+    "uses": "血腥玛丽等番茄饮品中按滴添加，同时考虑已有盐分和柠檬酸度。",
+    "storage": "按瓶标存放，使用后清洁瓶口并拧紧瓶盖。",
+    "vessel": "other",
+    "estimated_color": "#d15328",
+    "strength_unverified": false
+  },
+  "tangerine-juice": {
+    "name": "柑橘汁（蜜橘）",
+    "aliases": [
+      "橘子汁",
+      "蜜橘汁",
+      "橘汁"
+    ],
+    "naming": "common",
+    "description": "以易剥皮的橘子榨汁，果香明快，有花香和轻柔草本、香柠檬般的气息。",
+    "category": "果蔬汁",
+    "flavor": [
+      "柑橘",
+      "花香",
+      "果香",
+      "草本香",
+      "清爽",
+      "甜味"
+    ],
+    "uses": "可与金酒、龙舌兰酒或起泡酒搭配，换用橙汁时注意香气和酸度差别。",
+    "storage": "现榨后尽快使用，暂存时用洁净容器加盖冷藏。市售产品遵照包装说明。",
+    "vessel": "juice",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "tawny-port": {
+    "name": "茶色波特酒",
+    "aliases": [
+      "托尼波特酒",
+      "Tawny"
+    ],
+    "naming": "common",
+    "description": "葡萄牙杜罗河谷的加强葡萄酒，经木桶氧化熟成呈琥珀色，口感圆润，带焦糖、坚果和果干风味。",
+    "category": "加强葡萄酒",
+    "flavor": [
+      "焦糖",
+      "果香",
+      "坚果",
+      "甜味",
+      "木香"
+    ],
+    "uses": "配陈年白兰地、威士忌或咖啡，为搅拌酒和甜点饮品增加厚度。",
+    "storage": "开瓶后重新封好并冷藏，尽早用完以保留香气。",
+    "vessel": "wine",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "tea": {
+    "name": "茶",
+    "aliases": [
+      "茶汤",
+      "茶水"
+    ],
+    "naming": "common",
+    "description": "不同茶叶与冲泡方式可带来花果、烟熏、泥土香或单宁的涩感。直接用茶汤会增加液量，用茶制糖浆会同时增甜，浸渍基酒则能让茶香与烈酒的风味结合。",
+    "category": "茶",
+    "flavor": [
+      "苦味",
+      "花香",
+      "草本香"
+    ],
+    "uses": "茶汤放凉后可作长饮基底。试配鲜果、蜂蜜或威士忌时，固定茶叶量，对照不同浸泡时间带来的浓淡和涩感。",
+    "storage": "干茶密闭防潮避异味。茶汤尽快使用，暂存时冷却后加盖冷藏。",
+    "vessel": "other",
+    "estimated_color": "#b66e30",
+    "strength_unverified": false
+  },
+  "tennessee-whiskey": {
+    "name": "田纳西威士忌",
+    "aliases": [
+      "田纳西州威士忌"
+    ],
+    "naming": "common",
+    "description": "美国田纳西州出产的威士忌。许多产品在入桶前经过糖枫木炭过滤或浸润，称为林肯郡工艺，口感较柔和。",
+    "category": "烈酒 › 威士忌",
+    "flavor": [
+      "酒感",
+      "木香"
+    ],
+    "uses": "配可乐、柠檬或蜂蜜调长饮，也可与波本分杯比较木桶香和收尾。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": "#b96b26",
+    "strength_unverified": false
+  },
+  "tequila": {
+    "name": "龙舌兰酒",
+    "aliases": [
+      "特基拉",
+      "特吉拉",
+      "特其拉"
+    ],
+    "naming": "common",
+    "description": "以蓝色龙舌兰为原料的墨西哥蒸馏酒，哈利斯科是著名产区，原库来源栏误记为南美洲。原料分全蓝色龙舌兰与混合型。酒款常见银色、金色、短期桶陈、陈年和特级陈年等风格。原文称 2006 年增加特级陈年类别，墨西哥龙舌兰酒监管委员会列明该等级须熟成至少 3 年。",
+    "category": "烈酒 › 梅斯卡尔",
+    "flavor": [
+      "酒感"
+    ],
+    "uses": "用于玛格丽特、帕洛玛和龙舌兰日出。按配方确认具体风格，桶陈会改变果香和木香。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": "#fff6df",
+    "strength_unverified": false
+  },
+  "tequila-anejo": {
+    "name": "陈年龙舌兰酒",
+    "aliases": [
+      "陈年特基拉",
+      "Añejo tequila",
+      "Tequila Anejo"
+    ],
+    "naming": "common",
+    "description": "Añejo 意为“陈年”，通常指橡木桶熟成至少 1 年、未满 3 年的龙舌兰酒。较年轻款有更多木桶带来的香气与质感。",
+    "category": "烈酒 › 梅斯卡尔 › 龙舌兰酒",
+    "flavor": [
+      "酒感",
+      "木香"
+    ],
+    "uses": "适合搭配苦精和少量甜味剂，也可替换部分威士忌调古典变体。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "tequila-blanco": {
+    "name": "银龙舌兰酒",
+    "aliases": [
+      "白龙舌兰酒",
+      "银特基拉",
+      "Tequila Silver",
+      "Tequila Plata",
+      "Blanco tequila"
+    ],
+    "naming": "common",
+    "description": "通常不经木桶陈年或只短期熟成的透明龙舌兰酒，蓝色龙舌兰本身的植物和清甜香气较突出。",
+    "category": "烈酒 › 梅斯卡尔 › 龙舌兰酒",
+    "flavor": [
+      "草本香",
+      "甜味"
+    ],
+    "uses": "玛格丽特常用它配青柠汁与橙味利口酒。配葡萄柚汽水也能保留清晰的基酒轮廓。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "tequila-extra-anejo": {
+    "name": "特级陈年龙舌兰酒",
+    "aliases": [
+      "超陈年特基拉",
+      "Extra Añejo",
+      "Extra Anejo",
+      "Tequila Extra Anejo"
+    ],
+    "naming": "common",
+    "description": "橡木桶熟成至少 3 年的龙舌兰酒，木香与香料气息通常更为突出，酒体浓厚。",
+    "category": "烈酒 › 梅斯卡尔 › 龙舌兰酒",
+    "flavor": [
+      "浓郁",
+      "木香"
+    ],
+    "uses": "适合少量对比品尝。调酒时用简洁的配伍，避免过多甜味掩盖桶香。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": "#b97328",
+    "strength_unverified": false
+  },
+  "tequila-reposado": {
+    "name": "短期桶陈龙舌兰酒",
+    "aliases": [
+      "微陈龙舌兰酒",
+      "休养型龙舌兰酒",
+      "Reposado"
+    ],
+    "naming": "common",
+    "description": "Reposado 有“休息过”的意思。经一段时间橡木桶熟成，风格介于清新的银龙舌兰和木香更重的陈年酒之间。",
+    "category": "烈酒 › 梅斯卡尔 › 龙舌兰酒",
+    "flavor": [
+      "木香"
+    ],
+    "uses": "配橙味利口酒、青柠或龙舌兰糖浆，对比银龙舌兰版本的口感变化。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "teranino": {
+    "name": "特拉尼诺红酒利口酒",
+    "aliases": [],
+    "naming": "editorial",
+    "description": "克罗地亚伊斯特里亚常见的利口酒，以特兰红葡萄酒搭配水果或葡萄渣白兰地，加糖并用肉桂、丁香、八角、柠檬或香草等增香。酒色宝红，带果香与草本气息。",
+    "category": "利口酒",
+    "flavor": [
+      "果香",
+      "草本香",
+      "香料",
+      "甜味"
+    ],
+    "uses": "冰镇或加冰饮用，也可用柑橘和苏打水做成长饮。",
+    "storage": "遵照瓶标存放，开瓶后宜避光冷藏。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "ting": {
+    "name": "廷牌葡萄柚汽水",
+    "aliases": [
+      "Ting grapefruit soda"
+    ],
+    "naming": "editorial",
+    "description": "有葡萄柚香气的无酒精含气饮料，清爽微甜。原库将产地记作马来西亚，经典 Ting 葡萄柚汽水来自牙买加，请按包装核对。",
+    "category": "饮料与汽水",
+    "flavor": [
+      "柑橘",
+      "果香",
+      "草本香",
+      "清爽",
+      "甜味",
+      "气泡"
+    ],
+    "uses": "与朗姆酒或龙舌兰酒搭配，先冷藏再倒入，保留气泡。",
+    "storage": "遵照标签保存。开瓶后冷藏并尽快用完，以免跑气。",
+    "vessel": "soda",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "tomato-juice": {
+    "name": "番茄汁",
+    "aliases": [
+      "西红柿汁"
+    ],
+    "naming": "common",
+    "description": "番茄榨出的果蔬汁，兼有果酸、鲜味和一定稠度，市售产品可能已加盐。",
+    "category": "果蔬汁",
+    "flavor": [
+      "鲜味",
+      "酸味"
+    ],
+    "uses": "血腥玛丽的主体原料。配辣酱、伍斯特酱和柠檬汁时分次调味。",
+    "storage": "现榨后尽快使用，暂存时用洁净容器加盖冷藏。市售产品遵照包装说明。",
+    "vessel": "juice",
+    "estimated_color": "#c63927",
+    "strength_unverified": false
+  },
+  "tonic": {
+    "name": "汤力水",
+    "aliases": [
+      "通宁水",
+      "奎宁水",
+      "Tonic water"
+    ],
+    "naming": "common",
+    "description": "以奎宁带来标志性苦味的碳酸饮料。传统款通常也含糖，甜度、苦度和柑橘香因产品而异。",
+    "category": "饮料与汽水",
+    "flavor": [
+      "苦味",
+      "气泡",
+      "草本香"
+    ],
+    "uses": "金汤力常用它衬托杜松与植物香。冷藏后沿杯壁加，和普通苏打水的苦甜差别明显。",
+    "storage": "遵照标签保存。开瓶后冷藏并尽快用完，以免跑气。",
+    "vessel": "soda",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "triple-sec": {
+    "name": "橙味利口酒",
+    "aliases": [
+      "三秒橙酒",
+      "干型橙味利口酒",
+      "白橙皮酒"
+    ],
+    "naming": "common",
+    "description": "以橙皮赋味的甜型利口酒，常以中性烈酒浸渍橙皮再制成。各品牌的酒精度和糖度均有差别。",
+    "category": "利口酒 › 库拉索橙酒",
+    "flavor": [
+      "苦味",
+      "柑橘",
+      "果香",
+      "甜味",
+      "酒感"
+    ],
+    "uses": "玛格丽特和边车用它平衡鲜柑橘汁的酸味。本库的大都会指定君度，属于这一类橙味利口酒。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "tucupi-infused-gin": {
+    "name": "图库皮浸渍金酒",
+    "aliases": [
+      "Tucupi gin"
+    ],
+    "naming": "editorial",
+    "description": "图库皮是巴西亚马孙地区经专门处理的木薯调味原料，带酸、泥土与鲜味。原方以 10 克食用成品图库皮粉与 24 液体盎司金酒浸渍 24 小时后过滤。",
+    "category": "烈酒 › 金酒",
+    "flavor": [
+      "草本香",
+      "酸味"
+    ],
+    "uses": "用于马天尼和酸酒的咸鲜变体。只用合规成品调味粉，切勿用生木薯汁替代。",
+    "storage": "依成品原料要求密封保存，标注制作日期和基酒。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "umeshu": {
+    "name": "日本梅酒",
+    "aliases": [
+      "青梅酒",
+      "梅子酒"
+    ],
+    "naming": "common",
+    "description": "日本传统果味酒，以梅、糖和烧酒或白兰地等浸渍而成。常选还未完全成熟的青梅，让梅子的酸涩与糖的甜味形成对比。不同酒款的熟成时间差异较大，果香和口感也随之变化。",
+    "category": "利口酒",
+    "flavor": [
+      "果香",
+      "酸味",
+      "甜味"
+    ],
+    "uses": "可加冰或苏打水，调入清酒、柑橘汁时先比较甜酸度。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "underberg": {
+    "name": "安德卑格苦酒",
+    "aliases": [
+      "安德伯格",
+      "Underberg Kräuterbitter"
+    ],
+    "naming": "common",
+    "description": "德国莱茵贝格出产的草本苦酒，家族配方使用多地芳香植物，并在橡木桶中熟成数月。味道浓缩、苦香持久。",
+    "category": "苦精",
+    "flavor": [
+      "苦味",
+      "草本香"
+    ],
+    "uses": "在需要鲜明药草苦味时少量点入，和一般用滴口量取的苦精区分用量。",
+    "storage": "用后拧紧瓶盖，避光放置，保持滴口清洁。",
+    "vessel": "bitters",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "vanilla-extract": {
+    "name": "香草精",
+    "aliases": [
+      "香草萃取液",
+      "香荚兰提取物"
+    ],
+    "naming": "common",
+    "description": "以水和乙醇等浸提香草荚中的芳香成分制成。市售产品的酒精含量不同，不能默认零酒精。",
+    "category": "调味品",
+    "flavor": [
+      "香料"
+    ],
+    "uses": "用于咖啡、奶饮或热带果味配方时按滴添加，避免香气过重。",
+    "storage": "按瓶标密封避光保存，保持滴口洁净。",
+    "vessel": "other",
+    "estimated_color": "#703d20",
+    "strength_unverified": true
+  },
+  "vanilla-syrup": {
+    "name": "香草糖浆",
+    "aliases": [
+      "香草荚糖浆"
+    ],
+    "naming": "common",
+    "description": "将香草荚的香气浸入糖水制成，甜味中有温暖柔和的香草气息。",
+    "category": "甜味剂 › 糖浆 › 基础糖浆",
+    "flavor": [
+      "甜味"
+    ],
+    "uses": "可配咖啡、伏特加和百香果。与香草精相比，香草糖浆会明显提高甜度。",
+    "storage": "自制品装入洁净容器，标注日期并冷藏。商品糖浆按标签存放。",
+    "vessel": "syrup",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "vanilla-vodka": {
+    "name": "香草伏特加",
+    "aliases": [
+      "香草味伏特加"
+    ],
+    "naming": "common",
+    "description": "以香草风味调制的伏特加，保留基酒酒感，同时带入温暖的甜香。",
+    "category": "烈酒 › 伏特加",
+    "flavor": [
+      "甜味"
+    ],
+    "uses": "与百香果、咖啡或浓甜利口酒搭配，注意产品是否已经加糖。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "vermouth-bianco": {
+    "name": "白味美思",
+    "aliases": [
+      "甜白味美思",
+      "Bianco vermouth",
+      "Blanc vermouth"
+    ],
+    "naming": "common",
+    "description": "浅色而偏甜的芳香葡萄酒，常见柑橘、浆果、桃、杏、香草和蜂蜜的香气，尾味略带草本苦感。外观接近干味美思，甜度却较高。原库提到的 1910 年是 MARTINI Bianco 的上市年份，不能据此断定整个白味美思类别的起源。",
+    "category": "加强葡萄酒",
+    "flavor": [
+      "柑橘",
+      "果香",
+      "草本香",
+      "甜味"
+    ],
+    "uses": "本库的白尼格罗尼把白味美思列为丽叶白开胃酒的替代项。若在马天尼变体中用它替换干味美思，留意甜度会随之改变。",
+    "storage": "开瓶后重新封好并冷藏，尽早用完以保留香气。",
+    "vessel": "wine",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "vodka": {
+    "name": "伏特加",
+    "aliases": [
+      "伏特加酒",
+      "俄得克"
+    ],
+    "naming": "common",
+    "description": "伏特加多用谷物或马铃薯发酵、蒸馏而成，也有以水果为原料的版本。蒸馏后通常经过过滤，再加水调至所需酒精度。酒液无色透明，味道和香气相对中性。",
+    "category": "烈酒",
+    "flavor": [
+      "酒感"
+    ],
+    "uses": "在螺丝起子、莫斯科骡子和大都会中提供酒体，便于突出果汁或姜的风味。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "vodka-citron": {
+    "name": "柠檬伏特加",
+    "aliases": [
+      "柠檬味伏特加",
+      "Citron vodka"
+    ],
+    "naming": "common",
+    "description": "加入柠檬风味的伏特加，具有清晰的柑橘香，保留基酒的酒感。",
+    "category": "烈酒 › 伏特加",
+    "flavor": [
+      "柑橘",
+      "果香",
+      "清爽"
+    ],
+    "uses": "可与蔓越莓汁、橙味利口酒和青柠汁试调大都会变体。本库的大都会列普通伏特加，柠檬伏特加也不能等量代替酸味果汁。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "walnut-liqueur": {
+    "name": "核桃利口酒",
+    "aliases": [
+      "胡桃酒",
+      "Nocino",
+      "Nüssenschnaps",
+      "Noix"
+    ],
+    "naming": "common",
+    "description": "阿尔卑斯地区传统上在圣诞季饮用的坚果利口酒。意大利常称 Nocino，法语资料中可见 Noix。原资料以奥地利 Nux Alpina 为例，选用尚青的核桃浸入葡萄白兰地，再用香料和高山草本增香，尾韵醇厚。",
+    "category": "利口酒",
+    "flavor": [
+      "浓郁",
+      "坚果",
+      "甜味"
+    ],
+    "uses": "适合与深色烈酒、雪莉、甜味美思或咖啡搭配，也可少量加入奶饮。留意坚果过敏。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "water": {
+    "name": "水",
+    "aliases": [
+      "饮用水",
+      "清水"
+    ],
+    "naming": "common",
+    "description": "调酒用饮用水。直接添加的水和冰块融化产生的水都会改变浓度、温度与口感。",
+    "category": "饮料与汽水",
+    "flavor": [
+      "清爽"
+    ],
+    "uses": "用于调糖浆、批量预稀释或热饮。记录实验时把直接用水与估算冰融量分开。",
+    "storage": "使用符合饮用要求的水，放在清洁容器中，避免串味。",
+    "vessel": "other",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "whiskey": {
+    "name": "威士忌",
+    "aliases": [
+      "Whisky"
+    ],
+    "naming": "common",
+    "description": "以大麦、玉米、黑麦或小麦等谷物为原料，经糖化、发酵、蒸馏后多用橡木桶熟成的烈酒。谷物配比、蒸馏方式、木桶类型和熟成时间都会影响香气与口感，既可纯饮、加冰，也可用来调鸡尾酒。",
+    "category": "烈酒",
+    "flavor": [
+      "酒感",
+      "木香"
+    ],
+    "uses": "用于古典、曼哈顿、威士忌酸等配方。比较波本、黑麦和苏格兰威士忌时，保持其余配比相同。",
+    "storage": "盖紧瓶塞，直立避光存放，远离热源。",
+    "vessel": "spirit",
+    "estimated_color": "#c37b2c",
+    "strength_unverified": false
+  },
+  "white-peach-puree": {
+    "name": "白桃泥",
+    "aliases": [
+      "白桃果蓉",
+      "白桃果泥"
+    ],
+    "naming": "common",
+    "description": "白桃果肉压碎、搅打或过筛形成的果泥，兼有桃香、甜味和绵密质地。",
+    "category": "果泥",
+    "flavor": [
+      "果香",
+      "甜味"
+    ],
+    "uses": "贝利尼以白桃泥搭配普罗塞克。先把果泥冷却拌匀，再分次补入起泡酒。",
+    "storage": "现制果泥加盖冷藏并及时使用，冷冻果泥按包装要求存放。",
+    "vessel": "juice",
+    "estimated_color": "#ffdeca",
+    "strength_unverified": false
+  },
+  "white-wine": {
+    "name": "白葡萄酒",
+    "aliases": [
+      "静止白葡萄酒"
+    ],
+    "naming": "common",
+    "description": "通常在发酵前或发酵早期分离葡萄皮，颜色浅淡。风格可清脆轻盈，也可饱满复杂，常见品种有霞多丽、长相思、雷司令和灰皮诺。",
+    "category": "葡萄酒",
+    "flavor": [
+      "清爽",
+      "果香"
+    ],
+    "uses": "可与黑加仑利口酒调制基尔，或和水果、苏打水制作长饮。先查看干甜度。",
+    "storage": "开瓶后重新封好并冷藏，尽早用完以保留香气。",
+    "vessel": "wine",
+    "estimated_color": null,
+    "strength_unverified": false
+  },
+  "wines": {
+    "name": "葡萄酒",
+    "aliases": [
+      "葡萄酿造酒"
+    ],
+    "naming": "common",
+    "description": "红、白和桃红静止葡萄酒可提供果酸、果香、单宁及酒体。起泡酒贡献气泡，雪莉与波特等加强酒可带来坚果、氧化熟成或浓郁果干气息。",
+    "category": "葡萄酒",
+    "flavor": [
+      "果香",
+      "浓郁",
+      "坚果"
+    ],
+    "uses": "桑格利亚、葡萄酒苏打长饮和低度搅拌酒常用，具体强度按酒标确认。",
+    "storage": "开瓶后重新封好并冷藏，尽早用完以保留香气。",
+    "vessel": "wine",
+    "estimated_color": "#b1415f",
+    "strength_unverified": true
+  },
+  "worcestershire-sauce": {
+    "name": "伍斯特酱",
+    "aliases": [
+      "喼汁",
+      "英国黑醋",
+      "辣酱油",
+      "Worcester sauce"
+    ],
+    "naming": "common",
+    "description": "起源于英国伍斯特的发酵液体调味品，咸鲜中带酸和香料味。不同产品的配料与盐分会有差别。",
+    "category": "调味品",
+    "flavor": [
+      "酸味",
+      "鲜味",
+      "咸味"
+    ],
+    "uses": "在血腥玛丽等咸鲜鸡尾酒中按滴或振调味，留意鱼类等过敏原。",
+    "storage": "按瓶标要求密封存放，用后擦净瓶口。",
+    "vessel": "other",
+    "estimated_color": "#462418",
+    "strength_unverified": false
+  },
+  "yellow-chartreuse": {
+    "name": "黄查特酒",
+    "aliases": [
+      "黄查特",
+      "黄夏特勒兹",
+      "Chartreuse jaune"
+    ],
+    "naming": "common",
+    "description": "法国加尔都西会修士制作的黄色草本利口酒。植物、花香和辛香中带蜂蜜般的甜味，整体比绿查特酒温和。品牌官网列为 43%，原库记为 40%，不同版本请按瓶标核对。",
+    "category": "利口酒",
+    "flavor": [
+      "花香",
+      "草本香",
+      "香料",
+      "甜味",
+      "酒感"
+    ],
+    "uses": "适合与金酒、威士忌或柠檬搭配。与绿查特互换时注意甜度、酒精度和草本强度。",
+    "storage": "按瓶标要求密封避光保存，开瓶后擦净瓶口。",
+    "vessel": "liqueur",
+    "estimated_color": "#edc332",
+    "strength_unverified": true
+  }
+}
