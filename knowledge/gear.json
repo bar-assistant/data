@@ -1,0 +1,580 @@
+{
+  "glasses": {
+    "Cocktail": {
+      "name": "鸡尾酒杯",
+      "model": "cocktail",
+      "capacity": 150,
+      "range": "90–300",
+      "description": "细长杯脚托起倒锥形杯身。宽口让香气靠近鼻尖，细脚让手指避开酒液。",
+      "usage": "适合冰镇后滤去冰块、小口饮用的短饮。倒酒前先冷却杯壁，液面留在杯沿内。",
+      "caution": "杯口大、液面浅，端杯时握住杯脚，避免过满。",
+      "techniques": [
+        "chill",
+        "strain"
+      ]
+    },
+    "Lowball": {
+      "name": "古典杯",
+      "model": "rocks",
+      "capacity": 250,
+      "range": "180–300",
+      "description": "矮直杯身配厚底，重心低，杯口足以容纳一块较大的冰。",
+      "usage": "适合加冰直调或以烈酒为主的短饮。大冰块让持续稀释更易控制。",
+      "caution": "需要捣压时先确认杯底坚实无裂痕。用冰夹顺杯壁放下大冰。",
+      "techniques": [
+        "build",
+        "ice"
+      ]
+    },
+    "Highball": {
+      "name": "高球杯",
+      "model": "highball",
+      "capacity": 330,
+      "range": "240–350",
+      "description": "细高的直筒杯，通常比古典杯窄，能叠放数块冰。",
+      "usage": "适合基酒加苏打水、汤力水或果汁的长饮。窄口缩小液面的暴露面积。",
+      "caution": "先留足补气泡饮品的位置，最后从杯壁缓慢添入。",
+      "techniques": [
+        "build",
+        "top"
+      ]
+    },
+    "Shot": {
+      "name": "烈酒杯",
+      "model": "shot",
+      "capacity": 60,
+      "range": "30–60",
+      "description": "杯身短小、杯底较厚，内腔多为直筒或略向上张开。",
+      "usage": "适合小份分层饮品。用杯口与各层的相对高度检查分层。",
+      "caution": "未标定的杯子不能代替量酒器。分层时让勺背靠近液面。",
+      "techniques": [
+        "layer",
+        "measure"
+      ]
+    },
+    "Coupe": {
+      "name": "碟形鸡尾酒杯",
+      "model": "coupe",
+      "capacity": 210,
+      "range": "180–240",
+      "description": "浅而圆的碗形杯身，细长的杯脚，弧形杯壁向外舒展。",
+      "usage": "常用于滤去冰块的酸味酒或带泡沫的短饮。较大的表面便于闻香和观察泡沫。",
+      "caution": "提前冷杯，倒酒时照顾泡沫高度。拿杯脚以免升温。",
+      "techniques": [
+        "chill",
+        "doubleStrain"
+      ]
+    },
+    "Margarita": {
+      "name": "玛格丽特杯",
+      "model": "margarita",
+      "capacity": 300,
+      "range": "200–350",
+      "description": "细脚上方有两个连通的弧面，外圈宽阔，中心较深。",
+      "usage": "宽杯沿适合做半圈盐边，杯腹可容纳搅打出的冰沙。",
+      "caution": "只润湿外沿，保留一段干净杯口供客人选择。",
+      "techniques": [
+        "rim",
+        "shake"
+      ]
+    },
+    "Wine": {
+      "name": "葡萄酒杯",
+      "model": "wine",
+      "capacity": 450,
+      "range": "300–550",
+      "description": "收口的球形杯肚通过长杯脚与底座相连。",
+      "usage": "适合有葡萄酒香气的长饮和斯普里茨。较大的杯肚给冰和水果留出空间。",
+      "caution": "容量是满杯值，闻香和搅动需要留空。避免在薄壁杯中用力捣压。",
+      "techniques": [
+        "build",
+        "top"
+      ]
+    },
+    "Champagne": {
+      "name": "香槟笛形杯",
+      "model": "flute",
+      "capacity": 180,
+      "range": "150–250",
+      "description": "高而窄的杯肚与长杯脚构成直立的笛形轮廓。",
+      "usage": "适合气泡酒收尾。狭长杯身便于观察气泡上升，减少表面扰动。",
+      "caution": "先倒入调好的基底，再分次轻添起泡酒，等待泡沫回落。",
+      "techniques": [
+        "chill",
+        "top"
+      ]
+    },
+    "Hurricane": {
+      "name": "飓风杯",
+      "model": "hurricane",
+      "capacity": 590,
+      "range": "400–600",
+      "description": "杯肚圆润、腰身内收，杯口向外张开，下有短脚。",
+      "usage": "适合水果长饮或碎冰鸡尾酒，杯口便于安排大块水果装饰。",
+      "caution": "官方记录的容量字段为 150 ml，英文简介另写约 20 美制液盎司。操作台按后者估算，实作请量杯。",
+      "techniques": [
+        "blend",
+        "ice"
+      ]
+    },
+    "Nick and Nora": {
+      "name": "尼克与诺拉杯",
+      "model": "nick-nora",
+      "capacity": 160,
+      "range": "120–180",
+      "description": "较深的圆弧形杯肚略向内收，杯口比碟形杯小，杯脚细长。",
+      "usage": "适合清澈无冰的小份短饮。收口可聚拢香气，端送时也较稳。",
+      "caution": "先预冷，留出悬挂果皮的位置。大块装饰会挤占杯内空间。",
+      "techniques": [
+        "stir",
+        "strain"
+      ]
+    },
+    "Fizzio": {
+      "name": "菲齐奥杯",
+      "model": "fizzio",
+      "capacity": 210,
+      "range": null,
+      "description": "宽而平的浅碗由细杯脚支撑，杯沿开阔。",
+      "usage": "适合铺展细密的泡沫，或在宽阔液面上放轻巧装饰。",
+      "caution": "容量随具体款式变化。先把泡沫沉降后的液量考虑进去，再决定倒入多少。",
+      "techniques": [
+        "foam",
+        "garnish"
+      ]
+    },
+    "Julep": {
+      "name": "朱利普杯",
+      "model": "julep-cup",
+      "capacity": 350,
+      "range": "300–400",
+      "description": "金属直壁略向杯口张开，底部有窄圈，杯壁导热快。",
+      "usage": "常用于薄荷与碎冰的组合。冷却后的杯壁容易形成冷凝水。",
+      "caution": "握住杯底或杯沿，碎冰分次填实，薄荷留在鼻尖附近。",
+      "techniques": [
+        "ice",
+        "muddle"
+      ]
+    },
+    "Absinthe": {
+      "name": "苦艾酒杯",
+      "model": "absinthe",
+      "capacity": 280,
+      "range": null,
+      "description": "杯脚上方带球形或收腰的量酒区，杯身向上展开。",
+      "usage": "底部的小腔便于看清酒与水的比例，适合观察稀释后的浑浊变化。",
+      "caution": "不同款式的储液区大小不一，先用量酒器校准。",
+      "techniques": [
+        "measure",
+        "build"
+      ]
+    },
+    "Glass mug": {
+      "name": "玻璃马克杯",
+      "model": "glass-mug",
+      "capacity": 450,
+      "range": "300–500",
+      "description": "厚壁直立并带侧把手，透明杯身便于观察配料和液位。",
+      "usage": "适合长饮、热饮或大份果味饮料，可捏住杯柄减少手温影响。",
+      "caution": "热饮必须确认材质耐热，避免骤冷骤热。",
+      "techniques": [
+        "build",
+        "stir"
+      ]
+    },
+    "Copper mug": {
+      "name": "铜马克杯",
+      "model": "copper-mug",
+      "capacity": 480,
+      "range": "350–500",
+      "description": "有把手的圆腹金属杯，外表常为铜色或带锤纹。",
+      "usage": "经典搭配是莫斯科骡子。杯沿能迅速传递冰凉触感，容量足以加入姜汁啤酒与冰。",
+      "caution": "酸性饮品选用食品接触面有合适内衬的杯子，内衬破损时更换。",
+      "techniques": [
+        "ice",
+        "top"
+      ]
+    },
+    "Tiki": {
+      "name": "提基杯",
+      "model": "tiki",
+      "capacity": 480,
+      "range": null,
+      "description": "常为厚壁陶瓷，杯身带浮雕，内腔形状随设计而异。",
+      "usage": "适合热带长饮与碎冰，稳固的杯口可支撑成组水果装饰。",
+      "caution": "不透明杯壁会遮挡液位。先用水量出实际容量，再安排冰量。",
+      "techniques": [
+        "ice",
+        "garnish"
+      ]
+    },
+    "Coconut shell": {
+      "name": "椰壳杯",
+      "model": "coconut",
+      "capacity": 500,
+      "range": null,
+      "description": "椰壳内腔不规则，外壁呈天然纹理，开口较宽。",
+      "usage": "适合椰子、朗姆酒和热带水果风味的长饮。",
+      "caution": "检查内壁和底座稳定性，使用洁净、适合食品接触的容器。",
+      "techniques": [
+        "blend",
+        "garnish"
+      ]
+    },
+    "Double Old Fashioned": {
+      "name": "双古典杯",
+      "model": "double-rocks",
+      "capacity": 380,
+      "range": "300–450",
+      "description": "比古典杯更宽、更深，保留厚底，能放入大冰球。",
+      "usage": "适合需要较多碎冰或多种辅料的岩石杯饮品。",
+      "caution": "容量增加并不代表应把烈酒用量加倍。",
+      "techniques": [
+        "ice",
+        "build"
+      ]
+    },
+    "Martini": {
+      "name": "马天尼杯",
+      "model": "martini",
+      "capacity": 200,
+      "range": "120–240",
+      "description": "细脚与宽阔的 V 形杯身相连，杯壁直且向外张开。",
+      "usage": "适合冷却、过滤后直接装杯的清澈短饮，宽口突出表面果皮精油。",
+      "caution": "装杯后液温回升较快，完成搅拌再取出预冷杯。",
+      "techniques": [
+        "chill",
+        "express"
+      ]
+    },
+    "Collins": {
+      "name": "柯林斯杯",
+      "model": "collins",
+      "capacity": 400,
+      "range": "300–450",
+      "description": "高而纤长的直壁杯，通常比同系列的高球杯更高。",
+      "usage": "适合带柑橘和苏打水的长饮。冰柱之间可保留充足的气泡饮料空间。",
+      "caution": "用吧勺从杯底轻提一次即可，不要快速反复搅动。",
+      "techniques": [
+        "top",
+        "build"
+      ]
+    },
+    "Punch bowl": {
+      "name": "潘趣碗",
+      "model": "punch-bowl",
+      "capacity": 4000,
+      "range": "4 000（本模型）",
+      "description": "大开口、圆腹、矮底座的分享容器。画面按比例缩放，便于同时看到碗沿和液面。",
+      "usage": "适合多人份潘趣酒或批量预调。先调好基底，临上桌再加入冰块和气泡饮料，分装入小杯。",
+      "caution": "支撑底座端取，留出加冰和舀取的空间。模型为常温器具，不能用于直接加热。",
+      "techniques": [
+        "build",
+        "stir",
+        "top"
+      ]
+    }
+  },
+  "utensils": {
+    "Mixing glass": {
+      "name": "调酒杯",
+      "model": "mixing",
+      "description": "厚底玻璃杯，带导流嘴，常配长柄吧勺。",
+      "usage": "先量酒，再补冰。沿杯壁搅拌后用滤冰器拦冰出酒。",
+      "caution": "不要把出酒嘴当作滤网，也不要用勺柄撞击薄壁。",
+      "techniques": [
+        "stir",
+        "strain"
+      ]
+    },
+    "Shaker": {
+      "name": "波士顿摇酒壶",
+      "model": "boston",
+      "description": "由两个口径不同的金属杯组成，合拢后形成密封空间。",
+      "usage": "先确认接合处密封，手掌护住两端，再让冰从壶底往复到壶顶。",
+      "caution": "碳酸原料不能密封摇和。出酒时需要单独的滤冰器。",
+      "techniques": [
+        "shake",
+        "dryShake"
+      ]
+    },
+    "Bar spoon": {
+      "name": "吧勺",
+      "model": "spoon",
+      "description": "小勺头连接细长的螺旋柄，有些款式一端带平底。",
+      "usage": "勺背贴住杯内壁，用手指让勺柄平稳转动。分层时以勺背分散液流。",
+      "caution": "吧勺的实际容量不统一，小剂量请先校准。",
+      "techniques": [
+        "stir",
+        "layer"
+      ]
+    },
+    "Julep Strainer": {
+      "name": "朱利普滤冰器",
+      "model": "julep",
+      "description": "碗状金属滤片有成排孔眼，手柄朝外。",
+      "usage": "斜靠调酒杯内壁，按住滤片，倾斜杯身使酒液从小孔流出。",
+      "caution": "若口径不合，冰会从边缘滑出。先用空杯检查贴合度。",
+      "techniques": [
+        "strain",
+        "stir"
+      ]
+    },
+    "Hawthorne Strainer": {
+      "name": "霍桑滤冰器",
+      "model": "hawthorne",
+      "description": "平板下方有一圈弹簧，侧耳能架在杯口。",
+      "usage": "弹簧朝壶内，食指固定滤片，调节滤片与杯壁的间距控制流速。",
+      "caution": "滤器没按稳会跟冰一起滑落。用后拆下弹簧清洗果渣。",
+      "techniques": [
+        "strain",
+        "doubleStrain"
+      ]
+    },
+    "Mesh Strainer": {
+      "name": "细滤网",
+      "model": "fine",
+      "description": "手持细密金属网，常见半球形或锥形。",
+      "usage": "架在成品杯上方，与第一道滤冰器配合，去掉细冰、果肉或草本碎屑。",
+      "caution": "滤网太满时先减慢液流。用力挤压会把细渣带进杯里。",
+      "techniques": [
+        "doubleStrain",
+        "foam"
+      ]
+    },
+    "Atomizer": {
+      "name": "喷雾瓶",
+      "model": "atomizer",
+      "description": "小瓶上带按压泵和雾化喷头。",
+      "usage": "在杯壁或液面薄喷食用芳香材料，先在空杯试喷，再决定剂量。",
+      "caution": "只用食品级专用喷瓶，标明内容物，避开人脸和火源。",
+      "techniques": [
+        "prep",
+        "garnish"
+      ]
+    },
+    "Muddler": {
+      "name": "捣棒",
+      "model": "muddler",
+      "description": "短粗实心柄，底面有平头和带齿两类。",
+      "usage": "握住中下部，在坚固容器中向下轻压。草本用平头，果肉可适当旋转。",
+      "caution": "薄荷叶不必碾碎。避免用尖齿压薄杯底或刮出果皮白瓤的苦味。",
+      "techniques": [
+        "muddle"
+      ]
+    },
+    "Jigger": {
+      "name": "双头量酒器",
+      "model": "jigger",
+      "description": "两只容量不同的锥杯背靠背相连，常带内刻度。",
+      "usage": "夹住细腰保持水平，视线与刻度平齐。接近目标时收小液流，倒净后再量下一份。",
+      "caution": "核对刻度和单位，不能用不同品牌的满杯容量互相代替。",
+      "techniques": [
+        "measure"
+      ]
+    },
+    "Zester": {
+      "name": "刨皮器",
+      "model": "zester",
+      "description": "细窄金属刨面带锋利小孔，接长柄。",
+      "usage": "将洗净的柑橘在刨面轻轻擦过，取外层彩色皮屑。",
+      "caution": "刨到白瓤前换位置。清洗时沿刀口方向用刷子轻刷。",
+      "techniques": [
+        "prep",
+        "garnish"
+      ]
+    },
+    "Channel knife": {
+      "name": "沟槽刀",
+      "model": "channel-knife",
+      "description": "带小型弯曲刀槽的短柄刀具。",
+      "usage": "在柑橘表面匀速划出细长果皮条，绕棒定形后装饰。",
+      "caution": "先擦干果皮，避免刀口朝向手指。过深会带上白瓤。",
+      "techniques": [
+        "express",
+        "garnish"
+      ]
+    },
+    "Y Peeler": {
+      "name": "Y 形削皮器",
+      "model": "peeler",
+      "description": "横向浮动刀片装在 Y 形框架上。",
+      "usage": "稳住洗净的果实，薄削宽片，彩色一面朝杯口弯折以释放精油。",
+      "caution": "沿远离手指的方向削取。白瓤太多会使果皮难以弯折。",
+      "techniques": [
+        "express",
+        "garnish"
+      ]
+    },
+    "Bar knife": {
+      "name": "吧台小刀",
+      "model": "bar-knife",
+      "description": "短刃小刀，便于切果片与修整果皮。",
+      "usage": "在防滑砧板上固定水果，切出厚度相近的果片，再切杯口卡槽。",
+      "caution": "不要在手心切装饰，也不要在杯沿直接修剪。",
+      "techniques": [
+        "prep",
+        "garnish"
+      ]
+    },
+    "Ice carving knife": {
+      "name": "修冰刀",
+      "model": "ice-knife",
+      "description": "厚背刀身适合修整大块冰的边缘。",
+      "usage": "使用专用防滑工作面和防护设备。家庭练习可直接选用模具冰。",
+      "caution": "绝不手持冰块对掌削切。修冰仅作器具识别。",
+      "techniques": [
+        "ice",
+        "prep"
+      ]
+    },
+    "Ice chipper": {
+      "name": "碎冰锥",
+      "model": "chipper",
+      "description": "并排短齿连在结实的手柄上。",
+      "usage": "适合在专用工作面分割大冰。初学者优先选择现成碎冰。",
+      "caution": "冰屑会飞溅，需做好防护。不要在玻璃杯里敲冰。",
+      "techniques": [
+        "ice",
+        "prep"
+      ]
+    },
+    "Ice pick": {
+      "name": "冰锥",
+      "model": "ice-pick",
+      "description": "一根尖细金属锥连接粗握柄。",
+      "usage": "用于专业修冰。练习时直接选好需要的冰型并检查能否入杯。",
+      "caution": "收纳时盖好护套，避免徒手固定冰块。",
+      "techniques": [
+        "ice"
+      ]
+    },
+    "Cocktail smoker": {
+      "name": "鸡尾酒烟熏器",
+      "model": "smoker",
+      "description": "用独立的烟熏装置和罩具使杯中留香。",
+      "usage": "仅适用于明确需要烟熏香气的配方。操作台用文字记录这种预处理。",
+      "caution": "按制造商要求在合适环境使用，酒精与明火分开。",
+      "techniques": [
+        "prep"
+      ]
+    },
+    "Juicer": {
+      "name": "柑橘榨汁器",
+      "model": "press",
+      "description": "铰链连接压头与带孔果槽。",
+      "usage": "按器具结构放好切半的柑橘，稳压取汁，再过滤种子和粗果肉。",
+      "caution": "不要过度挤压白瓤。每次用完及时清除残渣。",
+      "techniques": [
+        "prep",
+        "doubleStrain"
+      ]
+    },
+    "Straight tongs": {
+      "name": "装饰镊",
+      "model": "tweezers",
+      "description": "长而细的夹臂可精准拾取小件装饰。",
+      "usage": "用清洁夹尖夹住果皮或可食用花瓣的根部，再放到杯口。",
+      "caution": "不要夹住脆弱花瓣的中央。和冰夹分开使用。",
+      "techniques": [
+        "garnish"
+      ]
+    },
+    "Ice tongs": {
+      "name": "冰夹",
+      "model": "tongs",
+      "description": "带弧形夹头或齿纹的弹性金属夹。",
+      "usage": "夹稳单块冰，靠近杯底或液面再松开，减少飞溅。",
+      "caution": "用后放在清洁托盘中，夹柄不能浸在食用冰里。",
+      "techniques": [
+        "ice",
+        "chill"
+      ]
+    },
+    "Cobbler shaker": {
+      "name": "三段式摇酒壶",
+      "model": "cobbler",
+      "description": "由壶身、带滤孔的上盖和小顶盖组成。",
+      "usage": "依次装好上盖和顶盖，摇和后取下小盖，按住大盖出酒。",
+      "caution": "开盖前先站稳壶身。含果肉较多的配方可能堵住滤孔。",
+      "techniques": [
+        "shake",
+        "strain"
+      ]
+    },
+    "French shaker": {
+      "name": "法式摇酒壶",
+      "model": "french",
+      "description": "金属壶身与弧顶壶盖相扣，通常没有内置滤网。",
+      "usage": "合拢确认密封，双手护住两端摇和。开盖后配霍桑滤冰器出酒。",
+      "caution": "开盖时避开他人，切勿装入气泡饮料摇和。",
+      "techniques": [
+        "shake",
+        "strain"
+      ]
+    },
+    "Ice scoop": {
+      "name": "冰铲",
+      "model": "scoop",
+      "description": "宽口、深斗，短柄便于从冰槽取冰。",
+      "usage": "用专用冰铲分批取冰，轻轻送入容器。",
+      "caution": "不要用玻璃杯铲冰。冰铲应在冰槽外洁净存放。",
+      "techniques": [
+        "ice",
+        "chill"
+      ]
+    },
+    "Blender": {
+      "name": "搅拌机",
+      "model": "blender",
+      "description": "带刻度的有盖搅拌杯、底部刀组和电机组成。",
+      "usage": "按设备要求加入液体、软料和适量冰，盖稳后短时搅打，观察冰晶粗细。",
+      "caution": "先核实机型支持碎冰。断开电源再清理，严禁把器具伸入运转的杯中。",
+      "techniques": [
+        "blend"
+      ]
+    },
+    "Cocktail pick": {
+      "name": "装饰签",
+      "model": "pick",
+      "description": "细长的食品接触用签，尾部常带便于拿取的小柄。",
+      "usage": "将樱桃或橄榄串好，横跨杯沿，便于取下。",
+      "caution": "尖端避开饮用侧。不要让短签完全沉入不透明饮品。",
+      "techniques": [
+        "garnish"
+      ]
+    }
+  },
+  "methods": {
+    "Shake": {
+      "name": "摇和",
+      "model": "shake",
+      "description": "摇酒壶中快速往复混合并充气。"
+    },
+    "Stir": {
+      "name": "搅拌",
+      "model": "stir",
+      "description": "沿杯壁带动冰块与酒液平稳旋转。"
+    },
+    "Build": {
+      "name": "直调",
+      "model": "build",
+      "description": "在成品杯中按顺序加入原料。"
+    },
+    "Blend": {
+      "name": "搅打",
+      "model": "blend",
+      "description": "用搅拌机把冰与原料打成细腻的质地。"
+    },
+    "Muddle": {
+      "name": "捣压",
+      "model": "muddle",
+      "description": "压开果肉或草本，使汁液和香气释放。"
+    },
+    "Layer": {
+      "name": "分层",
+      "model": "layer",
+      "description": "按合适的顺序沿勺背缓慢铺入液体。"
+    }
+  }
+}
